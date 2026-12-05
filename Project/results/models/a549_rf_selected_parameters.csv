@@ -1,0 +1,6 @@
+model,outer_fold,search_order,parameters,mean_inner_MAE,inner_MAE_1,inner_MAE_2,inner_MAE_3,selected
+Random Forest,1,2,"{""max_depth"": 3, ""min_samples_leaf"": 10}",0.36274928333614653,0.34579138554999794,0.37190443435741005,0.3705520301010317,True
+Random Forest,2,1,"{""max_depth"": 3, ""min_samples_leaf"": 3}",0.3512182211028691,0.31952533652516163,0.35857668245955293,0.3755526443238927,True
+Random Forest,3,2,"{""max_depth"": 3, ""min_samples_leaf"": 10}",0.29739827647867384,0.2606432222828926,0.3035690545128735,0.32798255264025533,True
+Random Forest,4,2,"{""max_depth"": 3, ""min_samples_leaf"": 10}",0.3600057477295365,0.3122532166711488,0.40340633672894266,0.36435768978851807,True
+Random Forest,5,1,"{""max_depth"": 3, ""min_samples_leaf"": 3}",0.35238973780419175,0.34955720376394994,0.3433235106591282,0.3642884989894969,True

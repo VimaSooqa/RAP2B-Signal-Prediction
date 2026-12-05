@@ -1,0 +1,128 @@
+\documentclass[../main.tex]{subfiles}
+
+\begin{document}
+
+\section{Results}
+
+\subsection{Model Comparison}
+
+The overall out-of-fold performance of the four
+prediction methods is presented in Table~\ref{tab:models}.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Overall model performance.}
+    \label{tab:models}
+    \begin{tabular}{lrrrr}
+        \toprule
+        Model & OOF MAE & Spearman & Mean MAE & SD \\
+        \midrule
+        Training Mean     & 0.4580 & -0.0898 & 0.4578 & 0.0606 \\
+        Comparator Median & 0.2897 &  0.7526 & 0.2894 & 0.0557 \\
+        Ridge             & \textbf{0.2896} & \textbf{0.7574}
+                          & 0.2894 & 0.0525 \\
+        Random Forest     & 0.3217 & 0.6899 & 0.3214 & 0.0468 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Ridge achieved the lowest overall MAE, reducing
+the prediction error by approximately 36.8\%
+relative to the training mean baseline.
+
+However, its performance was nearly identical
+to that of the comparator median, indicating that
+the simple baseline already captures much of the
+predictive information.
+
+Random Forest produced a higher MAE and lower
+Spearman correlation than Ridge. Thus, the nonlinear
+model did not improve predictive performance
+under the investigated configuration.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.85\textwidth]
+    {a549_observed_vs_predicted.png}
+    \caption{Observed versus out-of-fold predicted
+    RAP2B signals for the four prediction methods.}
+    \label{fig:predictions}
+\end{figure}
+
+Figure~\ref{fig:predictions} illustrates the agreement
+between observed and predicted values. Both Ridge
+and the comparator median capture the general
+relationship, although substantial individual
+prediction errors remain.
+
+\subsection{State-Specific Performance}
+
+\begin{table}[htbp]
+    \centering
+    \caption{State-specific out-of-fold MAE.}
+    \label{tab:state_mae}
+    \begin{tabular}{lcc}
+        \toprule
+        Model & GDP & GTP \\
+        \midrule
+        Ridge         & \textbf{0.2867} & \textbf{0.2976} \\
+        Random Forest & 0.3112 & 0.3503 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Ridge outperformed Random Forest in both nucleotide
+states. Both models produced higher prediction errors
+for GTP than for GDP.
+
+This difference should be interpreted cautiously
+because the GTP subset contains only 36 observations,
+compared with 98 GDP observations.
+
+\subsection{Influence of Feature Count}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Ridge performance for different feature sets.}
+    \label{tab:features}
+    \begin{tabular}{lrrr}
+        \toprule
+        Comparators & OOF MAE & Mean MAE & SD \\
+        \midrule
+        RAP2A                  & 0.3008 & 0.3009 & 0.0647 \\
+        RAP2A, RAP1B           & 0.3008 & 0.3008 & 0.0629 \\
+        RAP2A, RAP1B, RAP1A    & 0.2896 & 0.2894 & 0.0525 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\textwidth]
+    {a549_feature_count_curve.png}
+    \caption{Out-of-fold MAE versus the number of
+    comparator-protein features. Nucleotide state
+    is included in all feature sets.}
+    \label{fig:features}
+\end{figure}
+
+Adding RAP1B produced virtually no improvement,
+with a mean paired fold difference of $-0.0001$.
+
+Adding RAP1A reduced the overall MAE by approximately
+3.72\% relative to the single-comparator feature set.
+
+The mean paired fold difference between the third
+and second feature sets was $-0.0114$, with a standard
+deviation of $0.0303$. MAE decreased in four out of
+five outer folds.
+
+The improvement suggests that RAP1A provides
+additional predictive information in combination
+with the other features. However, the improvement
+is modest relative to fold-to-fold variability
+and does not establish statistical significance.
+
+\FloatBarrier
+
+\end{document}

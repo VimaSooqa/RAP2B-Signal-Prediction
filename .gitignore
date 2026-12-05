@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+build/
+
+# IDE
+.vscode/

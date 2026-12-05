@@ -1,0 +1,3 @@
+state,Original records,Records after exclusions,Excluded records,Original gene-state pairs,Gene-state pairs after exclusions,Valid RAP2B NSAF,Missing or invalid RAP2B NSAF,Comparator coverage loss,U_ML,U_sel,Total ML coverage loss,Total selection coverage loss,Target min,Target max
+GDP,2592,2495,97,1550,1501,767,783,669,98,98,1452,1452,-4.46393956100829,-1.31786464678836
+GTP,2595,2511,84,1403,1359,728,675,692,36,36,1367,1367,-4.25150324694453,-1.60282042437873

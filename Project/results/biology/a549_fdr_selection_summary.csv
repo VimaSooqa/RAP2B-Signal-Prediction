@@ -1,0 +1,7 @@
+state,fdr_cutoff,U_sel,RAP1A_selected,RAP1B_selected,RAP2A_selected,RAP2B_selected
+GDP,0.01,98,4,2,2,2
+GDP,0.05,98,7,5,5,5
+GDP,0.1,98,14,6,10,10
+GTP,0.01,36,2,1,1,1
+GTP,0.05,36,5,3,2,3
+GTP,0.1,36,6,8,4,7

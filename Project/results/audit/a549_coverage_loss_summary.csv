@@ -1,0 +1,13 @@
+state,measurement,reason,Count
+GDP,FDR,Bait gene,8
+GDP,FDR,Luciferase background,89
+GDP,FDR,Missing observation,3608
+GDP,NSAF,Bait gene,8
+GDP,NSAF,Luciferase background,89
+GDP,NSAF,Missing observation,3608
+GTP,FDR,Bait gene,8
+GTP,FDR,Luciferase background,76
+GTP,FDR,Missing observation,3017
+GTP,NSAF,Bait gene,8
+GTP,NSAF,Luciferase background,76
+GTP,NSAF,Missing observation,3017

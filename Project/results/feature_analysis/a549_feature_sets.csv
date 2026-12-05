@@ -1,0 +1,4 @@
+Comparator count,Features,Rows,Unique genes
+1,"x_RAP2A, state_indicator",134,103
+2,"x_RAP2A, x_RAP1B, state_indicator",134,103
+3,"x_RAP1A, x_RAP1B, x_RAP2A, state_indicator",134,103

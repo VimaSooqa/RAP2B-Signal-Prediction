@@ -1,0 +1,152 @@
+\documentclass[../main.tex]{subfiles}
+
+\begin{document}
+
+\section{Methodology}
+
+\subsection{Problem Statement}
+
+For each eligible gene--state observation $i$, define
+the feature vector
+
+\[
+    \mathbf{x}_i =
+    \begin{pmatrix}
+        x_{i,\mathrm{RAP1A}} \\
+        x_{i,\mathrm{RAP1B}} \\
+        x_{i,\mathrm{RAP2A}} \\
+        s_i
+    \end{pmatrix},
+    \qquad
+    y_i = x_{i,\mathrm{RAP2B}},
+\]
+
+where $s_i=0$ corresponds to GDP and $s_i=1$
+corresponds to GTP.
+
+The objective is to estimate a regression function
+
+\[
+    y_i = f(\mathbf{x}_i) + \varepsilon_i
+\]
+
+and evaluate its predictive performance on previously
+unseen prey genes.
+
+\subsection{Baseline Models}
+
+Two baseline prediction methods were considered:
+
+\begin{itemize}
+    \item Training mean:
+    \[
+        \hat{y}_i =
+        \frac{1}{|\mathcal{T}|}
+        \sum_{j\in\mathcal{T}} y_j,
+    \]
+    where $\mathcal{T}$ denotes the training partition.
+
+    \item Comparator median:
+    \[
+        \hat{y}_i =
+        \operatorname{median}
+        \left(
+            x_{i,\mathrm{RAP1A}},
+            x_{i,\mathrm{RAP1B}},
+            x_{i,\mathrm{RAP2A}}
+        \right).
+    \]
+\end{itemize}
+
+\subsection{Regression Models}
+
+Ridge regression was selected as the primary model.
+Its parameters are estimated by minimizing
+
+\[
+    \min_{\beta_0,\boldsymbol{\beta}}
+    \left\{
+        \sum_{i\in\mathcal{T}}
+        \left(
+            y_i-\beta_0-
+            \boldsymbol{\beta}^{\mathsf T}\mathbf{z}_i
+        \right)^2
+        +\alpha\|\boldsymbol{\beta}\|_2^2
+    \right\},
+\]
+
+where $\mathbf{z}_i$ denotes the standardized feature
+vector and $\alpha$ controls regularization.
+
+Random Forest was used as a nonlinear comparison model.
+The hyperparameter search spaces are presented in
+Table~\ref{tab:parameters}.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Model hyperparameter configurations.}
+    \label{tab:parameters}
+    \begin{tabular}{lll}
+        \toprule
+        Model & Parameter & Values \\
+        \midrule
+        Ridge & $\alpha$ & $0.1, 1, 10, 100$ \\
+        \midrule
+        \multirow{3}{*}{Random Forest}
+        & Number of trees & 300 \\
+        & Maximum depth & $3, 6$ \\
+        & Minimum leaf size & $3, 10$ \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{Validation and Evaluation}
+
+Nested cross-validation was performed using five
+outer and three inner GroupKFold splits, with prey
+gene identifiers as grouping variables.
+
+Hyperparameters were selected by minimizing mean
+inner-validation MAE, with exact ties resolved by
+the predefined search order. Feature standardization
+was fitted exclusively on the corresponding training
+partition. The selected model was subsequently
+refitted on the outer training partition.
+
+All methods used identical outer folds, ensuring
+one out-of-fold prediction for each eligible observation.
+The random seed was fixed at 2027 for Random Forest.
+
+The primary evaluation metric was mean absolute error:
+
+\[
+    \mathrm{MAE} =
+    \frac{1}{N}\sum_{i=1}^{N}|y_i-\hat{y}_i|.
+\]
+
+Spearman's rank correlation was used as a secondary
+metric of ranking agreement. Correlations for constant
+predictions were reported as undefined.
+
+Performance was evaluated overall, separately for
+GDP and GTP, and across outer validation folds.
+
+\subsection{Feature Set Analysis}
+
+Three predefined feature sets were evaluated using
+the same Ridge validation procedure:
+
+\[
+\begin{aligned}
+    F_1 &= \{\mathrm{RAP2A},s\},\\
+    F_2 &= \{\mathrm{RAP2A},\mathrm{RAP1B},s\},\\
+    F_3 &= \{\mathrm{RAP2A},\mathrm{RAP1B},
+             \mathrm{RAP1A},s\}.
+\end{aligned}
+\]
+
+The nucleotide state was included throughout.
+Identical observations and validation folds were
+used to ensure a fair comparison.
+
+\end{document}
