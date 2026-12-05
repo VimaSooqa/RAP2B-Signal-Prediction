@@ -57,7 +57,9 @@ headers=next(rows)
 lookup={i:dict(zip(headers,row)) for i,row in enumerate(rows,start=2)}
 book.close()
 for row in model.itertuples(index=False):
-    for bait, excel_row in json.loads(row.source_row_ids).items():
+    sources = json.loads(row.source_row_ids)
+    assert set(sources) == set(baits)
+    for bait, excel_row in sources.items():
         raw=lookup[int(excel_row)]
         assert (raw['Prey'],raw['Qualifier'],raw['Bait'])==(row.gene,row.state,bait)
         column='y_RAP2B' if bait=='RAP2B' else 'x_'+bait

@@ -1,67 +1,72 @@
-\documentclass[12pt,a4paper]{article}
-
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage{lmodern}
-\usepackage[margin=2.5cm]{geometry}
-\usepackage{graphicx}
-\usepackage{booktabs}
-\usepackage{longtable}
-\usepackage{subfiles}
-\usepackage{multirow}
-\usepackage{array}
-\usepackage{float}
-\usepackage{placeins}
-\usepackage{caption}
-\usepackage{microtype}
-\usepackage{amsmath}
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{lmodern,booktabs,graphicx}
 \usepackage[hidelinks]{hyperref}
-
+\input{tables}
 \graphicspath{{../results/figures/}}
-
-\setlength{\parindent}{1.25cm}
-\setlength{\parskip}{0pt}
-\renewcommand{\arraystretch}{1.12}
-\captionsetup{font=small,labelfont=bf}
-
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\head}[1]{\section*{#1}}
 \begin{document}
+{\small Skoltech \hfill AI in Omics \quad / \quad Artem Zykov}
+\head{Predicting RAP2B co-purification in A549 cells}
+Can measurements from RAP1A, RAP1B and RAP2A predict how strongly a prey protein appears in a RAP2B purification? On held-out prey genes, Ridge and the median of the three comparator signals gave almost identical mean absolute errors. Both improved on the mean training target. Coverage limited the question to 103 genes, and the largest underpredictions occurred in GDP observations outside the primary RAP2B FDR selection.
 
-\begin{titlepage}
-\centering
-{\Large Skolkovo Institute of Science and Technology\\[0.2cm]
-(Skoltech)}
+\subsection*{From recorded signals to eligible observations}
+Kelly et al.\ [1] measured proteins recovered with affinity-purified baits. Each response here is the published $\log_{10}$ NSAF of one prey in a RAP2B purification. The analysis retains that scale. GDP and GTP come directly from the workbook qualifier. A copurifying prey may belong to a larger complex [2].
 
-\vspace*{7.2cm}
+The A549 sheet contained 5,187 panel rows. Removing 165 rows for prey on the fixed Luciferase background list (control FDR $\leq0.10$) and 16 bait-gene rows left 5,006. The audit found no ambiguous gene--bait--state keys among retained records. Ten sampled rows were checked against Excel before modelling. Each model row stores the four original row numbers.
 
-{\LARGE AI in Omics\\[0.7cm]}
-{\Large Prediction of RAP2B signals\\[0.2cm]
-using Machine Learning}
+\begin{center}\begin{tabular}{lrr}\toprule
+Coverage after exclusions & GDP & GTP\\\midrule
+Genes with a recorded RAP2B signal & 767 & 728\\
+Lost through comparator coverage & 669 & 692\\
+Complete four-bait signals & 98 & 36\\
+Complete four-bait FDR values & 98 & 36\\
+Eligible target range & $-4.46$ to $-1.32$ & $-4.25$ to $-1.60$\\\bottomrule
+\end{tabular}\end{center}
+A model row requires four finite signals. In parallel, selection requires four valid FDR values in $[0,1]$. These criteria yielded identical memberships here. Weak measured signals remained eligible. Missing observations remained missing. Thirty-one prey labels contributed both states, giving 134 rows for 103 distinct labels. A retrospective audit against reviewed human UniProt mapped 98 modelling labels by primary name and one by synonym. NACA matched two accessions. LOC102724334, NME1-NME2 and PSEUDO had no match in this snapshot. The workbook labels define the folds, so these rows retain uncertainty about protein identity.
+\newpage
+\head{Prediction for held-out genes}
+The input was the three same-state comparator signals and a GDP/GTP indicator. Five outer folds grouped all observations of a prey gene together. Within each outer training set, three further gene-grouped folds selected the configuration with lowest mean validation MAE, taking the first exact tie in search order. This prevents a second observation of the test gene from influencing tuning [3].
 
-\vfill
+The primary Ridge pipeline fitted its scaler on training rows and searched $\alpha=0.1,1,10,100$. The comparison forest used 300 trees, depths 3 and 6, minimum leaf sizes 3 and 10, and seed 2027. The two baselines used the training target mean or the row's comparator median. Each method supplied one held-out prediction per row. The comparator median requires no fitted parameters.
 
-\begin{flushright}
-\begin{minipage}{0.32\textwidth}
-Submitted by:\\[0.3cm]
-Artem Zykov
-\end{minipage}
-\end{flushright}
+\begin{center}\begin{tabular}{lrrrr}\toprule
+& Overall MAE & Spearman & GDP MAE & GTP MAE\\\midrule
+\modelrows\bottomrule\end{tabular}\end{center}
 
-\vspace{1.2cm}
-Moscow, 2026
-\end{titlepage}
+Ridge and the median differed by less than 0.0001 MAE overall. The median had the lower error in GDP and Ridge in GTP. The forest had higher error in both states. The pooled training-mean rank correlation reflects changes in the mean across training sets. Within each test fold its predictions were constant and Spearman correlation was undefined.
+\begin{center}\includegraphics[width=.79\linewidth,height=.39\textheight,keepaspectratio]{a549_observed_vs_predicted.png}\\
+{\small Each point is a gene--state observation. The diagonal marks exact prediction.}\end{center}
+\newpage
+\head{Comparator information and family sharing}
+With the same 134 observations and the same grouped tuning procedure, the second comparator barely changed MAE. Adding RAP1A to the two-comparator model reduced MAE in four of five folds. The mean paired change was $-0.0114$, with a fold-to-fold SD of 0.0303. This modest difference gives limited evidence about the benefit of collecting an additional measurement.
 
-\tableofcontents
-\clearpage
+\begin{center}\begin{tabular}{lr}\toprule
+Comparator signals (state included throughout) & Held-out MAE\\\midrule
+\featurerows\bottomrule\end{tabular}\end{center}
+\begin{center}\includegraphics[height=.24\textheight]{a549_feature_count_curve.png}\end{center}
+For each threshold we counted RAP2B selections also selected by at least one comparator. The denominator for assessing each prey is the complete-FDR universe. At the primary cutoff, four of five GDP selections and two of three GTP selections were shared. At the strictest cutoff, every RAP2B selection was shared. With so few selected genes, a single observation substantially changes the fractions.
 
-\subfile{sections/01_Introduction}
-\subfile{sections/02_Data}
-\subfile{sections/03_Methodology}
-\subfile{sections/04_Results}
-\subfile{sections/05_Biological_Interpretation}
-\subfile{sections/06_Discussion}
-\subfile{sections/07_Conclusion}
+\begin{center}\begin{tabular}{lrrrrr}\toprule
+State & FDR cutoff & Eligible & RAP2B selected & Shared & RAP2B only\\\midrule
+\sharingrows\bottomrule\end{tabular}\end{center}
+A recorded FDR above a threshold gives insufficient evidence for selection. Missing comparator FDR prevents even this comparison. Both measurement coverage and threshold therefore determine which observations can receive a panel-specific label.
+\newpage
+\head{What the residuals can explain}
+The Ridge residual is observed minus predicted log signal. CALML5 had the largest positive residual in GDP, but a residual of only 0.0228 in GTP. Neither CALML5 nor CALML3 passed the primary RAP2B cutoff in the selected GDP observation. The pattern warrants inspection of measurement variability as well as biological explanations.
+\begin{center}\begin{tabular}{llrrr}\toprule
+Prey & State & Observed & Predicted & Residual\\\midrule
+\cardrows\bottomrule\end{tabular}\end{center}
+GALC and DUSP23 were the remaining family-shared genes with the smallest absolute residuals at the primary cutoff. UBB had the strongest eligible signal for the incomplete-coverage card. Its GTP RAP2B FDR was 0.0002, but missing RAP1B and RAP2A precluded both prediction and complete panel classification. The five evidence cards link human UniProt records, source rows and functional publications. The limited search found no independent confirmation of a direct RAP2B interaction for these examples.
 
-\bibliographystyle{unsrt}
-\bibliography{references}
+Complete-case selection favours repeatedly detected prey. Abundance, detectability and background could affect missingness, particularly in the smaller GTP subset. Shared purification conditions, upstream processing and background filtering can induce dependencies. Holding entire genes out still allows related proteins or complex members across folds. Fold variation describes these partitions and cannot supply an independent experimental confidence interval.
 
+These results estimate prediction within the processed A549 study. Transfer to another laboratory or cell context requires separate data. AP-MS and residuals alone cannot establish direct binding, total-protein abundance changes or a causal effect of a RAP2B variant.
+
+{\small\textbf{Sources.} [1] Kelly et al.\ (2020), \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC7710624/}{Combined Proteomic and Genetic Interaction Mapping}, Supplementary Table 2.
+[2] Morris et al.\ (2014), \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC4332878/}{Affinity purification--mass spectrometry and network analysis}.
+[3] Bernett et al.\ (2024), \href{https://doi.org/10.1038/s41592-024-02362-y}{Guiding questions to avoid data leakage in biological machine learning applications}.}
 \end{document}

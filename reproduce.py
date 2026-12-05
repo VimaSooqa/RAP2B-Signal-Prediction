@@ -1,46 +1,72 @@
-"""Execute in a new directory without overwriting existing project results."""
+"""Rebuild the submission in a fresh directory and compare it with the reference."""
+import argparse
 import hashlib
+import json
 import os
+from pathlib import Path
 import shutil
 import subprocess
 import sys
-from datetime import datetime
-from pathlib import Path
-import pandas as pd
+import tempfile
 
-root=Path(__file__).resolve().parent
-out=root/'reproduced'
-if out.exists():
-    raise SystemExit('reproduced/ already exists; rename or remove it manually before another clean run.')
-source=root/'data/raw/kelly_table_2.xlsx'
-expected='1eb54f74e672604e72328d9e171831890057aabcdd787e67f1628345a67c4b14'
-assert hashlib.sha256(source.read_bytes()).hexdigest()==expected, 'Input SHA-256 differs; review provenance.'
-(out/'data/raw').mkdir(parents=True)
-shutil.copy2(source,out/'data/raw/kelly_table_2.xlsx')
-shutil.copy2(root/'rap2b_analysis.ipynb',out/'rap2b_analysis.ipynb')
-log=out/'reproduction_log.txt'
-with log.open('w',encoding='utf-8') as f:
-    print('Started:',datetime.now().astimezone().isoformat(),file=f,flush=True)
-    # Install a private kernelspec so nbconvert uses this exact Python interpreter.
-    prefix=out/'.kernel'
-    subprocess.run([sys.executable,'-m','ipykernel','install','--prefix',str(prefix),'--name','rap2b-reproduction'],check=True,stdout=f,stderr=subprocess.STDOUT)
-    env={**os.environ,'JUPYTER_PATH':str(prefix/'share/jupyter')+os.pathsep+os.environ.get('JUPYTER_PATH','')}
-    result=subprocess.run([sys.executable,'-m','nbconvert','--to','notebook','--execute','rap2b_analysis.ipynb','--output','rap2b_analysis_executed.ipynb','--ExecutePreprocessor.timeout=-1','--ExecutePreprocessor.kernel_name=rap2b-reproduction'],cwd=out,env=env,stdout=f,stderr=subprocess.STDOUT)
-    if result.returncode:
-        raise SystemExit(f'Notebook failed; see {log}')
-    result=subprocess.run([sys.executable,str(root/'verify_outputs.py'),str(out)],stdout=f,stderr=subprocess.STDOUT)
-    if result.returncode:
-        raise SystemExit(f'Output validation failed; see {log}')
-    files=['validation/a549_outer_folds.csv','validation/a549_inner_folds.csv','metrics/a549_model_comparison.csv','biology/a549_evidence_candidates.csv']
-    for rel in files:
-        if not (root/'results'/rel).exists():
-            raise SystemExit(f'Original reference results missing: {rel}. Clean run exists but reproduction is not established.')
-        a=pd.read_csv(root/'results'/rel); b=pd.read_csv(out/'results'/rel)
-        try:
-            pd.testing.assert_frame_equal(a,b,check_dtype=False,check_exact=False,rtol=1e-9,atol=1e-10)
-        except AssertionError as e:
-            print('DIFFERENCE:',rel,str(e),file=f)
-            raise SystemExit(f'Results differ: {rel}. See {log}.')
-        print('MATCH:',rel,file=f)
-    print('PASS: clean run and reference comparisons.',file=f)
-print(f'Clean reproduction successful. See {log}')
+import pandas as pd
+from IPython.display import display
+
+ROOT = Path(__file__).resolve().parent
+
+
+def run_notebook(notebook):
+    namespace = {"__name__": "__main__", "display": display}
+    for number, cell in enumerate(json.loads(notebook.read_text(encoding="utf-8"))["cells"], 1):
+        if cell["cell_type"] == "code":
+            source = "".join(cell["source"])
+            exec(compile(source, f"{notebook.name}:cell-{number}", "exec"), namespace)
+
+
+def reproduce(output):
+    for record in pd.read_csv(ROOT / "input_manifest.csv").itertuples(index=False):
+        source = ROOT / record.local_path
+        if hashlib.sha256(source.read_bytes()).hexdigest() != record.sha256:
+            raise ValueError(f"SHA-256 differs from manifest: {record.local_path}")
+        destination = output / record.local_path
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
+    os.chdir(output)
+    os.environ["MPLBACKEND"] = "Agg"
+    run_notebook(ROOT / "rap2b_analysis.ipynb")
+    subprocess.run([sys.executable, str(ROOT / "audit_identifiers.py")], check=True)
+    subprocess.run([sys.executable, str(ROOT / "verify_outputs.py"), str(output)], check=True)
+    tables = sorted((ROOT / "results").rglob("*.csv")) + sorted((ROOT / "data/processed").glob("*.csv"))
+    for reference in tables:
+        relative = reference.relative_to(ROOT)
+        pd.testing.assert_frame_equal(pd.read_csv(reference), pd.read_csv(relative),
+                                      check_exact=False, rtol=1e-9, atol=1e-10, obj=str(relative))
+    for relative in ["results/models/a549_model_configuration.json", "results/biology/a549_evidence_cards.md"]:
+        if Path(relative).read_text(encoding="utf-8") != (ROOT / relative).read_text(encoding="utf-8"):
+            raise ValueError(f"Reference differs: {relative}")
+    print(f"MATCH: {len(tables)} reference tables, model configuration and five evidence cards.", flush=True)
+    subprocess.run([sys.executable, str(ROOT / "build_documents.py"), str(output)], check=True)
+    print("PASS: clean reproduction", flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, help="New directory for outputs")
+    args = parser.parse_args()
+    base = ROOT / "reproduced"
+    if args.out:
+        directory = args.out.resolve()
+        directory.mkdir(parents=True, exist_ok=False)
+    else:
+        base.mkdir(exist_ok=True)
+        directory = Path(tempfile.mkdtemp(prefix="run-", dir=base))
+    log = directory / "reproduction_log.txt"
+    print(f"Output: {directory}", flush=True)
+    # A child process isolates cwd, stdout and plotting state from the launcher.
+    with log.open("w", encoding="utf-8") as stream:
+        process = subprocess.run(
+            [sys.executable, "-c", "from reproduce import reproduce; import sys; from pathlib import Path; reproduce(Path(sys.argv[1]))", str(directory)],
+            cwd=ROOT, env={**os.environ, "PYTHONIOENCODING": "utf-8"}, stdout=stream, stderr=subprocess.STDOUT)
+    if process.returncode:
+        raise SystemExit(f"Reproduction failed. See {log}")
+    print(f"PASS. See {log}")
