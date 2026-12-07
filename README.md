@@ -1,170 +1,232 @@
-# Predicting RAP2B-associated protein signals in A549 cells
+# RAP2B Signal Prediction
+
+**Machine learning for proteomic signal prediction and biological candidate prioritization.**
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 
 ## Overview
 
-This project investigates whether the published RAP2B AP-MS signal for a prey protein can be predicted from its RAP1A, RAP1B and RAP2A measurements in the same nucleotide state. The target is the published log10 NSAF value, not RAP2B protein abundance. GDP and GTP observations are pooled for modelling, with nucleotide state included as a feature.
+This project combines supervised regression and biological evidence to predict RAP2B-associated protein signals in A549 cells and prioritize candidates for further experimental investigation.
 
-The primary analysis uses Supplementary Table 2 from Kelly et al. (2020). It compares Ridge regression and Random Forest with two simple baselines using nested, gene-grouped cross-validation. Prediction residuals are subsequently interpreted using FDR-based family sharing, background interactions, protein expression and independent interaction evidence.
+Using affinity purification–mass spectrometry (AP-MS) data from [Kelly et al. (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7710624/), it predicts the published prey-specific RAP2B log10 NSAF signal from RAP1A, RAP1B and RAP2A measurements and nucleotide state (GDP/GTP). The target is not RAP2B protein abundance.
 
-## Repository structure
+## Key results
 
-```text
-.
-├── rap2b_analysis.ipynb       # Main analysis (sections a–e)
-├── requirements.txt          # Pinned Python dependencies
-├── reproduce.py              # Clean reproduction and output comparison
-├── input_manifest.csv        # Input sources, access dates and SHA-256 hashes
-├── analysis_plan.md          # Implemented analysis design and parameters
-├── assistance_log.md         # LLM assistance and verification
-├── README.md
-├── data/
-│   ├── raw/                  # Original input snapshots
-│   └── processed/            # Generated modelling and annotation tables
-├── results/
-│   ├── audit/
-│   ├── validation/
-│   ├── models/
-│   ├── metrics/
-│   ├── feature_analysis/
-│   ├── biology/
-│   │   └── api_cache/         # Frozen UniProt/PubMed responses
-│   ├── figures/
-│   ├── analysis_configuration.json
-│   └── reproduction_log.txt  # Retained successful run log
-├── report/                   # Final written report
-└── presentation/             # Demonstration materials
+The primary complete-case dataset contains **134 gene–state observations from 103 unique genes** (98 GDP, 36 GTP). An extended analysis allowing one missing comparator expands coverage to **581 observations from 449 genes**.
+
+| Model | Complete-case MAE | Complete-case Spearman | Extended MAE | Extended Spearman |
+|---|---:|---:|---:|---:|
+| Training mean | 0.4580 | −0.0898 | 0.3882 | −0.0700 |
+| Comparator median | 0.2897 | 0.7526 | 0.2675 | 0.6553 |
+| Ridge regression | **0.2896** | **0.7574** | **0.2507** | **0.7073** |
+| Random Forest | 0.3217 | 0.6899 | 0.2597 | 0.6863 |
+
+All metrics are computed from held-out, out-of-fold predictions. The complete-case and extended analyses use different eligible populations; their absolute MAE values should not be interpreted as a direct paired comparison of the two populations.
+
+<p align="center">
+  <img src="results/figures/a549_observed_vs_predicted.png" alt="Observed versus out-of-fold predicted RAP2B signals" width="720">
+</p>
+
+### Statistical robustness
+
+| Validation | Complete cases | Extended dataset |
+|---|---:|---:|
+| MAE difference (Ridge − median) | −0.00010 | −0.01677 |
+| Paired gene-bootstrap 95% interval | [−0.02476, 0.02464] | [−0.02847, −0.00606] |
+| Shuffled grouped splits favoring Ridge | 7/10 | 10/10 |
+| Manual family-grouped Ridge MAE | 0.2868 | 0.2498 |
+
+Ridge offers little improvement on complete cases, but reduces extended-data MAE by approximately 6.3%. Its conditional bootstrap interval excludes zero, and it outperforms the median in all ten repeated partitions. These intervals use fixed out-of-fold predictions and do not capture full retraining uncertainty.
+
+### Feature and residual diagnostics
+
+Adding RAP1B to RAP2A did not improve complete-case Ridge MAE at the reported precision (0.3008 in both configurations). Adding RAP1A reduced it to 0.2896. RAP1B–RAP2A Pearson correlation is 0.5252, indicating moderate association rather than near-duplicate features.
+
+<p align="center">
+  <img src="results/figures/a549_feature_count_curve.png" alt="Comparator feature count versus out-of-fold MAE" width="460">
+  <img src="results/figures/a549_signal_correlation_heatmap.png" alt="RAP signal correlation matrix" width="360">
+</p>
+
+Ridge residuals correlate with observed RAP2B signals (Pearson r = 0.6118; Spearman ρ = 0.5924), so large residuals are not calibrated specificity scores.
+
+<p align="center">
+  <img src="results/figures/a549_residual_vs_observed.png" alt="Observed RAP2B signals versus Ridge prediction residuals" width="620">
+</p>
+
+Pooled GTP means exceed GDP means for all four proteins, but contrasts within the 31 paired genes do not show a uniform increase.
+
+## Biological candidate assessment
+
+Biological interpretation combines descriptive FDR-based family sharing, GDP/GTP contrasts, A549 non-RAP background detections, BioPlex interaction frequencies, CCLE/DepMap expression adjustment, curated IntAct/BioGRID evidence, UniProt/PubMed annotations and same-study HEK293 comparisons.
+
+At FDR <= 0.05, 4 of 5 GDP and 2 of 3 GTP RAP2B-selected observations are also selected for at least one comparator within the complete-FDR universe.
+
+| Candidate | GTP − GDP (log10 NSAF) | Interpretation |
+|---|---:|---|
+| RAP1GDS1 | −0.4424 | Robust family-shared association; known small-GTPase regulatory biology is compatible with sharing, but equal binding across states is not established. |
+| CTNNA1 | −0.4503 | Frequent BioPlex background detection (30.74%) and negative contrast weaken an active-effector specificity hypothesis. |
+| ANXA1 | +0.9615 | Positive contrast and relatively low BioPlex detection frequency (2.25%) support further investigation; independent evidence remains insufficient. |
+
+<p align="center">
+  <img src="results/figures/a549_evidence_heatmap.png" alt="Integrated evidence profile for eight RAP2B candidates" width="780">
+</p>
+
+See the [full candidate assessment](results/biology/a549_final_biological_assessment.csv) and [evidence cards](results/biology/a549_evidence_cards.md) for all eight candidates and supporting evidence.
+
+**No candidate is conclusively established as a unique RAP2B-specific direct binding partner.**
+
+## Candidate screening workflow
+
+The notebook implements an exploratory screening function for new gene–state observations with measured RAP2B and all three comparator signals:
+
+1. Estimate expected RAP2B signal as the median of RAP1A, RAP1B and RAP2A.
+2. Flag absolute observed-minus-expected residuals greater than 0.5 log10 NSAF units.
+3. Deprioritize flagged observations with BioPlex non-RAP detection frequency greater than 10%.
+4. Review FDR, nucleotide-state contrast, protein identity and independent evidence before advancing candidates.
+
+Thresholds are exploratory: the complete-case median absolute residual's 75th and 90th percentiles are 0.389 and 0.657, and the 90th percentile of BioPlex frequencies among the eight candidates is 10.8%. Missing signals or background evidence are flagged rather than treated as zero.
+
+After executing the notebook:
+
+```python
+import pandas as pd
+
+new_data = pd.read_csv("new_gene_state_measurements.csv")
+screened = screen_rap2b_candidates(
+    new_data, residual_threshold=0.5, background_threshold=0.10
+)
+candidates = screened.loc[
+    screened["screen_status"].eq("Manual review candidate")
+]
 ```
 
-The notebook is the authoritative implementation. The analysis plan documents the implemented design retrospectively; it is not a prospective preregistration. The repository-level reproducibility materials address section f of the assignment.
+The user-supplied CSV must contain `gene`, `state`, `x_RAP1A`, `x_RAP1B`, `x_RAP2A`, `y_RAP2B` and `BioPlex_frequency` (a fraction in [0, 1]). Background frequencies must be obtained for new genes; the existing table covers only the eight investigated candidates. The function is defined in the notebook, not a standalone package. See the [screening example](results/biology/a549_screening_demo.csv).
 
-## Input data and preparation
+## Methodology
 
-Place the six original files in `data/raw/` using the exact names below. Preserve the original workbook and TSV files without editing them. The notebook reads the A549 and HEK293 sheets directly from the Kelly workbook and generates its own processed exports, retaining original Excel source-row identifiers.
+- Audit raw records, retain source-row provenance, apply Luciferase and bait-gene exclusions, and define separate modelling and FDR eligibility criteria.
+- Evaluate Ridge, Random Forest and two baselines with nested GroupKFold (5 outer, 3 inner folds), grouping by gene to avoid train–test gene overlap. FDR is not a predictor; scaling, imputation and tuning use training data only.
+- Assess comparator feature sets, extended coverage, 1,000 paired gene-bootstrap replicates, ten shuffled grouped partitions and a manual family-grouped control. The primary seed is 2027; repeated validation uses seeds 2027–2036.
 
-| Local filename | Dataset and source |
-|---|---|
-| `kelly_table_2.xlsx` | Kelly et al. (2020), Supplementary Table 2; [publication](https://pmc.ncbi.nlm.nih.gov/articles/PMC7710624/) |
-| `Table_S2_Protein_Quant_Normalized.xlsx` | Nusinow et al. (2020), CCLE normalized protein expression; [data page](https://gygi.hms.harvard.edu/publications/ccle.html) |
-| `BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv` | Unfiltered HEK293T bait–prey pairs; [BioPlex download](https://bioplex.hms.harvard.edu/data/BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv) |
-| `BioPlex_3.0_293T_DirectedEdges.tsv` | Filtered HEK293T directed interaction network; [BioPlex download](https://bioplex.hms.harvard.edu/data/BioPlex_3.0_293T_DirectedEdges.tsv) |
-| `intact_rap2b.tsv` | RAP2B interaction search export; [IntAct](https://www.ebi.ac.uk/intact/) |
-| `biogrid_rap2b.tsv` | RAP2B interaction search export; [BioGRID](https://thebiogrid.org/) |
+See the [analysis plan](analysis_plan.md) for complete settings and hyperparameter grids. It is a retrospective methodology record, not a prospective preregistration.
 
-The six local datasets were downloaded on 2026-12-05, as recorded during manifest preparation. Where the exact original download URL or database export version was not retained, the source landing page is provided instead. For IntAct and BioGRID, the preserved RAP2B search exports, rather than a new database query, define the reference inputs. New downloads from live databases may differ.
+## Installation and data access
 
-`input_manifest.csv` identifies the actual local snapshots by path, size, source URL, access date and SHA-256. It also includes the API response files used by the reference analysis. The saved API cache under `results/biology/api_cache/` is part of the reproducibility input and must not be deleted. The API request log records the corresponding queries and retrieval information.
+Install [Git LFS](https://git-lfs.com/) and clone the repository. The unfiltered BioPlex TSV is approximately **1.19 GB** and tracked using LFS. Allow additional disk space for reproduction.
 
-## Installation
+```bash
+git lfs install
+git clone https://github.com/VimaSooqa/RAP2B-Signal-Prediction.git
+cd RAP2B-Signal-Prediction
+git lfs pull
+```
 
-The reference notebook was developed with Python 3.13 (recorded notebook version: 3.13.17). Use the same Python environment for both notebook execution and command-line reproduction. Install the pinned packages from the project root.
+If LFS fails, clone without LFS downloads (PowerShell shown):
 
-Windows PowerShell:
+```powershell
+$env:GIT_LFS_SKIP_SMUDGE = "1"
+git clone https://github.com/VimaSooqa/RAP2B-Signal-Prediction.git
+Remove-Item Env:GIT_LFS_SKIP_SMUDGE
+cd RAP2B-Signal-Prediction
+```
+
+On Linux/macOS, use `GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/VimaSooqa/RAP2B-Signal-Prediction.git` and enter the cloned directory. Download the [unfiltered BioPlex TSV](https://bioplex.hms.harvard.edu/data/BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv) and replace the LFS pointer at `data/raw/BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv`. The file must match the manifest size and SHA-256; do not modify the manifest to bypass mismatches.
+
+### Python environment
+
+The reference environment uses Python 3.13.17. Install pinned dependencies and select the same environment as the notebook kernel.
+
+**Windows PowerShell**
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Linux/macOS:
+**Linux/macOS**
 
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
 
-In VS Code, select the new environment as the notebook kernel. For the commands below, `python` denotes the interpreter in which the dependencies have been installed; activate that environment or substitute its executable path. The notebook assumes that the working directory is the project root.
+### Input datasets
 
-## Reproduce the submitted analysis
+Preserve the following six original files in `data/raw/` without editing their contents.
 
-From the project root, run:
+| Local filename | Dataset and source |
+|---|---|
+| `kelly_table_2.xlsx` | Kelly et al. (2020), Supplementary Table 2 — [publication](https://pmc.ncbi.nlm.nih.gov/articles/PMC7710624/) |
+| `Table_S2_Protein_Quant_Normalized.xlsx` | Nusinow et al. (2020), CCLE normalized protein expression — [data page](https://gygi.hms.harvard.edu/publications/ccle.html) |
+| `BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv` | Unfiltered HEK293T bait–prey pairs — [download](https://bioplex.hms.harvard.edu/data/BioPlex_BaitPreyPairs_noFilters_293T_10K_Dec_2019.tsv) |
+| `BioPlex_3.0_293T_DirectedEdges.tsv` | Filtered HEK293T directed interaction network — [download](https://bioplex.hms.harvard.edu/data/BioPlex_3.0_293T_DirectedEdges.tsv) |
+| `intact_rap2b.tsv` | RAP2B interaction search export — [IntAct](https://www.ebi.ac.uk/intact/) |
+| `biogrid_rap2b.tsv` | RAP2B interaction search export — [BioGRID](https://thebiogrid.org/) |
+
+Reference datasets were obtained on 2026-12-05. Preserve the original snapshots, frozen API cache (`results/biology/api_cache/`) and API request log. The [input manifest](input_manifest.csv) records source URLs, dates, sizes and SHA-256 hashes. Live database exports may differ from the reference inputs.
+
+## Reproducibility
+
+**Latest local verification: PASS — 2026-12-07.** All 31 manifest entries passed integrity checks.
+
+From the project root, using the configured Python environment:
 
 ```bash
 python reproduce.py
 ```
 
-This is the documented reproduction command for the prepared submission. The submission must include the six raw inputs, the manifest, the frozen API cache and the reference outputs in `results/` and `data/processed/`. The script:
+On Windows, the equivalent is `.\.venv\Scripts\python.exe reproduce.py`; on Linux/macOS, `.venv/bin/python reproduce.py`.
 
-1. Verifies the sizes and SHA-256 hashes of all manifest entries and copies the inputs into a new directory under `reproduced/`.
-2. Executes all notebook code cells in order in that directory. API calls must be satisfied by the preserved cache.
-3. Checks that required outputs exist and that the generated and reference output file sets agree.
-4. Compares CSV tables numerically (`rtol=1e-9`, `atol=1e-15`), compares JSON and Markdown content, and checks that regenerated figures exist and are nonempty. The API log's `cached` column is handled separately because the reference may have made live requests; the replay must use cached responses. Figures are not compared pixel by pixel.
-5. Writes `reproduction_log.txt` and reports `PASS` if all checks succeed.
+The script verifies input sizes and hashes, stages inputs in a fresh directory, executes the notebook using frozen API responses, checks output file sets, compares CSVs numerically (`rtol=1e-9`, `atol=1e-15`) and compares JSON/Markdown content. Figures are checked for existence and nonzero size, not pixel equality. The API log's `cached` column is handled separately.
 
-An optional new output directory can be specified with `python reproduce.py --out reproduced/check-01`. The directory must not already exist. Reproduction requires additional disk space for input copies and generated outputs. It does not rebuild the report or presentation, which are separate submission documents.
+A new output directory can be specified with `python reproduce.py --out reproduced/check-01`. The directory must not already exist. Preserve the reference outputs in `results/` and `data/processed/`. The Random Forest reference uses `rf_n_jobs = 1`. Reproduction verifies agreement under the script's criteria in the tested environment; it does not rebuild the report or presentation.
 
-### Preparing reference outputs and a manifest (only if needed)
+See the [successful execution log](results/reproduction_log.txt).
 
-For an initial reference build, open `rap2b_analysis.ipynb`, choose the installed kernel and run **Restart Kernel → Run All**. A first uncached literature retrieval requires internet access. Save the notebook and preserve all generated outputs and cache files. The final reproducibility-tested configuration uses `rf_n_jobs = 1`.
+## Repository structure
 
-If no manifest has yet been created, run:
-
-```bash
-python reproduce.py --init-manifest
+```text
+.
+├── rap2b_analysis.ipynb     # Main analysis and screening function
+├── reproduce.py             # Clean reproduction
+├── requirements.txt         # Pinned dependencies
+├── input_manifest.csv       # Input provenance and hashes
+├── analysis_plan.md          # Methodology
+├── assistance_log.md         # Author and LLM contributions
+├── data/                     # Raw and processed data
+├── results/                  # Metrics, predictions, evidence and figures
+├── report/                   # Research report
+└── presentation/             # Presentation materials
 ```
 
-Supply the actual source URLs or documented source pages and access dates. This command creates a new manifest and refuses to overwrite an existing one. Do not regenerate the submitted manifest merely to bypass an input-integrity failure; investigate any changed input and document intentional updates.
-
-### Reproduction status
-
-A clean reproduction was executed on 2026-12-05 and returned `PASS`. After an initial discrepancy in Random Forest metrics, the final configuration was changed to single-worker execution and the reference analysis was rerun. The subsequent clean reproduction passed the script's output checks. This verifies reproducibility in the tested environment, not bitwise equivalence across arbitrary platforms. See `assistance_log.md` and `results/reproduction_log.txt` for the verification record.
-
-## Analysis workflow
-
-| Section | Purpose |
-|---|---|
-| a | Audit raw records, apply the fixed Luciferase and bait-gene exclusions, construct modelling/selection universes, quantify missingness. |
-| b | Define permitted predictors and two baselines; construct nested gene-grouped folds and check leakage. |
-| c | Tune and evaluate Ridge and Random Forest using held-out prey genes; report pooled and state-specific MAE and Spearman correlation. |
-| d | Compare predefined feature sets and investigate sensitivity to incomplete comparator coverage using training-only imputation. |
-| e | Interpret Ridge residuals, FDR sensitivity and family sharing; integrate background, DepMap/CCLE, BioPlex, IntAct/BioGRID and HEK293 evidence. |
-
-The primary predictors are the three comparator log10 NSAF measurements and a binary GDP/GTP state indicator. The target is RAP2B log10 NSAF. FDR is used for descriptive biological interpretation, not as a predictor. The random seed is 2027, with five outer and three inner GroupKFold splits. The complete settings and hyperparameter grids are specified in `analysis_plan.md` and the exported configuration files.
-
-## Main findings
-
-- The primary complete-case analysis includes 134 gene–state observations (103 unique genes): 98 GDP and 36 GTP. The sensitivity analysis expands coverage to 581 observations (449 unique genes).
-- The complete-case Ridge MAE is approximately 0.2896, compared with 0.2897 for the comparator-median baseline and 0.4580 for the training-mean baseline. The learned model provides little additional predictive value on complete cases. On the extended dataset, Ridge MAE is approximately 0.2507 versus 0.2675 for the comparator median. These differences are descriptive, not established statistical improvements.
-- At the primary FDR cutoff of 0.05, 4 of 5 selected RAP2B observations in GDP and 2 of 3 in GTP are shared with the comparator family.
-- RAP1GDS1 is the strongest supported family-shared candidate. CTNNA1 has substantial evidence of frequent background detection, while ANXA1 remains a provisional, unconfirmed RAP2B-only candidate under the primary selection rule.
-- No candidate is conclusively established as a unique RAP2B-specific direct binding partner.
-
-The exact final values, including Random Forest metrics, are recorded in the regenerated result tables rather than duplicated here.
-
-## Key outputs
+### Selected outputs
 
 | Output | Location |
 |---|---|
-| Audited records and source-row provenance | `data/processed/a549_audited_long.csv` |
-| Fixed Luciferase exclusion list | `data/processed/luciferase_background_exclusions.csv` |
-| Modelling table | `data/processed/a549_model_data.csv` |
-| Coverage | `results/audit/a549_coverage.csv` |
-| Gene splits | `results/validation/a549_outer_folds.csv`, `results/validation/a549_inner_folds.csv` |
-| Validation checks | `results/validation/a549_validation_summary.csv` |
-| Model settings | `results/models/a549_model_configuration.json` |
-| Out-of-fold predictions | `results/models/a549_oof_predictions.csv` |
-| Model comparison | `results/metrics/a549_model_comparison.csv` |
-| State-specific MAE | `results/metrics/a549_state_mae_matrix.csv` |
-| Sensitivity metrics | `results/metrics/a549_sensitivity_metrics.csv` |
-| Family sharing | `results/biology/a549_family_sharing_summary.csv` |
-| Threshold sensitivity | `results/biology/a549_threshold_sensitivity.csv` |
-| Eight evidence cards | `results/biology/a549_evidence_cards.md` |
-| Final biological assessment | `results/biology/a549_final_biological_assessment.csv` |
-| Final interpretation | `results/biology/a549_final_conclusions.md` |
-| Observed vs. predicted plot | `results/figures/a549_observed_vs_predicted.png` |
-| Ridge residual plot | `results/figures/a549_ridge_residual_plot.png` |
-| Comparator-feature-count curve | `results/figures/a549_feature_count_curve.png` |
+| Model performance | [Primary](results/metrics/a549_model_comparison.csv), [Extended](results/metrics/a549_sensitivity_metrics.csv) |
+| Out-of-fold predictions | [Primary](results/models/a549_oof_predictions.csv), [Extended](results/models/a549_sensitivity_oof.csv) |
+| Bootstrap intervals | [Summary](results/metrics/a549_review_bootstrap_summary.csv) |
+| Robustness checks | [Complete](results/metrics/a549_review_robustness_complete.csv), [Extended](results/metrics/a549_review_robustness_extended.csv) |
+| Biological assessment | [Candidate table](results/biology/a549_final_biological_assessment.csv) |
+| Evidence cards | [Eight candidates](results/biology/a549_evidence_cards.md) |
+| Reproduction | [Execution log](results/reproduction_log.txt) |
 
-## Interpretation and limitations
+## Limitations
 
-The complete-case analysis is affected by non-random missingness and unequal nucleotide-state coverage. Gene grouping prevents direct gene overlap between training and test partitions, but does not eliminate biological dependence between related proteins or members of the same complex. Performance estimates apply to held-out prey genes within the processed A549 study, not independent laboratories or cell contexts.
+- Non-random missingness and unequal nucleotide-state coverage limit the analysis. Gene grouping prevents direct gene overlap, but the limited manual family control does not eliminate all biological dependence.
+- Performance estimates apply to held-out prey genes within the processed A549 study, not independent laboratories or cell lines.
+- AP-MS co-purification, FDR selection and large residuals do not establish direct binding or specificity. CCLE normalized expression is not absolute abundance; BioPlex detection may reflect shared biology as well as technical background.
+- The same-study HEK293 comparison is not independent external validation. Missing evidence is not evidence of absence. Manual identifier screening does not establish peptide-level ambiguity, and screening thresholds require experimental validation.
 
-AP-MS co-purification, FDR selection and positive prediction residuals do not establish direct binding or biological specificity. Non-RAP detection may reflect shared biology as well as technical background. CCLE normalized protein expression is not an absolute abundance measurement. The HEK293 comparison uses the same study and lacks complete state and comparator information; it is not independent external validation. An unavailable measurement or publication is not proof of no interaction.
-
-## References and assistance
+## References and transparency
 
 - Kelly et al. (2020). *Combined Proteomic and Genetic Interaction Mapping Reveals New RAS Effector Pathways and Susceptibilities*. [PMID 32727735](https://pubmed.ncbi.nlm.nih.gov/32727735/).
-- Nusinow et al. (2020). *Quantitative Proteomics of the Cancer Cell Line Encyclopedia*. [CCLE data page](https://gygi.hms.harvard.edu/publications/ccle.html).
+- Morris et al. (2014). *Affinity purification–mass spectrometry and network analysis to understand protein–protein interactions*. [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4332878/).
+- Bernett et al. (2024). *Guiding questions to avoid data leakage in biological machine learning applications*. [Article](https://www.nature.com/articles/s41592-024-02362-y).
+- Pedregosa et al. (2011). *Scikit-learn: Machine Learning in Python*. [JMLR](https://jmlr.org/papers/v12/pedregosa11a.html).
+- Nusinow et al. (2020). *Quantitative Proteomics of the Cancer Cell Line Encyclopedia*. [CCLE](https://gygi.hms.harvard.edu/publications/ccle.html).
 - Luck et al. (2020). *A reference map of the human binary protein interactome*. [PMID 32296183](https://pubmed.ncbi.nlm.nih.gov/32296183/).
-- BioPlex, IntAct, BioGRID, UniProt and PubMed: source snapshots and literature evidence are documented in the manifest and biological outputs.
 
-LLM assistance and the student's contribution are described in `assistance_log.md`.
+Database provenance and functional literature are documented in the manifest and biological outputs. Author contributions and LLM assistance are disclosed in [assistance_log.md](assistance_log.md).
+
+**Author:** Artem Zykov

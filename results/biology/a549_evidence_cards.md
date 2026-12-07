@@ -33,6 +33,8 @@ Observed GTP − GDP: -0.9442 log10 NSAF units.
 
 Experimental selection status: RAP2B not selected. Ridge residual: 0.9403.
 
+Review: GTP − GDP = -0.9442. Not specified. Descriptive contrast; no predefined mechanism. Large positive Ridge residuals can reflect high observed signals; primary RAP2B FDR does not support this candidate. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
+
 **Functional literature (UniProt)**
 
 No functional publications retrieved from the UniProt FUNCTION annotation.
@@ -96,6 +98,8 @@ A complete observed GDP/GTP comparison is unavailable.
 **Biological interpretation:** May function as a specific light chain of unconventional myosin-10 (MYO10), also enhances MYO10 translation, possibly by acting as a chaperone for the emerging MYO10 heavy chain protein. May compete with calmodulin by binding, with different affinities, to cellular substrates
 
 Experimental selection status: RAP2B not selected. Ridge residual: 0.8464.
+
+Review: GTP − GDP = unavailable. Not specified. Missing paired signal; cannot assess. Residual ranking is not specificity; the missing GTP observation prevents state comparison. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
 
 **Functional literature (UniProt)**
 
@@ -162,6 +166,8 @@ Observed GTP − GDP: 0.3650 log10 NSAF units.
 
 Experimental selection status: Family shared. Ridge residual: 0.1059.
 
+Review: GTP − GDP = +0.3650. Not specified. Descriptive contrast; no predefined mechanism.  Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
+
 **Functional literature (UniProt)**
 
 - [PMID 8281145](https://pubmed.ncbi.nlm.nih.gov/8281145/): Cloning and expression of cDNA encoding human galactocerebrosidase, the enzyme deficient in globoid cell leukodystrophy.
@@ -227,6 +233,8 @@ Observed GTP − GDP: -0.0374 log10 NSAF units.
 
 Experimental selection status: Family shared. Ridge residual: 0.3220.
 
+Review: GTP − GDP = -0.0374. Not specified. Descriptive contrast; no predefined mechanism.  Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
+
 **Functional literature (UniProt)**
 
 - [PMID 15147733](https://pubmed.ncbi.nlm.nih.gov/15147733/): Molecular cloning and characterization of a novel dual-specificity phosphatase 23 gene from human fetal brain.
@@ -291,6 +299,8 @@ Observed GTP − GDP: 0.3035 log10 NSAF units.
 **Biological interpretation:** Exists either covalently attached to another protein, or free (unanchored). When covalently bound, it is conjugated to target proteins via an isopeptide bond either as a monomer (monoubiquitin), a polymer linked via different Lys residues of the ubiquitin (polyubiquitin chains) or a linear polymer linked via the initiator Met of the ubiquitin (linear polyubiquitin chains). Polyubiquitin chains, when attached to a target protein, have different functions depending on the Lys residue of the ubiquitin that is linked: Lys-6-linked may be involved in DNA repair; Lys-11-linked is involved in ERAD (endoplasmic reticulum-associated degradation) and in cell-cycle regulation; Lys-29-linked is involved in proteotoxic stress response and cell cycle; Lys-33-linked is involved in kinase modification; Lys-48-linked is involved in protein degradation via the proteasome; Lys-63-linked is involved in endocytosis, DNA-damage responses as well as in signaling processes leading to activation of the transcription factor NF-kappa-B. Linear polymer chains formed via attachment by the initiator Met lead to cell signaling. Ubiquitin is usually conjugated to Lys residues of target proteins, however, in rare cases, conjugation to Cys or Ser residues has been observed. When polyubiquitin is free (unanchored-polyubiquitin), it also has distinct roles, such as in activation of protein kinases, and in signaling
 
 Experimental selection status: Not assessable. An OOF prediction is unavailable. Shared ubiquitin sequences may complicate gene-specific protein identification.
+
+Review: GTP − GDP = +0.3035. Not specified. Descriptive contrast; no predefined mechanism. Shared ubiquitin sequences create a potential gene-level identification risk; no Ridge OOF residual is available. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
 
 **Functional literature (UniProt)**
 
@@ -358,6 +368,8 @@ Observed GTP − GDP: -0.4424 log10 NSAF units.
 
 Experimental selection status: Family shared. Ridge residual: 0.4315.
 
+Review: GTP − GDP = -0.4424. GEF hypothesis: approximately zero (no calibrated tolerance). Detected in both states; contrast not demonstrated equivalent. SmgGDS regulates multiple small GTPases, including RAP1A/RAP1B; exchange/chaperone biology supports a family-shared interpretation (PMID 1549351, 11948427; UniProt P52306). It does not establish identical GDP/GTP binding or direct RAP2B exchange. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
+
 **Functional literature (UniProt)**
 
 - [PMID 1549351](https://pubmed.ncbi.nlm.nih.gov/1549351/): Molecular cloning of the human cDNA for a stimulatory GDP/GTP exchange protein for c-Ki-ras p21 and smg p21.
@@ -424,6 +436,8 @@ Observed GTP − GDP: 0.9615 log10 NSAF units.
 
 Experimental selection status: RAP2B-only selected. Ridge residual: 0.3626.
 
+Review: GTP − GDP = +0.9615. Effector hypothesis: positive. Consistent with active-state enrichment, not proof. Annexin A1 is a membrane-associated protein; membrane organization and adhesion are plausible RAP-related themes, not proof of a RAP2B interaction. Positive state contrast is favorable but independent evidence is lacking. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
+
 **Functional literature (UniProt)**
 
 - [PMID 2532504](https://pubmed.ncbi.nlm.nih.gov/2532504/): A dimeric form of lipocortin-1 in human placenta.
@@ -489,6 +503,8 @@ Observed GTP − GDP: -0.4503 log10 NSAF units.
 **Biological interpretation:** Associates with the cytoplasmic domain of a variety of cadherins. The association of catenins to cadherins produces a complex which is linked to the actin filament network, and which seems to be of primary importance for cadherins cell-adhesion properties (PubMed:40983751). Can associate with both E- and N-cadherins. Originally believed to be a stable component of E-cadherin/catenin adhesion complexes and to mediate the linkage of cadherins to the actin cytoskeleton at adherens junctions. In contrast, cortical actin was found to be much more dynamic than E-cadherin/catenin complexes and CTNNA1 was shown not to bind to F-actin when assembled in the complex suggesting a different linkage between actin and adherens junctions components. The homodimeric form may regulate actin filament assembly and inhibit actin branching by competing with the Arp2/3 complex for binding to actin filaments. Involved in the regulation of WWTR1/TAZ, YAP1 and TGFB1-dependent SMAD2 and SMAD3 nuclear accumulation (By similarity). May play a crucial role in cell differentiation
 
 Experimental selection status: RAP2B-only selected. Ridge residual: 0.4890.
+
+Review: GTP − GDP = -0.4503. Effector hypothesis: positive. Does not support active-state enrichment. Alpha-catenin participates in adherens junctions, compatible with RAP-related adhesion biology (PMID 11847339). Negative state contrast and frequent background detections weaken an active-effector hypothesis. Across complete cases, residual–observed Pearson r=0.612, Spearman rho=0.592; a residual is not a specificity statistic.
 
 **Functional literature (UniProt)**
 

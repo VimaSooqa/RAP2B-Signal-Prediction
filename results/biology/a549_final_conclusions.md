@@ -15,8 +15,7 @@ expanded the dataset to 581 observations (4.34 times
 as many). Ridge MAE was 0.2507, versus 0.2675
 for the comparator median, a descriptive reduction of 6.27%.
 Thus, the near-equivalence observed on complete cases does not fully generalise
-to the expanded dataset. Statistical significance of the performance gain has
-not been established.
+to the expanded dataset. The original comparison was descriptive; conditional bootstrap and repeated-split results are reported below.
 
 #### Biological findings
 
@@ -65,3 +64,48 @@ evaluated samples. The biological evidence identifies RAP1GDS1 as a robust share
 association, raises concern about nonspecific CTNNA1 detection, and leaves ANXA1
 unconfirmed. **No candidate is conclusively established as a unique RAP2B-specific
 interaction partner.**
+
+#### Supplementary validation after review
+
+Extended-data paired gene bootstrap (1000 draws): Ridge minus median MAE
+= -0.01677, conditional 95% percentile interval
+[-0.02847, -0.00606]; the interval favors Ridge for these fixed OOF predictions.
+This does not account for complete retraining uncertainty or all biological dependence.
+Ridge beats median in 7/10 complete-case
+and 10/10 extended-data shuffled grouped splits.
+Manual family-grouped Ridge MAE = 0.2868 (complete) and
+0.2498 (extended), compared with original gene-grouped
+references 0.2896 and 0.2507. This limited control does not eliminate all homology or complex dependence.
+
+Ridge residual–observed Pearson r=0.6118, Spearman rho=0.5924.
+Large residuals may track signal strength and must not be interpreted as unique interactions.
+RAP1GDS1 contrast=-0.4424,
+CTNNA1=-0.4503,
+ANXA1=+0.9615 log10 NSAF.
+RAP1GDS1/SmgGDS regulates multiple small GTPases including RAP1A/RAP1B (PMID
+[1549351](https://pubmed.ncbi.nlm.nih.gov/1549351/),
+[11948427](https://pubmed.ncbi.nlm.nih.gov/11948427/)); this is mechanistically compatible with a shared association, but does not demonstrate equal nucleotide-state binding or RAP2B exchange.
+
+Kelly et al. ([PMID 32727735](https://pmc.ncbi.nlm.nih.gov/articles/PMC7710624/), Fig. 3)
+describe overlapping RAS/RAP effectors, preferential RAP2-family associations with RADIL,
+RALGEFs and RIN-family proteins, and membrane-associated signaling and trafficking.
+CTNNA1 and ANXA1 fit broad adhesion/membrane biology, consistent with the thematic context
+of RAP signaling, not independent validation of specific RAP2B binding. The same source
+supplied our data; concordance with it cannot be claimed as external validation.
+The manual identification screen flags 5/336
+target-selected genes (q≤0.10) for possible family/identifier issues. Actual peptide ambiguity is unverified.
+
+#### Practical screening protocol
+
+For a new gene-state observation with all four measurements, use the median of RAP1A,
+RAP1B and RAP2A as expected RAP2B. Flag |observed − expected| > 0.5 log10 NSAF
+for manual review (complete-case median-residual Q75=0.389,
+Q90=0.657). If its unfiltered BioPlex non-RAP detection frequency
+exceeds 10%, deprioritize it as potentially nonspecific; among eight investigated candidates,
+the 90th percentile is 10.8%.
+These illustrative thresholds are not validated classifiers. If signal or background data
+are unavailable, label the observation as not assessable or requiring review rather than
+assume zero. Review FDR, GDP/GTP contrasts, protein identity, and independent evidence
+before advancing any candidate. The extended-data Ridge advantage does not negate the
+simplicity of the median for complete-case screening. The BioPlex frequencies must be
+obtained for new genes; the existing candidate-only table is insufficient for arbitrary inputs.

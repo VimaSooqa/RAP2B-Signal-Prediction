@@ -1,4 +1,4 @@
-Verified and copied 30 input files.
+Verified and copied 31 input files.
 
 Executing notebook cell 3
 
@@ -48,6 +48,23 @@ Executing notebook cell 15
 [5 rows x 16 columns]
 
 Executing notebook cell 17
+        gene family_review_group  potential_identification_risk                              identification_status
+0      ABCB6          gene:ABCB6                          False  Not flagged in manual screen; peptide specific...
+1      ABCC1          gene:ABCC1                          False  Not flagged in manual screen; peptide specific...
+2      ABCC2          gene:ABCC2                          False  Not flagged in manual screen; peptide specific...
+3      ABCC3          gene:ABCC3                          False  Not flagged in manual screen; peptide specific...
+4      ABCC4          gene:ABCC4                          False  Not flagged in manual screen; peptide specific...
+..       ...                 ...                            ...                                                ...
+331    YIPF5          gene:YIPF5                          False  Not flagged in manual screen; peptide specific...
+332   ZCWPW1         gene:ZCWPW1                          False  Not flagged in manual screen; peptide specific...
+333  ZDHHC13        gene:ZDHHC13                          False  Not flagged in manual screen; peptide specific...
+334   ZNF783         gene:ZNF783                          False  Not flagged in manual screen; peptide specific...
+335     ZW10           gene:ZW10                          False  Not flagged in manual screen; peptide specific...
+
+[336 rows x 4 columns]
+Potential identification risks: 5 / 336 target-selected genes (q <= 0.10). Not a confirmed ambiguity rate.
+
+Executing notebook cell 19
 state                                      GDP          GTP
 Original records                   2592.000000  2595.000000
 Records after exclusions           2495.000000  2511.000000
@@ -64,7 +81,7 @@ Total selection coverage loss      1452.000000  1367.000000
 Target min                           -4.463940    -4.251503
 Target max                           -1.317865    -1.602820
 
-Executing notebook cell 18
+Executing notebook cell 20
    state measurement                 reason  Count
 0    GDP         FDR              Bait gene      8
 1    GDP         FDR  Luciferase background     89
@@ -79,13 +96,13 @@ Executing notebook cell 18
 10   GTP        NSAF  Luciferase background     76
 11   GTP        NSAF    Missing observation   3017
 
-Executing notebook cell 21
+Executing notebook cell 23
   state  Observations  Unique_genes  Mean_NSAF  Median_NSAF  Std_NSAF  Min_NSAF  Max_NSAF     Group
 0   GDP           669           669    -3.6304      -3.7127    0.3803   -4.1590   -1.5312  Excluded
 1   GDP            98            98    -2.9725      -2.9185    0.5785   -4.4639   -1.3179  Included
 2   GTP           692           692    -3.3746      -3.4467    0.4142   -3.9473   -1.2277  Excluded
 3   GTP            36            36    -2.8706      -2.8994    0.6015   -4.2515   -1.6028  Included
-<pandas.io.formats.style.Styler object at 0x0000023FFC09E510>
+<pandas.io.formats.style.Styler object at 0x000001B2BE00AE40>
        Valid_target  Included  Inclusion_rate  Excluded
 state                                                  
 GDP             767        98          0.1278       669
@@ -96,10 +113,10 @@ Excluded: 1361
 Unique genes: 1058
 Model converged: True
 
-Executing notebook cell 22
+Executing notebook cell 24
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 25
+Executing notebook cell 27
 Number of observations: 134
 Number of unique genes: 103
     x_RAP1A   x_RAP1B   x_RAP2A  state_indicator
@@ -109,9 +126,9 @@ Number of unique genes: 103
 3 -3.329269 -3.400958 -3.050418                0
 4 -3.423675 -3.273516 -2.810272                0
 
-Executing notebook cell 27
-
 Executing notebook cell 29
+
+Executing notebook cell 31
    Outer fold  Train rows  Test rows  Train genes  Test genes  Gene overlap
 0           1         107         27           83          20             0
 1           2         107         27           82          21             0
@@ -119,7 +136,7 @@ Executing notebook cell 29
 3           4         107         27           82          21             0
 4           5         108         26           83          20             0
 
-Executing notebook cell 31
+Executing notebook cell 33
     Outer fold  Inner fold  Train rows  Validation rows  Train genes  Validation genes  Gene overlap  Outer test gene overlap
 0            1           1          71               36           55                28             0                        0
 1            1           2          71               36           55                28             0                        0
@@ -137,10 +154,10 @@ Executing notebook cell 31
 13           5           2          72               36           55                28             0                        0
 14           5           3          72               36           55                28             0                        0
 
-Executing notebook cell 33
+Executing notebook cell 35
 All validation and data leakage checks passed.
 
-Executing notebook cell 35
+Executing notebook cell 37
     gene state   y_RAP2B  outer_fold  pred_training_mean  pred_comparator_median
 0   ACTB   GDP -2.544861           1           -2.931044               -2.122123
 1   ACTB   GTP -2.707435           1           -2.931044               -2.011503
@@ -165,7 +182,7 @@ Every observation tested once    True
 Complete baseline predictions    True
 Correct permitted predictors     True
 
-Executing notebook cell 38
+Executing notebook cell 40
    model__alpha
 0           0.1
 1           1.0
@@ -177,9 +194,9 @@ Executing notebook cell 38
 2          6                 3
 3          6                10
 
-Executing notebook cell 40
-
 Executing notebook cell 42
+
+Executing notebook cell 44
 Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.299792
 Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296003
 Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.263901
@@ -203,7 +220,7 @@ Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.295
 8   APRT   GDP  Ridge           3 -2.971865   -3.332837  0.360973  {"selected_parameters": {"model__alpha": 0.1},...
 9   APRT   GTP  Ridge           3 -3.095220   -3.144664  0.049443  {"selected_parameters": {"model__alpha": 0.1},...
 
-Executing notebook cell 44
+Executing notebook cell 46
 Random Forest | Outer fold 1 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 10} | Inner MAE: 0.362749
 Random Forest | Outer fold 2 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 3} | Inner MAE: 0.351218
 Random Forest | Outer fold 3 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 10} | Inner MAE: 0.297398
@@ -229,7 +246,7 @@ Random Forest | Outer fold 5 | Best parameters: {'max_depth': 3, 'min_samples_le
 8   APRT   GDP  Random Forest           3 -2.971865   -3.536140  0.564275  {"selected_parameters": {"max_depth": 3, "min_...
 9   APRT   GTP  Random Forest           3 -3.095220   -3.145364  0.050144  {"selected_parameters": {"max_depth": 3, "min_...
 
-Executing notebook cell 46
+Executing notebook cell 48
      gene state          model  outer_fold  observed  prediction  residual                                model_configuration
 0    ACTB   GDP  Training Mean           1 -2.544861   -2.931044  0.386182  {"method": "training_mean", "training_target_m...
 1    ACTB   GTP  Training Mean           1 -2.707435   -2.931044  0.223608  {"method": "training_mean", "training_target_m...
@@ -248,9 +265,9 @@ Comparator Median   134           103            5
 Ridge               134           103            5
 Random Forest       134           103            5
 
-Executing notebook cell 48
-
 Executing notebook cell 50
+
+Executing notebook cell 52
                Model  Unique genes    N     MAE  Spearman Spearman_status
 0      Training Mean           103  134  0.4580   -0.0898         Defined
 1  Comparator Median           103  134  0.2897    0.7526         Defined
@@ -278,7 +295,7 @@ Executing notebook cell 50
 18      Random Forest           4            21  27  0.3261    0.7742                          Defined
 19      Random Forest           5            20  26  0.2786    0.7176                          Defined
 
-Executing notebook cell 51
+Executing notebook cell 53
                Model  Unique genes    N  OOF_MAE  ...  Spearman_std  Spearman_defined_folds  Total_folds  Spearman_undefined_folds
 0      Training Mean           103  134   0.4580  ...           NaN                       0            5                         5
 1  Comparator Median           103  134   0.2897  ...        0.0854                       5            5                         0
@@ -287,7 +304,7 @@ Executing notebook cell 51
 
 [4 rows x 13 columns]
 
-Executing notebook cell 53
+Executing notebook cell 55
                Model State   N  OOF_MAE  ...  Spearman_std  Spearman_defined_folds  Total_folds  Spearman_undefined_folds
 0      Training Mean   GDP  98   0.4509  ...           NaN                       0            5                         5
 1      Training Mean   GTP  36   0.4773  ...           NaN                       0            5                         5
@@ -341,25 +358,59 @@ Executing notebook cell 53
 38      Random Forest   GTP           4   6  0.3490    0.6571                          Defined
 39      Random Forest   GTP           5   8  0.2637    0.5476                          Defined
 
-Executing notebook cell 54
+Executing notebook cell 56
 State             GDP     GTP
 Model                        
 Ridge          0.2867  0.2976
 Random Forest  0.3112  0.3503
 
-Executing notebook cell 56
-rap2b_analysis.ipynb:cell-56:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
-
 Executing notebook cell 58
+rap2b_analysis.ipynb:cell-58:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 60
 <IPython.core.display.Markdown object>
 
 Executing notebook cell 62
+     dataset     experiment  seed  ridge_MAE  median_MAE  delta_Ridge_minus_median  delta_vs_reference_Ridge
+0   complete  shuffled_gene  2027    0.28837     0.28974                  -0.00137                  -0.00127
+1   complete  shuffled_gene  2028    0.29489     0.28974                   0.00515                   0.00525
+2   complete  shuffled_gene  2029    0.28966     0.28974                  -0.00007                   0.00003
+3   complete  shuffled_gene  2030    0.30070     0.28974                   0.01097                   0.01106
+4   complete  shuffled_gene  2031    0.28405     0.28974                  -0.00568                  -0.00558
+5   complete  shuffled_gene  2032    0.28743     0.28974                  -0.00230                  -0.00221
+6   complete  shuffled_gene  2033    0.28398     0.28974                  -0.00576                  -0.00566
+7   complete  shuffled_gene  2034    0.28465     0.28974                  -0.00509                  -0.00499
+8   complete  shuffled_gene  2035    0.28664     0.28974                  -0.00309                  -0.00300
+9   complete  shuffled_gene  2036    0.29650     0.28974                   0.00676                   0.00686
+10  complete  manual_family    -1    0.28676     0.28974                  -0.00298                  -0.00288
+complete: Ridge beats median in 7/10 splits; distinct partitions: 10; manual multi-gene groups: 3.
+Family-grouped Ridge MAE: 0.2868; original gene-grouped reference: 0.2896.
+
+Executing notebook cell 66
    Comparator count                                    Features  Rows  Unique genes
 0                 1                    x_RAP2A, state_indicator   134           103
 1                 2           x_RAP2A, x_RAP1B, state_indicator   134           103
 2                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator   134           103
 
-Executing notebook cell 64
+Executing notebook cell 68
+         x_RAP1A  x_RAP1B  x_RAP2A  y_RAP2B
+x_RAP1A   1.0000   0.5980   0.7209   0.7087
+x_RAP1B   0.5980   1.0000   0.5252   0.5336
+x_RAP2A   0.7209   0.5252   1.0000   0.7701
+y_RAP2B   0.7087   0.5336   0.7701   1.0000
+         x_RAP1A  x_RAP1B  x_RAP2A  y_RAP2B
+x_RAP1A   1.0000   0.5763   0.7110   0.6753
+x_RAP1B   0.5763   1.0000   0.5147   0.5030
+x_RAP2A   0.7110   0.5147   1.0000   0.7394
+y_RAP2B   0.6753   0.5030   0.7394   1.0000
+rap2b_analysis.ipynb:cell-68:21: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+    signal  paired_genes  paired_mean_GTP_minus_GDP  pooled_mean_GTP_minus_GDP
+0  x_RAP1A            31                    -0.1288                     0.2176
+1  x_RAP1B            31                     0.0570                     0.3214
+2  x_RAP2A            31                    -0.1514                     0.0937
+3  y_RAP2B            31                    -0.1822                     0.1019
+
+Executing notebook cell 70
 Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.317938
 Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296533
 Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.278548
@@ -407,13 +458,13 @@ Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.295
 
 [15 rows x 11 columns]
 
-Executing notebook cell 66
+Executing notebook cell 72
    Comparator count                                    Features    N  OOF_MAE  MAE_mean  MAE_std
 0                 1                    x_RAP2A, state_indicator  134   0.3008    0.3009   0.0647
 1                 2           x_RAP2A, x_RAP1B, state_indicator  134   0.3008    0.3008   0.0629
 2                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator  134   0.2896    0.2894   0.0525
 
-Executing notebook cell 67
+Executing notebook cell 73
 Comparator count   MAE_1   MAE_2   MAE_3  Delta_2_vs_1  Delta_3_vs_2  Delta_3_vs_1
 Outer fold                                                                        
 1                 0.2092  0.2103  0.2469        0.0011        0.0367        0.0378
@@ -427,13 +478,16 @@ Delta_2_vs_1     -0.0001  0.0081
 Delta_3_vs_2     -0.0114  0.0303
 Delta_3_vs_1     -0.0115  0.0335
 
-Executing notebook cell 69
-rap2b_analysis.ipynb:cell-69:42: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Executing notebook cell 75
+rap2b_analysis.ipynb:cell-75:42: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
 
-Executing notebook cell 71
+Executing notebook cell 77
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 73
+Executing notebook cell 79
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 81
 comparator_count    2   3  Total
 state                           
 GDP               126  98    224
@@ -449,7 +503,7 @@ Unique genes: 449
 3           4         465        116          361          88             0
 4           5         465        116          359          90             0
 
-Executing notebook cell 74
+Executing notebook cell 82
 Ridge | Outer fold 1 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.263441
 Ridge | Outer fold 2 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.257575
 Ridge | Outer fold 3 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.239851
@@ -481,7 +535,7 @@ Random Forest | Outer fold 5 | Best parameters: {'model__max_depth': 6, 'model__
 3  ABCC3   GTP -3.107390           2           -3.195992               -3.435587
 4  ABCD3   GTP -2.948054           3           -3.185580               -3.213730
 
-Executing notebook cell 75
+Executing notebook cell 83
 Performance across sensitivity subsets
               Subset              Model  Observations     MAE  Spearman
 0     Complete cases      Training Mean           134  0.5064   -0.1384
@@ -510,8 +564,8 @@ Comparison on the original complete-case subset
 2              Ridge        0.2896             0.7574                 0.2872                      0.7595    -0.0024          0.0021
 3      Random Forest        0.3217             0.6899                 0.3083                      0.7198    -0.0134          0.0299
 
-Executing notebook cell 76
-rap2b_analysis.ipynb:cell-76:50: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Executing notebook cell 84
+rap2b_analysis.ipynb:cell-84:50: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
 State-specific sensitivity analysis
               Subset State              Model  Observations     MAE  Spearman
 0     Complete cases   GDP      Training Mean            98  0.4983   -0.1471
@@ -539,13 +593,40 @@ State-specific sensitivity analysis
 22  Extended dataset   GTP              Ridge           357  0.2354    0.7011
 23  Extended dataset   GTP      Random Forest           357  0.2387    0.6874
 
-Executing notebook cell 77
+Executing notebook cell 85
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 80
-rap2b_analysis.ipynb:cell-80:31: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Executing notebook cell 87
+    dataset  rows  genes  replicates  seed  delta_Ridge_minus_median  CI_lower  CI_upper
+0  complete   134    103        1000  2027                  -0.00010  -0.02476   0.02464
+1  extended   581    449        1000  2027                  -0.01677  -0.02847  -0.00606
+complete: delta=-0.00010; conditional 95% interval [-0.02476, 0.02464]
+extended: delta=-0.01677; conditional 95% interval [-0.02847, -0.00606]
+     dataset     experiment  seed  ridge_MAE  median_MAE  delta_Ridge_minus_median  delta_vs_reference_Ridge
+0   extended  shuffled_gene  2027    0.25287     0.26748                  -0.01461                   0.00216
+1   extended  shuffled_gene  2028    0.25151     0.26748                  -0.01597                   0.00080
+2   extended  shuffled_gene  2029    0.25074     0.26748                  -0.01674                   0.00003
+3   extended  shuffled_gene  2030    0.25296     0.26748                  -0.01452                   0.00225
+4   extended  shuffled_gene  2031    0.25278     0.26748                  -0.01470                   0.00207
+5   extended  shuffled_gene  2032    0.25186     0.26748                  -0.01563                   0.00114
+6   extended  shuffled_gene  2033    0.25409     0.26748                  -0.01339                   0.00338
+7   extended  shuffled_gene  2034    0.25005     0.26748                  -0.01743                  -0.00066
+8   extended  shuffled_gene  2035    0.25103     0.26748                  -0.01646                   0.00031
+9   extended  shuffled_gene  2036    0.25156     0.26748                  -0.01593                   0.00084
+10  extended  manual_family    -1    0.24983     0.26748                  -0.01765                  -0.00088
+extended: Ridge beats median in 10/10 splits; distinct partitions: 10; manual multi-gene groups: 3.
+Family-grouped Ridge MAE: 0.2498; original gene-grouped reference: 0.2507.
 
-Executing notebook cell 82
+Executing notebook cell 90
+rap2b_analysis.ipynb:cell-90:31: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 92
+               model  Pearson  Spearman  abs_q50  abs_q75  abs_q90  abs_q95  fraction_abs_gt_0_5
+0              Ridge   0.6118    0.5924   0.2556   0.3968   0.5276   0.7257               0.1119
+1  Comparator Median   0.6200    0.5988   0.2196   0.3892   0.6574   0.7728               0.1866
+rap2b_analysis.ipynb:cell-92:25: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 94
   state  fdr_cutoff  U_sel  RAP1A_selected  RAP1B_selected  RAP2A_selected  RAP2B_selected
 0   GDP        0.01     98               4               2               2               2
 1   GDP        0.05     98               7               5               5               5
@@ -554,7 +635,7 @@ Executing notebook cell 82
 4   GTP        0.05     36               5               3               2               3
 5   GTP        0.10     36               6               8               4               7
 
-Executing notebook cell 84
+Executing notebook cell 96
 Family sharing summary
   State  FDR cutoff  U_sel  RAP1A selected  ...  Family shared  RAP2B only  Shared fraction  RAP2B-only fraction
 0   GDP        0.01     98               4  ...              2           0              1.0                  0.0
@@ -595,13 +676,13 @@ Threshold sensitivity of selected genes
 15          SQOR   GDP   Not selected   Not selected  Family shared
 16         SYTL4   GTP   Not selected   Not selected  Family shared
 
-Executing notebook cell 85
+Executing notebook cell 97
   State  U_ML  U_sel  Intersection  Family shared at q=0.05  RAP2B only at q=0.05
 0   GDP    98     98            98                        4                     1
 1   GTP    36     36            36                        2                     1
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 87
+Executing notebook cell 99
 RAP2B-only candidates
        gene state  FDR_RAP2B     selection_status
 287   ANXA1   GTP   0.032047  RAP2B-only selected
@@ -612,7 +693,7 @@ Robust family-shared candidates
 1  RAP1GDS1   GTP  1.845543e-08    Family shared
 2    DUSP23   GDP  1.221545e-03    Family shared
 
-Executing notebook cell 88
+Executing notebook cell 100
                                      Category  Requested  Selected  Shortfall
 0                   Largest positive residual          2         2          0
 1  Family shared with small absolute residual          2         2          0
@@ -634,7 +715,7 @@ Original evidence cards: 5
 Additional biological cards: 3
 Total evidence cards: 8
 
-Executing notebook cell 90
+Executing notebook cell 102
 CALML5: completed
 CALML3: completed
 GALC: completed
@@ -673,8 +754,8 @@ CTNNA1: completed
 
 [17 rows x 6 columns]
 
-Executing notebook cell 91
-<pandas.io.formats.style.Styler object at 0x0000023FFBA74A50>
+Executing notebook cell 103
+<pandas.io.formats.style.Styler object at 0x000001B2BDF61450>
         gene state        q = 0.01        q = 0.05        q = 0.10
 0     CALML5   GDP    Not selected    Not selected    Not selected
 1     CALML5   GTP    Not selected    Not selected    Not selected
@@ -693,7 +774,23 @@ Executing notebook cell 91
 14    CTNNA1   GDP    Not selected      RAP2B only   Family shared
 15    CTNNA1   GTP  Not assessable  Not assessable  Not assessable
 
-Executing notebook cell 93
+Executing notebook cell 105
+       gene     GDP  ...                                 Expected_direction                               State_interpretation
+0     ANXA1 -3.1737  ...                      Effector hypothesis: positive  Consistent with active-state enrichment, not p...
+1    CALML3 -2.9839  ...                                      Not specified               Missing paired signal; cannot assess
+2    CALML5 -1.3179  ...                                      Not specified      Descriptive contrast; no predefined mechanism
+3    CTNNA1 -2.6957  ...                      Effector hypothesis: positive           Does not support active-state enrichment
+4    DUSP23 -2.8619  ...                                      Not specified      Descriptive contrast; no predefined mechanism
+5      GALC -3.4364  ...                                      Not specified      Descriptive contrast; no predefined mechanism
+6  RAP1GDS1 -1.9162  ...  GEF hypothesis: approximately zero (no calibra...  Detected in both states; contrast not demonstr...
+7       UBB -1.5312  ...                                      Not specified      Descriptive contrast; no predefined mechanism
+
+[8 rows x 6 columns]
+   queried_gene accession uniprot_gene_symbol aliases                 entry_type  reviewed  exact_primary_symbol
+0  LOC102724334                                        No human result for query     False                 False
+Do not equate an alias or a database match with peptide-level identification. The new API cache entry must be included in the input manifest for replay.
+
+Executing notebook cell 107
 Number of non-RAP baits: 10
 Non-RAP baits: HRAS, KRAS, NRAS, RADIL, RALA, RALB, RALGDS, RASGRF2, RGL1, RGL2
 Background analysis at q = 0.05
@@ -746,13 +843,13 @@ GALC           1     3     6
 RAP1GDS1       3     3     4
 UBB            0     0     0
 
-Executing notebook cell 94
-rap2b_analysis.ipynb:cell-94:63: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+Executing notebook cell 108
+rap2b_analysis.ipynb:cell-108:63: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
 
-Executing notebook cell 95
+Executing notebook cell 109
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 97
+Executing notebook cell 111
 Total protein records: 12755
 Valid protein records: 9777
 Unique genes: 9493
@@ -778,29 +875,45 @@ Candidate protein expression:
 9381    sp|P54803|GALC_HUMAN      GALC      8831    P54803           -0.020544              True
 3666  sp|P52306-5|GDS1_HUMAN  RAP1GDS1      2509  P52306-5           -0.464130              True
 
-Executing notebook cell 98
+Executing notebook cell 112
 Matched observations: 1266
 Matched genes: 892
   State  Observations  Pearson  Spearman
 0   GDP           644  -0.0261    0.0049
 1   GTP           622   0.0463    0.0561
-<pandas.io.formats.style.Styler object at 0x0000023FFB94ED50>
+<pandas.io.formats.style.Styler object at 0x000001B2BD77AFD0>
 R-squared: 0.0543
-<pandas.io.formats.style.Styler object at 0x0000023FFB94E0D0>
+<pandas.io.formats.style.Styler object at 0x000001B2BD77AFD0>
 
-Executing notebook cell 99
+Executing notebook cell 113
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 101
+Executing notebook cell 115
+<IPython.core.display.Markdown object>
+    signal  paired_genes  paired_mean_GTP_minus_GDP  pooled_mean_GTP_minus_GDP
+0  x_RAP1A            31                    -0.1288                     0.2176
+1  x_RAP1B            31                     0.0570                     0.3214
+2  x_RAP2A            31                    -0.1514                     0.0937
+3  y_RAP2B            31                    -0.1822                     0.1019
+
+Executing notebook cell 117
 Total unfiltered records: 5851900
 Unique baits in unfiltered data: 10128
 Filtered interaction records: 129687
-<pandas.io.formats.style.Styler object at 0x0000023FFB94DBD0>
+<pandas.io.formats.style.Styler object at 0x000001B2BD77BB10>
 
-Executing notebook cell 102
+Executing notebook cell 118
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 104
+Executing notebook cell 120
+   quantile  frequency
+0      0.50     0.0177
+1      0.75     0.0211
+2      0.90     0.1080
+3      0.95     0.2077
+Candidate frequencies above 10%: 1 / 8
+
+Executing notebook cell 122
 Total IntAct records: 52
 Total BioGRID records: 50
 Matched candidate records: 4
@@ -834,10 +947,10 @@ Empty DataFrame
 Columns: [gene, database, interaction_id, publication, author, method, interaction_type, negative, original_study, PMIDs, physical_evidence]
 Index: []
 
-Executing notebook cell 105
+Executing notebook cell 123
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 107
+Executing notebook cell 125
 HEK293 dataset shape: (5205, 6)
 Available comparators: ['RAP1B']
 Missing comparators: ['RAP1A', 'RAP2A']
@@ -873,9 +986,9 @@ HEK293 selected genes at q = 0.05
 2   FTSJ1  Unspecified        0.05  2.253473e-01  1.763946e-02  RAP2B selected, RAP1B not selected
 3    YBEY  Unspecified        0.05  1.283629e-01  4.556915e-02  RAP2B selected, RAP1B not selected
 
-Executing notebook cell 108
+Executing notebook cell 126
 HEK293 candidate replication
-<pandas.io.formats.style.Styler object at 0x0000023FFB94DD10>
+<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
 Raw candidate measurements and exclusions
        gene  Raw_records_RAP1B  Raw_records_RAP2B  ...         Raw_FDR_RAP2B     Exclusions_RAP1B     Exclusions_RAP2B
 0    CALML5                  2                  2  ...  4.729e-01; 6.271e-01  Ambiguous duplicate  Ambiguous duplicate
@@ -889,9 +1002,9 @@ Raw candidate measurements and exclusions
 
 [8 rows x 7 columns]
 
-Executing notebook cell 109
+Executing notebook cell 127
 HEK293 measurement concordance at q = 0.05
-<pandas.io.formats.style.Styler object at 0x0000023FFB94DD10>
+<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
 RAP2B cross-cell-line threshold sensitivity
 fdr_cutoff                  0.01                  0.05                  0.10
 gene                                                                        
@@ -904,27 +1017,66 @@ GALC              No measurement        No measurement        No measurement
 RAP1GDS1    All records selected  All records selected  All records selected
 UBB               No measurement        No measurement        No measurement
 
-Executing notebook cell 110
+Executing notebook cell 128
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 112
-       gene    A549_non_RAP  ...         HEK293_status                                  Final_verdict
-0  RAP1GDS1     3/4 (75.0%)  ...  All records selected               Robust family-shared association
-1    CTNNA1     3/6 (50.0%)  ...        No measurement                Potential nonspecific detection
-2     ANXA1    2/10 (20.0%)  ...   No records selected  Provisional RAP2B-only candidate, unconfirmed
-3    CALML5     0/10 (0.0%)  ...   No records selected                   Not supported at primary FDR
-4    CALML3      0/3 (0.0%)  ...   No records selected                   Not supported at primary FDR
-5      GALC     3/9 (33.3%)  ...        No measurement                          Family shared in A549
-6    DUSP23     4/6 (66.7%)  ...        No measurement                          Family shared in A549
-7       UBB  Not assessable  ...        No measurement       Insufficient evidence for classification
+Executing notebook cell 130
+       gene    A549_non_RAP  ...                                 Expected_direction                                  Final_verdict
+0  RAP1GDS1     3/4 (75.0%)  ...  GEF hypothesis: approximately zero (no calibra...               Robust family-shared association
+1    CTNNA1     3/6 (50.0%)  ...                      Effector hypothesis: positive                Potential nonspecific detection
+2     ANXA1    2/10 (20.0%)  ...                      Effector hypothesis: positive  Provisional RAP2B-only candidate, unconfirmed
+3    CALML5     0/10 (0.0%)  ...                                      Not specified                   Not supported at primary FDR
+4    CALML3      0/3 (0.0%)  ...                                      Not specified                   Not supported at primary FDR
+5      GALC     3/9 (33.3%)  ...                                      Not specified                          Family shared in A549
+6    DUSP23     4/6 (66.7%)  ...                                      Not specified                          Family shared in A549
+7       UBB  Not assessable  ...                                      Not specified       Insufficient evidence for classification
 
-[8 rows x 7 columns]
-<pandas.io.formats.style.Styler object at 0x0000023FFB94ED50>
+[8 rows x 9 columns]
+<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
 
-Executing notebook cell 114
+Executing notebook cell 132
+       gene  GTP_minus_GDP  ...                               State_interpretation                                  Final_verdict
+0  RAP1GDS1        -0.4424  ...  Detected in both states; contrast not demonstr...               Robust family-shared association
+1    CTNNA1        -0.4503  ...           Does not support active-state enrichment                Potential nonspecific detection
+2     ANXA1         0.9615  ...  Consistent with active-state enrichment, not p...  Provisional RAP2B-only candidate, unconfirmed
+3    CALML5        -0.9442  ...      Descriptive contrast; no predefined mechanism                   Not supported at primary FDR
+4    CALML3            NaN  ...               Missing paired signal; cannot assess                   Not supported at primary FDR
+5      GALC         0.3650  ...      Descriptive contrast; no predefined mechanism                          Family shared in A549
+6    DUSP23        -0.0374  ...      Descriptive contrast; no predefined mechanism                          Family shared in A549
+7       UBB         0.3035  ...      Descriptive contrast; no predefined mechanism       Insufficient evidence for classification
+
+[8 rows x 5 columns]
+rap2b_analysis.ipynb:cell-132:35: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+          A549 background  BioPlex background  DepMap residual  Independent literature  HEK293 concordance
+gene                                                                                                      
+RAP1GDS1             -1.0                   1              1.0                       1                 1.0
+CTNNA1               -1.0                  -1              1.0                       0                 NaN
+ANXA1                 1.0                   1              1.0                       0                -1.0
+CALML5                1.0                   1              NaN                       0                -1.0
+CALML3                1.0                   1              1.0                       0                -1.0
+GALC                  0.0                   1              0.0                       0                 NaN
+DUSP23               -1.0                   1              1.0                       0                 NaN
+UBB                   NaN                   1              NaN                       0                 NaN
 <IPython.core.display.Markdown object>
 
-Executing notebook cell 116
+Executing notebook cell 134
 <IPython.core.display.Markdown object>
-PASS: 93 CSV tables, 2 JSON files, 2 Markdown files matched; 5 figures regenerated (not pixel-compared).
+
+Executing notebook cell 136
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 138
+screen_status
+Below residual threshold         109
+Background unknown: review        22
+Manual review candidate            2
+High background: deprioritize      1
+Name: count, dtype: int64
+      gene state   y_RAP2B   x_RAP1A  ...  BioPlex_frequency  expected_median  median_residual            screen_status
+22  CALML3   GDP -2.983913 -3.534907  ...           0.020642        -3.534907         0.550994  Manual review candidate
+23  CALML5   GDP -1.317865 -2.379945  ...           0.013136        -2.128358         0.810494  Manual review candidate
+
+[2 rows x 10 columns]
+<IPython.core.display.Markdown object>
+PASS: 110 CSV tables, 2 JSON files, 2 Markdown files matched; 8 figures regenerated (not pixel-compared).
 PASS: clean reproduction

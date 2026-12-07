@@ -1,0 +1,9 @@
+gene,A549 background,BioPlex background,DepMap residual,Independent literature,HEK293 concordance
+RAP1GDS1,-1.0,1,1.0,1,1.0
+CTNNA1,-1.0,-1,1.0,0,
+ANXA1,1.0,1,1.0,0,-1.0
+CALML5,1.0,1,,0,-1.0
+CALML3,1.0,1,1.0,0,-1.0
+GALC,0.0,1,0.0,0,
+DUSP23,-1.0,1,1.0,0,
+UBB,,1,,0,

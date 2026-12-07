@@ -1,0 +1,9 @@
+gene,GDP,GTP,GTP_minus_GDP,Expected_direction,State_interpretation
+ANXA1,-3.17371188697004,-2.21222670422694,0.9614851827430999,Effector hypothesis: positive,"Consistent with active-state enrichment, not proof"
+CALML3,-2.98391331564522,,,Not specified,Missing paired signal; cannot assess
+CALML5,-1.31786464678836,-2.26204123838444,-0.9441765915960803,Not specified,Descriptive contrast; no predefined mechanism
+CTNNA1,-2.69571931432246,-3.14604083194027,-0.45032151761781014,Effector hypothesis: positive,Does not support active-state enrichment
+DUSP23,-2.86187956968033,-2.89932072883316,-0.03744115915282986,Not specified,Descriptive contrast; no predefined mechanism
+GALC,-3.43638601552764,-3.07133953825772,0.36504647726991957,Not specified,Descriptive contrast; no predefined mechanism
+RAP1GDS1,-1.91618066728425,-2.35856239371125,-0.4423817264269998,GEF hypothesis: approximately zero (no calibrated tolerance),Detected in both states; contrast not demonstrated equivalent
+UBB,-1.53124208675318,-1.22774774692143,0.30349433983175,Not specified,Descriptive contrast; no predefined mechanism
