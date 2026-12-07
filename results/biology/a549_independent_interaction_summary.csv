@@ -1,0 +1,9 @@
+gene,IntAct_records,BioGRID_records,Kelly_records_excluded,Independent_publications,PMIDs,Methods,Independent_support
+ANXA1,0,0,0,0,,,No qualifying evidence retrieved
+CALML3,0,0,0,0,,,No qualifying evidence retrieved
+CALML5,0,0,0,0,,,No qualifying evidence retrieved
+CTNNA1,0,0,0,0,,,No qualifying evidence retrieved
+DUSP23,0,0,0,0,,,No qualifying evidence retrieved
+GALC,0,0,0,0,,,No qualifying evidence retrieved
+RAP1GDS1,3,1,0,1,32296183,"Two-hybrid; psi-mi:""MI:0397""(two hybrid array); psi-mi:""MI:1112""(two hybrid prey pooling approach); psi-mi:""MI:1356""(validated two hybrid)",Database evidence found
+UBB,0,0,0,0,,,No qualifying evidence retrieved

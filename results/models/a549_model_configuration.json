@@ -55,7 +55,7 @@
             "min_weight_fraction_leaf": 0.0,
             "monotonic_cst": null,
             "n_estimators": 300,
-            "n_jobs": -1,
+            "n_jobs": 1,
             "oob_score": false,
             "random_state": 2027,
             "verbose": 0,
@@ -82,11 +82,15 @@
     },
     "library_versions": {
         "Python": "3.13.17",
-        "NumPy": "2.5.5",
-        "Pandas": "3.1.2",
-        "SciPy": "1.18.1",
-        "Scikit-learn": "1.9.1",
-        "Matplotlib": "3.11.2",
-        "Openpyxl": "3.1.5"
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.9.1",
+        "matplotlib": "3.11.2",
+        "openpyxl": "3.1.5",
+        "statsmodels": "0.15.0",
+        "requests": "2.34.2",
+        "jinja2": "3.1.6",
+        "ipython": "9.19.1"
     }
 }

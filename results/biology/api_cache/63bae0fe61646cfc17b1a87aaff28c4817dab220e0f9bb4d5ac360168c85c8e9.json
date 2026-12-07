@@ -1,0 +1,333 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=1549351%2C11948427%2C12551911&retmode=json",
+  "retrieved_at": "2026-12-05T18:12:26.174003+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "1549351",
+        "11948427",
+        "12551911"
+      ],
+      "1549351": {
+        "uid": "1549351",
+        "pubdate": "1992 Feb",
+        "epubdate": "",
+        "source": "Oncogene",
+        "authors": [
+          {
+            "name": "Kikuchi A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kaibuchi K",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hori Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Nonaka H",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sakoda T",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kawamura M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mizuno T",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Takai Y",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Takai Y",
+        "title": "Molecular cloning of the human cDNA for a stimulatory GDP/GTP exchange protein for c-Ki-ras p21 and smg p21.",
+        "sorttitle": "molecular cloning of the human cdna for a stimulatory gdp gtp exchange protein for c ki ras p21 and smg p21",
+        "volume": "7",
+        "issue": "2",
+        "pages": "289-93",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "8711562",
+        "issn": "0950-9232",
+        "essn": "",
+        "pubtype": [
+          "Comparative Study",
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "1549351"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "1992/02/01 00:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "1992/02/01 00:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "1992/02/01 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "Oncogene",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "1992/02/01 00:00",
+        "sortfirstauthor": "Kikuchi A",
+        "vernaculartitle": ""
+      },
+      "11948427": {
+        "uid": "11948427",
+        "pubdate": "2002 Apr 4",
+        "epubdate": "",
+        "source": "Oncogene",
+        "authors": [
+          {
+            "name": "Vikis HG",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Stewart S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Guan KL",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Guan KL",
+        "title": "SmgGDS displays differential binding and exchange activity towards different Ras isoforms.",
+        "sorttitle": "smggds displays differential binding and exchange activity towards different ras isoforms",
+        "volume": "21",
+        "issue": "15",
+        "pages": "2425-32",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "8711562",
+        "issn": "0950-9232",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "11948427"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/sj.onc.1205306"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "received",
+            "date": "2001/10/04 00:00"
+          },
+          {
+            "pubstatus": "revised",
+            "date": "2002/01/02 00:00"
+          },
+          {
+            "pubstatus": "accepted",
+            "date": "2002/01/08 00:00"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2002/04/12 10:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2002/05/01 10:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2002/04/12 10:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "Oncogene",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2002/04/04 00:00",
+        "sortfirstauthor": "Vikis HG",
+        "vernaculartitle": ""
+      },
+      "12551911": {
+        "uid": "12551911",
+        "pubdate": "2003 Apr 4",
+        "epubdate": "2003 Jan 27",
+        "source": "J Biol Chem",
+        "authors": [
+          {
+            "name": "Lanning CC",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ruiz-Velasco R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Williams CL",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Williams CL",
+        "title": "Novel mechanism of the co-regulation of nuclear transport of SmgGDS and Rac1.",
+        "sorttitle": "novel mechanism of the co regulation of nuclear transport of smggds and rac1",
+        "volume": "278",
+        "issue": "14",
+        "pages": "12495-506",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "2985121R",
+        "issn": "0021-9258",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "12551911"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1074/jbc.M211286200"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "S0021-9258(19)64849-0"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "2003/01/29 04:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2003/05/20 05:00"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2003/01/29 04:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "The Journal of biological chemistry",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2003/04/04 00:00",
+        "sortfirstauthor": "Lanning CC",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

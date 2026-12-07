@@ -1,0 +1,143 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,top=19mm,bottom=19mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,booktabs,tabularx,array,xcolor,hyperref,pgfplots,fancyhdr}
+\pgfplotsset{compat=1.18}
+\definecolor{navy}{HTML}{20354B}
+\definecolor{muted}{HTML}{526474}
+\definecolor{accent}{HTML}{176C76}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=navy}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\headheight}{14pt}
+\setlength{\headsep}{7pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted}AI IN OMICS \; / \; RAP2B AP-MS}
+\fancyhead[R]{}
+\fancyfoot[L]{}
+\fancyfoot[R]{\small\color{muted}\thepage\ / 4}
+\renewcommand{\headrulewidth}{0.3pt}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{navy}}{\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{3pt}
+\newcommand{\subhead}[1]{\par\textbf{\color{navy}#1}\par\vspace{-2pt}}
+\newcommand{\tabcap}[1]{\par\smallskip{\small\color{muted}#1}\par\smallskip}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\begin{document}
+{\LARGE\bfseries\color{navy}Predicting RAP2B interaction signals\\from related RAP-family proteins\par}
+\vspace{3pt}
+{\large\color{muted}A grouped regression and biological evidence analysis in A549\par}
+\vspace{5pt}
+\textbf{Abstract.} This study tests whether RAP1A, RAP1B and RAP2A AP-MS measurements predict the recorded RAP2B prey signal. On 134 complete gene--state observations, Ridge regression achieves an out-of-fold MAE of 0.2896 and Spearman correlation of 0.7574, nearly matching a comparator-median baseline (MAE 0.2897). Relaxing comparator coverage expands the sample to 581 observations and yields a larger descriptive advantage for Ridge (MAE 0.2507 versus 0.2675). Biological follow-up identifies RAP1GDS1 as a robust family-shared association, while CTNNA1 and ANXA1 remain unconfirmed as RAP2B-specific partners.
+
+\section{Biological question and prediction task}
+RAP2B is studied as a bait in affinity-purification mass spectrometry (AP-MS). The prey signal may reflect a direct interaction, co-membership of a protein complex or experimental background. Using Supplementary Table 2 of Kelly et al. [1], the objective is to predict the measured RAP2B signal for held-out prey genes and investigate observations with large prediction errors. The response is the published $\log_{10}$ NSAF (normalized spectral abundance factor), not the intracellular abundance of RAP2B. It is not log-transformed again.
+
+For prey gene $g$ and nucleotide state $s\in\{\mathrm{GDP},\mathrm{GTP}\}$, the predictors and target are
+\[
+ x_{g,s}=(\mathrm{NSAF}_{\mathrm{RAP1A}},\mathrm{NSAF}_{\mathrm{RAP1B}},\mathrm{NSAF}_{\mathrm{RAP2A}},\mathbf{1}_{s=\mathrm{GTP}}),\qquad
+ y_{g,s}=\mathrm{NSAF}_{\mathrm{RAP2B}},
+\]
+where NSAF denotes the already log-transformed published field. Gene symbols, source-row identifiers and FDR are retained for audit and interpretation, but excluded from the predictive features.
+
+\section{Data audit and validation design}
+The A549 four-bait panel contains 5,187 original records. A fixed Luciferase background list (85 genes, derived at FDR $\leq 0.10$) removes 165 panel records; 16 bait-gene records are also excluded. No ambiguous duplicate panel keys or invalid recorded NSAF/FDR values are found in this audit. Missing observations are never replaced with zero. The remaining 5,006 records retain original workbook row identifiers.
+
+The modelling universe $U_{\mathrm{ML}}$ requires finite signals for all four baits; the selection universe $U_{\mathrm{sel}}$ independently requires valid FDR values. Both contain 98 GDP and 36 GTP observations in this dataset, representing 103 unique genes. Five outer and three inner GroupKFold splits group by prey gene. Thus, both states of a gene stay in the same partition. The outer test data are not used in hyperparameter selection, scaling or imputation; each eligible observation receives one held-out prediction per method. Seed 2027 is fixed for stochastic operations, and the actual gene splits are exported.
+
+Although gene grouping prevents direct overlap of prey identities between train and test, homologous proteins and members of the same complex may remain statistically dependent. Shared sample preparation, bait purification, normalization and upstream background filtering can also induce correlated signals. The model estimates performance for held-out prey genes \emph{within the processed A549 dataset}, not transfer to a new laboratory or cell context.
+
+\newpage
+\section{Predictive performance and feature analysis}
+The training-mean baseline uses the outer-training mean target; the comparator-median baseline uses the median of the observed RAP measurements for each test row. Ridge regression uses training-only standardization with $\alpha\in\{0.1,1,10,100\}$. Random Forest uses 300 trees, depth $\in\{3,6\}$ and minimum leaf size $\in\{3,10\}$. Hyperparameters minimize mean inner-validation MAE. Performance is measured using pooled out-of-fold MAE and Spearman rank correlation.
+
+\tabcap{Table 1. Primary complete-case performance (134 observations; 103 genes). GDP and GTP columns are state-specific MAE.}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}\toprule
+Method & Overall MAE & Spearman & GDP & GTP\\\midrule
+Training mean & 0.4580 & $-0.0898$ & 0.4509 & 0.4773\\
+Comparator median & 0.2897 & 0.7526 & 0.2834 & 0.3069\\
+Ridge & \textbf{0.2896} & \textbf{0.7574} & 0.2867 & 0.2976\\
+Random Forest$^*$ & $\sim$0.32 & $\sim$0.69 & $\sim$0.31 & $\sim$0.35\\\bottomrule
+\end{tabularx}
+{\footnotesize $^*$Approximate Random Forest figures from the available pre-final execution; the exact metrics after single-thread reproduction are retained in the project's CSV outputs.\par}
+
+Ridge reduces MAE by approximately 37\% relative to the training mean, but the improvement over the comparator median is negligible on complete cases. Random Forest does not improve the primary comparison in the available execution. State-specific results show that Ridge improves on the median in GTP but not GDP. The low GTP sample size limits interpretation. The training-mean correlation within any individual fold is undefined because its predictions are constant.
+
+\begin{minipage}[t]{0.49\linewidth}
+\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth,height=4.5cm, ymin=0.282,ymax=0.306, xmin=0.8,xmax=3.2,xtick={1,2,3},ytick={0.285,0.29,0.295,0.30,0.305}, ylabel={OOF MAE},xlabel={Comparator count},tick label style={font=\scriptsize},label style={font=\small},grid=major,grid style={gray!18},axis line style={muted},scaled y ticks=false,yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=3}]
+\addplot[accent,thick,mark=*,mark size=2.4pt] coordinates {(1,0.3008) (2,0.3008) (3,0.2896)};
+\end{axis}
+\end{tikzpicture}
+{\footnotesize\color{muted}Figure 1. Ridge feature-count curve; state is always included.\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}
+\vspace{0pt}
+Adding RAP1B to RAP2A leaves the rounded MAE unchanged (0.3008). Adding RAP1A reduces it to 0.2896 on identical rows and folds. The mean paired fold difference for three versus one comparator is $-0.0115$ (SD 0.0335). Additional features help modestly on average, not uniformly across folds.
+\end{minipage}
+
+\section{Missingness and sensitivity analysis}
+Of 2,953 original gene--state pairs, only 1,495 have valid targets after the audit. Only 134 of these (8.96\%) meet the complete-case rule: 98/767 GDP (12.78\%) versus 36/728 GTP (4.95\%). Included records have stronger mean target signals than excluded records in both states. A binomial regression with gene-clustered standard errors associates inclusion with target intensity (odds ratio 12.44 per log-NSAF unit) and GTP state (odds ratio 0.184 relative to GDP). Complete-case selection is therefore not random within the observed-target subset; missing targets themselves remain unassessed.
+
+Requiring at least two comparator measurements yields 581 observations (449 genes), including 447 newly eligible rows. Original gene assignments are preserved; median imputation is fitted inside training folds. On the extended dataset Ridge achieves MAE 0.2507 versus 0.2675 for the comparator median (about 6.3\% lower). On newly included rows the values are 0.2398 and 0.2608. The gain is descriptive, not a significance claim; overall scores across different eligible populations are not directly comparable.
+
+\newpage
+\section{Biological interpretation of prediction errors}
+For each eligible observation, the Ridge residual is $r_{g,s}=y_{g,s}-\hat{y}^{\mathrm{OOF}}_{g,s}$. A positive residual indicates underprediction, not a calibrated measure of specificity. Family sharing is assessed independently using published FDR values within $U_{\mathrm{sel}}$. A selected RAP2B prey is family-shared if at least one comparator also passes the same cutoff.
+
+\tabcap{Table 2. RAP2B selected observations and their overlap with the comparator union; denominators are 98 GDP and 36 GTP eligible pairs.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+ & \multicolumn{3}{c}{GDP} & \multicolumn{3}{c}{GTP}\\\cmidrule(lr){2-4}\cmidrule(l){5-7}
+FDR cutoff & Selected & Shared & Only & Selected & Shared & Only\\\midrule
+0.01 & 2 & 2 & 0 & 1 & 1 & 0\\
+0.05 & 5 & 4 & 1 & 3 & 2 & 1\\
+0.10 & 10 & 10 & 0 & 7 & 6 & 1\\\bottomrule
+\end{tabular*}
+
+At the primary cutoff, 80\% of selected GDP and 67\% of selected GTP observations are family-shared. CTNNA1 (GDP) and ANXA1 (GTP) are RAP2B-only selected at 0.05 but become shared at 0.10. RNH1 is the remaining GTP-only selection at 0.10. The selected sets are small and sensitive to the threshold. Neither failure to pass FDR nor missing data establishes absence of an interaction.
+
+\tabcap{Table 3. Integrated assessment of the five assignment-defined and three follow-up evidence-card candidates.}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}l l X@{}}\toprule
+Gene & Main observation & Evidence-based interpretation\\\midrule
+CALML5 & GDP residual $+0.9403$ & Large underprediction; FDR 0.1123, not selected.\\
+CALML3 & GDP residual $+0.8464$ & Large underprediction; FDR 0.3922, not selected.\\
+GALC & GTP residual $+0.1059$ & Family-shared at the primary cutoff.\\
+DUSP23 & GDP residual $+0.3220$ & Family-shared; GDP selection robust to cutoffs.\\
+UBB & GTP signal $-1.2277$ & RAP1B/RAP2A unavailable; protein identity and specificity remain uncertain.\\
+RAP1GDS1 & GDP and GTP selected & Robust family-shared association; independent evidence.\\
+CTNNA1 & GDP FDR 0.04091 & Possible nonspecific detection; no independent confirmation retrieved.\\
+ANXA1 & GTP FDR 0.03205 & Provisional RAP2B-only candidate; unconfirmed.\\\bottomrule
+\end{tabularx}
+\renewcommand{\arraystretch}{1}
+
+\subhead{Independent and background evidence}
+All eight candidates were mapped to reviewed human UniProt records. Functional annotations and their publications are distinguished from independent physical interaction evidence. In A549, RAP1GDS1 passes the primary cutoff for 3/4 measured non-panel baits, CTNNA1 for 3/6, and ANXA1 for 2/10. Such detection may reflect shared biology as well as technical background. BioPlex HEK293T [3] shows CTNNA1 across 3,112 non-panel baits in unfiltered data (about 30.7\%), versus 228 for ANXA1 and 183 for RAP1GDS1; the corresponding filtered counts are 5, 21 and 39. The networks represent different evidence levels, not a direct probability of contamination. CTNNA1 merits particular caution. IntAct/BioGRID provide four qualifying RAP2B--RAP1GDS1 records, all tracing to one independent two-hybrid publication (Luck et al. [4], PMID 32296183). No qualifying independent publication was retrieved for the other seven candidates; this is not evidence that none exists.
+
+\newpage
+\section{Expression, cell context and limitations}
+The CCLE/DepMap normalized A549 protein expression dataset [2] matches 1,266 target observations (892 genes). A state-adjusted linear regression finds no significant association between normalized expression and RAP2B signal ($p=0.8074$; model $R^2=0.0543$). The state-specific correlations are close to zero. This does not exclude a role for absolute protein abundance because normalized expression is not an absolute concentration measurement.
+
+The HEK293 sheet of the same Kelly study contains only RAP1B and RAP2B among the primary panel, no resolved nucleotide states and no Luciferase control. After removing ambiguous records, 80 pairs are eligible for a reduced-panel comparison. A separate raw-record concordance check shows that both RAP1GDS1 RAP2B records pass FDR 0.01, whereas neither ANXA1 record passes 0.10; CTNNA1 has no available measurement. These are same-study observations in a different cell context, not independent external validation or independent replicate measurements. They cannot establish state-specific reproducibility.
+
+The analysis does not measure total-protein abundance changes or effects of particular RAP2B variants; AP-MS co-purification and large residuals cannot establish direct binding or causal effects. Gene-symbol mapping, including ambiguous polyubiquitin assignments, also limits interpretation.
+
+\section{Reproducibility and contribution}
+The notebook is the single analysis implementation. The repository includes pinned dependencies, input SHA-256 hashes, source-row provenance, the analysis plan (retrospectively documented), actual gene splits, cached API responses, tables, out-of-fold predictions, figures and eight evidence cards. Automated checks cover missing or non-finite targets, ambiguous records, permitted feature names, gene separation, and complete outer-test prediction coverage.
+
+The command \code{python reproduce.py} rebuilds the study in a clean output directory and compares outputs against the saved reference. An initial run detected a Random Forest fold-4 MAE difference (0.3261 versus 0.3277). After setting \code{rf\_n\_jobs = 1}, regenerating the reference and rerunning, the local terminal reported \textbf{PASS} on 5 December 2026. This demonstrates agreement under the script's comparison criteria in that environment, not universal bitwise reproducibility. The retained log documents the successful run.
+
+The student implemented and verified the computational workflow with LLM support, obtained the input snapshots and performed local execution and reproduction. ChatGPT assistance focused particularly on biological context and interpretation, with additional support for code, debugging and documentation. The numerical check above is one example of verification of LLM-assisted work. The assistance log documents these contributions; standard library implementations are used for regression and validation.
+
+\subhead{Conclusion}
+Related RAP measurements carry substantial predictive information, much of which is captured by a simple median baseline. Extended coverage improves the practical advantage of Ridge, but no unique RAP2B-specific partner is conclusively established. RAP1GDS1 is the strongest supported family-shared candidate; CTNNA1 and ANXA1 require additional targeted evidence.
+
+{\small\textbf{\color{navy}References}\par
+[1] Kelly et al. (2020). Combined Proteomic and Genetic Interaction Mapping Reveals New RAS Effector Pathways and Susceptibilities. \href{https://pubmed.ncbi.nlm.nih.gov/32727735/}{PMID 32727735}.\par
+[2] Nusinow et al. (2020). Quantitative Proteomics of the Cancer Cell Line Encyclopedia. \href{https://gygi.hms.harvard.edu/publications/ccle.html}{CCLE data}.\par
+[3] BioPlex 3.0 HEK293T, \href{https://bioplex.hms.harvard.edu/interactions.php}{interaction data}.\par
+[4] Luck et al. (2020). A reference map of the human binary protein interactome. \href{https://pubmed.ncbi.nlm.nih.gov/32296183/}{PMID 32296183}.\par
+Additional database sources: UniProt, PubMed, IntAct and BioGRID; records and source URLs are preserved in the repository.\par}
+\end{document}

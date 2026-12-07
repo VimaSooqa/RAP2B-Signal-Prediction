@@ -1,0 +1,25 @@
+gene,fdr_cutoff,bait_group,total_baits,measured_baits,selected_baits,unmeasured_baits,selected_fraction,selected_bait_names
+ANXA1,0.05,RAP family,4,4,1,0,0.25,RAP2B
+ANXA1,0.05,Unrelated baits,10,10,2,0,0.2,"KRAS, RALA"
+ANXA1,0.05,Luciferase control,1,1,0,0,0.0,
+CALML3,0.05,RAP family,4,4,0,0,0.0,
+CALML3,0.05,Unrelated baits,10,3,0,7,0.0,
+CALML3,0.05,Luciferase control,1,1,0,0,0.0,
+CALML5,0.05,RAP family,4,4,0,0,0.0,
+CALML5,0.05,Unrelated baits,10,10,0,0,0.0,
+CALML5,0.05,Luciferase control,1,1,0,0,0.0,
+CTNNA1,0.05,RAP family,4,4,2,0,0.5,"RAP1A, RAP2B"
+CTNNA1,0.05,Unrelated baits,10,6,3,4,0.5,"HRAS, NRAS, RADIL"
+CTNNA1,0.05,Luciferase control,1,1,0,0,0.0,
+DUSP23,0.05,RAP family,4,4,3,0,0.75,"RAP1B, RAP2A, RAP2B"
+DUSP23,0.05,Unrelated baits,10,6,4,4,0.6666666666666666,"HRAS, NRAS, RALGDS, RGL1"
+DUSP23,0.05,Luciferase control,1,0,0,1,,
+GALC,0.05,RAP family,4,4,4,0,1.0,"RAP1A, RAP1B, RAP2A, RAP2B"
+GALC,0.05,Unrelated baits,10,9,3,1,0.3333333333333333,"KRAS, RALGDS, RGL2"
+GALC,0.05,Luciferase control,1,1,0,0,0.0,
+RAP1GDS1,0.05,RAP family,4,4,4,0,1.0,"RAP1A, RAP1B, RAP2A, RAP2B"
+RAP1GDS1,0.05,Unrelated baits,10,4,3,6,0.75,"HRAS, KRAS, NRAS"
+RAP1GDS1,0.05,Luciferase control,1,0,0,1,,
+UBB,0.05,RAP family,4,2,2,2,1.0,"RAP1A, RAP2B"
+UBB,0.05,Unrelated baits,10,0,0,10,,
+UBB,0.05,Luciferase control,1,0,0,1,,

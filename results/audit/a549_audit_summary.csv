@@ -1,4 +1,7 @@
 exclusion_reason,count
 Included,5006
+Missing prey identifier,0
+Unresolved nucleotide state,0
 Luciferase background,165
 Bait gene,16
+Ambiguous duplicate,0

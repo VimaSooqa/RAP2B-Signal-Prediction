@@ -1,0 +1,316 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=25653389%2C40983751&retmode=json",
+  "retrieved_at": "2026-12-05T18:12:30.856309+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "25653389",
+        "40983751"
+      ],
+      "25653389": {
+        "uid": "25653389",
+        "pubdate": "2015 Mar 15",
+        "epubdate": "2015 Feb 4",
+        "source": "J Cell Sci",
+        "authors": [
+          {
+            "name": "Escobar DJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Desai R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ishiyama N",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Folmsbee SS",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Novak MN",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Flozak AS",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Daugherty RL",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mo R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Nanavati D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sarpal R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Leckband D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ikura M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tepass U",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Gottardi CJ",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Gottardi CJ",
+        "title": "\u03b1-Catenin phosphorylation promotes intercellular adhesion through a dual-kinase mechanism.",
+        "sorttitle": "catenin phosphorylation promotes intercellular adhesion through a dual kinase mechanism",
+        "volume": "128",
+        "issue": "6",
+        "pages": "1150-65",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "0052457",
+        "issn": "0021-9533",
+        "essn": "1477-9137",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, Non-P.H.S."
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "25653389"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC4359922"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC4359922;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1242/jcs.163824"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "jcs.163824"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "entrez",
+            "date": "2015/02/06 06:00"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2015/02/06 06:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2016/03/11 06:00"
+          },
+          {
+            "pubstatus": "pmc-release",
+            "date": "2016/03/15 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": 62,
+        "fulljournalname": "Journal of cell science",
+        "elocationid": "doi: 10.1242/jcs.163824",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2015/03/15 00:00",
+        "sortfirstauthor": "Escobar DJ",
+        "vernaculartitle": ""
+      },
+      "40983751": {
+        "uid": "40983751",
+        "pubdate": "2025 Nov",
+        "epubdate": "2025 Sep 22",
+        "source": "EMBO Rep",
+        "authors": [
+          {
+            "name": "Xiang D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Wu W",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Shi R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tang X",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Zhang X",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Zhang X",
+        "title": "UBE2O-mediated ubiquitylation directs cytoplasmic CTNNA1 to promote cell-to-ECM adhesions.",
+        "sorttitle": "ube2o mediated ubiquitylation directs cytoplasmic ctnna1 to promote cell to ecm adhesions",
+        "volume": "26",
+        "issue": "22",
+        "pages": "5431-5458",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "100963049",
+        "issn": "1469-221X",
+        "essn": "1469-3178",
+        "pubtype": [
+          "Journal Article"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "40983751"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC12635394"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC12635394;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/s44319-025-00585-4"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "10.1038/s44319-025-00585-4"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "received",
+            "date": "2025/04/29 00:00"
+          },
+          {
+            "pubstatus": "accepted",
+            "date": "2025/09/05 00:00"
+          },
+          {
+            "pubstatus": "revised",
+            "date": "2025/09/01 00:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2025/11/21 06:27"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2025/09/23 03:17"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2025/09/22 23:21"
+          },
+          {
+            "pubstatus": "pmc-release",
+            "date": "2025/09/22 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": 58,
+        "fulljournalname": "EMBO reports",
+        "elocationid": "doi: 10.1038/s44319-025-00585-4",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2025/11/01 00:00",
+        "sortfirstauthor": "Xiang D",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

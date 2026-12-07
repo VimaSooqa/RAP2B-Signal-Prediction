@@ -1,22 +1,83 @@
-# RAP2B prediction in A549: analysis plan
+# RAP2B interaction signal prediction — analysis plan
 
-**Status:** retrospective written record of the assignment-specified design and implemented analysis, prepared after the initial notebook results. This file is not evidence that a dated plan existed before modelling. Preserve any genuine earlier plan separately if available.
+## 1. Aim and scope
 
-## Data and scope
-Use Kelly et al. (2020), Supplementary Table 2, sheet `A549`. Target bait RAP2B; comparators RAP1A, RAP1B and RAP2A only. Use published log10 NSAF without another transformation. The response is the prey signal in the RAP2B purification, not RAP2B abundance. The raw workbook qualifier values GDP and GTP are retained literally; other values are excluded as unresolved. Keep source workbook row numbers (header on row 1).
+The primary analysis uses the A549 sheet of Supplementary Table 2 from Kelly et al. (2020) to predict the recorded RAP2B prey signal from RAP1A, RAP1B and RAP2A measurements. The prediction unit is a prey gene–nucleotide-state pair. GDP and GTP are pooled for training, with state included as a predictor, and performance is also reported separately by state. RAP2C is not included. The target is the published log10 NSAF, not the abundance of RAP2B itself; no additional logarithmic transformation is applied.
 
-## Eligibility and exclusions
-Exclude missing/blank prey identifiers, unresolved qualifiers, prey genes in the fixed Luciferase background list (A549 Luciferase prey with numeric FDR <= 0.10; this is the implemented analysis rule), the four bait genes, and all unresolved duplicate prey–bait–state keys. The notebook saves the background list and audit reasons. No averaging of ambiguous records. Distinct complete-case universes: U_ML requires a finite NSAF for all four baits; U_sel requires a valid FDR in [0,1] for all four. No FDR or target-signal threshold in ML eligibility. No missing-value replacement. Gene symbols serve as identifiers and grouping keys; accession mapping is recorded for evidence cards. The subsequent identifier audit links each published label to reviewed human UniProt primary names or synonyms, flags ambiguous and unmapped labels, and verifies the five evidence-card accessions. It is an annotation step outside model fitting. The original workbook labels define the grouping unit.
+This document records the assignment-defined design and the implemented analysis in the final submission. It was assembled after the analysis and is not a prospective preregistration. The additional biological checks and missingness sensitivity analysis are reported separately from the primary design.
 
-## Prediction and validation
-Pool GDP/GTP rows; state indicator GDP=0, GTP=1. X = x_RAP1A, x_RAP1B, x_RAP2A, state_indicator; y = y_RAP2B. Gene identifiers, row IDs and FDR are excluded from predictors. Use five outer and three inner GroupKFold splits by prey gene; all methods and feature sets use the same outer splits. GroupKFold is deterministic in a fixed software environment; save actual inner and outer assignments. Seed 2027 for stochastic operations (source-row sampling and random forest). Baselines: training target mean and row-wise median of the three comparator signals.
+## 2. Data audit and eligibility (a)
 
-Primary model: StandardScaler then Ridge, alpha in order 0.1, 1, 10, 100. Comparison: RandomForestRegressor, 300 trees, random_state=2027, n_jobs=-1, search order (max_depth, min_samples_leaf) = (3,3), (3,10), (6,3), (6,10). Other settings are recorded by get_params() in the model configuration. Select minimum mean inner-validation MAE, first exact tie in search order. Refit on outer training rows and predict outer test rows. Fit scaler only within training. Keep Ridge primary regardless of outer scores.
+- Preserve the original workbook and external input snapshots under `data/raw/`; document their sources, access dates and SHA-256 hashes in `input_manifest.csv`.
+- Use the published `Bait`, `Prey`, `Qualifier`, `NSAF` and `FDR` fields. The A549 qualifier labels `GDP` and `GTP` are used directly; unresolved states are excluded. Retain the sheet context and original Excel row number (zero-based imported row index plus two).
+- Construct a fixed Luciferase exclusion list from A549 control records with FDR <= 0.10. Exclude these prey genes, the four panel bait genes, missing prey identifiers and unresolved states. Exclude all ambiguous duplicate prey–state–bait records rather than choosing an arbitrary measurement.
+- Report all audit categories, including zero counts. Treat non-finite NSAF and FDR outside [0, 1] as unassessable. Never substitute zero for a missing measurement.
+- Define the modelling universe U_ML separately by state as gene–state pairs with finite NSAF for all four panel proteins. Define the descriptive selection universe U_sel independently as pairs with valid FDR for all four proteins.
+- Export audited records, modelling and annotation tables, the background exclusion list and coverage summaries. Assess complete-case eligibility among observations with valid RAP2B signal using signal intensity and nucleotide state in a binomial regression with gene-clustered standard errors.
 
-Primary metric MAE, secondary Spearman rank correlation; report overall, per state and fold summaries. Undefined Spearman for constant predictions is explicit. Fold variation is descriptive, not independent biological uncertainty. Feature sets in fixed order: RAP2A + state; RAP2A + RAP1B + state; all three comparators + state. No change of eligible rows or splits.
+## 3. Prediction task and validation (b)
 
-## Biological analysis
-Residual = observed - out-of-fold predicted log10 NSAF. FDR thresholds q <= 0.01, 0.05 (primary), 0.10. Within U_sel separately for GDP and GTP, report selection counts, comparator union, family-shared and RAP2B-only counts. Compare residuals with annotations on U_ML intersection U_sel. Select five unique genes in order: two largest positive residuals; two remaining family-shared at primary q with smallest absolute residual; one observed RAP2B case excluded for incomplete comparator coverage, ranked by descending observed signal. Ties GDP then GTP, then gene. Report shortfalls and use remaining eligible genes ranked by descending absolute residual if needed, stating actual category. Trace evidence to source rows, human UniProt records and underlying publications. Distinguish co-purification, functional association and direct binding; reuse of Kelly data is not independent confirmation.
+| Variable | Definition |
+|---|---|
+| `x_RAP1A` | Published RAP1A log10 NSAF for the same prey and state |
+| `x_RAP1B` | Published RAP1B log10 NSAF for the same prey and state |
+| `x_RAP2A` | Published RAP2A log10 NSAF for the same prey and state |
+| `state_indicator` | GDP = 0; GTP = 1 |
+| `y_RAP2B` | Published RAP2B log10 NSAF for the same prey and state |
+| `gene` | Grouping identifier, not a predictor |
 
-## Reproducibility
-Retain source file hash, pinned software versions, exact gene assignments, outputs and assistance log. Clean-run verification must compare with the retained original results before declaring reproduction successful. Do not select different splits or model settings on the basis of outer-test performance.
+FDR, target-derived quantities, gene identifiers and source-row identifiers are not model features.
+
+Use five outer GroupKFold splits and three inner GroupKFold splits within each outer training partition. Group by prey gene so that GDP and GTP measurements of a gene cannot cross training and test boundaries. The GroupKFold splits use the deterministic default (no shuffling). Use seed 2027 for stochastic modelling and other randomized operations. Save the actual assignments in `results/validation/a549_outer_folds.csv` and `results/validation/a549_inner_folds.csv`.
+
+Evaluate two baselines: the mean RAP2B target in the outer training partition, and the per-observation median of the comparator signals. Use identical eligible observations and outer folds for all primary methods.
+
+## 4. Models and evaluation (c)
+
+| Model | Fixed configuration | Search space (in order) |
+|---|---|---|
+| Ridge (primary) | StandardScaler followed by Ridge; scaling fitted only on training data | alpha = 0.1, 1, 10, 100 |
+| Random Forest (comparison) | 300 trees; random_state = 2027; n_jobs = 1 in the final reproducibility-tested version | max_depth = 3, 6; min_samples_leaf = 3, 10 (depth first, then leaf size) |
+
+For each outer fold, select the configuration with the smallest mean inner-validation MAE. Retain the first configuration in the stated search order if scores tie. Refit the selected pipeline on the full outer training partition and predict the outer test partition exactly once. Never use outer test targets for tuning or preprocessing.
+
+Report pooled out-of-fold MAE and Spearman rank correlation, fold-level metrics and state-specific performance. Report undefined correlations as such when predictions or observations are constant. Export model settings, tuning results, out-of-fold predictions, comparison tables and observed-versus-predicted figures. The primary metric is MAE; improvement over either baseline is an empirical question, not a requirement.
+
+## 5. Comparator feature analysis and sensitivity (d)
+
+For the primary Ridge pipeline, evaluate the assignment-defined feature sets in this order:
+
+1. RAP2A and state.
+2. RAP2A, RAP1B and state.
+3. RAP1A, RAP1B, RAP2A and state.
+
+Keep the original complete-case rows, outer folds and training-only hyperparameter selection unchanged. Plot out-of-fold MAE against the number of comparator proteins and report paired fold-level MAE differences. State is included throughout and is not counted as a comparator.
+
+As a separate sensitivity analysis, retain observations with a finite RAP2B target and at least two finite comparator signals. Preserve original outer gene assignments and assign newly eligible genes deterministically to balance fold row counts. Use grouped inner validation. Fit median imputation only on training partitions; apply scaling within the Ridge pipeline. Evaluate both models and both baselines, reporting results for complete cases, newly included cases and the extended dataset, including state-specific performance. Keep the primary FDR selection universe unchanged; unavailable comparator measurements are not evidence of absence.
+
+## 6. Biological interpretation (e)
+
+Calculate Ridge out-of-fold residuals as observed minus predicted log10 NSAF. A positive residual is an underprediction, not a specificity score or a significance test.
+
+Use the published FDR values descriptively with primary cutoff q <= 0.05 and sensitivity cutoffs q <= 0.01 and q <= 0.10. For each state and cutoff, calculate RAP2B selected-set size, overlap with the union of comparator selections and RAP2B-only selected observations within U_sel. Use the intersection of U_ML and U_sel for comparisons with model residuals. Report denominators and gene names.
+
+Select five distinct original evidence-card genes in the assignment-defined order: two largest positive residuals, two remaining family-shared selected examples with the smallest absolute residuals at the primary cutoff, and one observed RAP2B example with incomplete comparator coverage ranked by decreasing RAP2B signal. Resolve ranking ties by GDP before GTP, then gene name. Document shortfalls and any fallback selections. Add separate cards for the principal robust family-shared and primary-cutoff RAP2B-only candidates identified during the biological follow-up.
+
+Map candidate symbols to reviewed human UniProt records where possible, retain accession or mapping status, and trace literature evidence to PubMed publications. Preserve the API responses and request log. Report source rows, state-specific measurements, predictions, residuals, FDR classifications and the strength and limitations of each candidate's evidence.
+
+The teacher-requested follow-up comprises:
+
+- A549 background: count distinct measured and selected non-panel baits, with Luciferase considered separately; examine sensitivity to FDR cutoffs.
+- CCLE/DepMap: relate normalized A549 protein expression to RAP2B signal using state-specific correlations and OLS adjusted for nucleotide state with gene-clustered standard errors. Exclude ambiguous gene mappings. Normalized expression is not an absolute abundance measurement.
+- BioPlex HEK293T: count distinct non-panel, non-self baits with positive unfiltered average APSM and filtered directed interactions; use the unfiltered bait universe for the detection-frequency denominator.
+- IntAct/BioGRID: identify RAP2B associations with candidates and trace qualifying evidence to unique publications independent of Kelly et al. (2020). Distinguish physical association from functional evidence and direct binding.
+- HEK293: compare the available same-study RAP2B and RAP1B records without assuming GDP/GTP state labels or imputing absent comparator baits. Exclude ambiguous duplicates from primary panel comparisons and report raw-record FDR concordance separately without treating duplicates as independent replicates.
+- Integrate these checks with missingness and the extended-coverage model sensitivity analysis. Produce an evidence table and eight integrated cards. Distinguish family sharing, possible nonspecific detection, provisional RAP2B-only selection and insufficient evidence.
+
+## 7. Reproducibility and interpretation (f)
+
+The authoritative implementation is `rap2b_analysis.ipynb`. Use the pinned packages in `requirements.txt`, input hashes in `input_manifest.csv`, and saved API snapshots. From the project root, run `python reproduce.py` after preparing the reference outputs and manifest as described in `README.md`. The script rebuilds the analysis in a fresh directory, checks input integrity and compares the generated outputs with the reference. Retain the successful reproduction log.
+
+Automated checks cover source-row and key integrity, ambiguous duplicates, missing and non-finite targets, allowed feature names, gene separation, prediction coverage and one outer-test prediction per eligible observation and method. Record the full settings in `results/analysis_configuration.json` and `results/models/a549_model_configuration.json`; save actual gene assignments, tuning results, metrics, predictions, biological tables, figures and evidence cards under `results/` and `data/processed/`.
+
+Interpret predictive performance as generalization to held-out prey genes within the processed A549 study. Gene grouping does not eliminate biological dependence between related proteins or members of the same complex. Discuss unequal state coverage, non-random missingness, background filtering, upstream processing and shared experimental conditions. Neither predictive performance nor large residuals establish direct binding, total protein abundance changes, effects of RAP2B variants or generalization to a new laboratory or cell context. The same-study HEK293 comparison is not independent external validation.

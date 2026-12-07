@@ -1,0 +1,563 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=32296183&retmode=json",
+  "retrieved_at": "2026-12-05T18:13:03.362304+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "32296183"
+      ],
+      "32296183": {
+        "uid": "32296183",
+        "pubdate": "2020 Apr",
+        "epubdate": "2020 Apr 8",
+        "source": "Nature",
+        "authors": [
+          {
+            "name": "Luck K",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kim DK",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Lambourne L",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Spirohn K",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Begg BE",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Bian W",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Brignall R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Cafarelli T",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Campos-Laborie FJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Charloteaux B",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Choi D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Cot\u00e9 AG",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Daley M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Deimling S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Desbuleux A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Dricot A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Gebbia M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hardy MF",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kishore N",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Knapp JJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kov\u00e1cs IA",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Lemmens I",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mee MW",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mellor JC",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Pollis C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Pons C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Richardson AD",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Schlabach S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Teeking B",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Yadav A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Babor M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Balcha D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Basha O",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Bowman-Colin C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Chin SF",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Choi SG",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Colabella C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Coppin G",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "D'Amata C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "De Ridder D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "De Rouck S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Duran-Frigola M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ennajdaoui H",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Goebels F",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Goehring L",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Gopal A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Haddad G",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hatchi E",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Helmy M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Jacob Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Kassa Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Landini S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Li R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "van Lieshout N",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "MacWilliams A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Markey D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Paulson JN",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Rangarajan S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Rasla J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Rayhan A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Rolland T",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "San-Miguel A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Shen Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sheykhkarimli D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sheynkman GM",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Simonovsky E",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ta\u015fan M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tejeda A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tropepe V",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Twizere JC",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Wang Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Weatheritt RJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Weile J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Xia Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Yang X",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Yeger-Lotem E",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Zhong Q",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Aloy P",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Bader GD",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "De Las Rivas J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Gaudet S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hao T",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Rak J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tavernier J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hill DE",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Vidal M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Roth FP",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Calderwood MA",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Calderwood MA",
+        "title": "A reference map of the human binary protein interactome.",
+        "sorttitle": "reference map of the human binary protein interactome",
+        "volume": "580",
+        "issue": "7803",
+        "pages": "402-408",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "0410462",
+        "issn": "0028-0836",
+        "essn": "1476-4687",
+        "pubtype": [
+          "Journal Article"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "32296183"
+          },
+          {
+            "idtype": "mid",
+            "idtypen": 8,
+            "value": "NIHMS1562320"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC7169983"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC7169983;manuscript-id: NIHMS1562320;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/s41586-020-2188-x"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "10.1038/s41586-020-2188-x"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "received",
+            "date": "2019/04/19 00:00"
+          },
+          {
+            "pubstatus": "accepted",
+            "date": "2020/02/14 00:00"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2020/04/17 06:00"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2020/04/17 06:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2020/05/10 06:00"
+          },
+          {
+            "pubstatus": "pmc-release",
+            "date": "2020/10/08 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": 50,
+        "fulljournalname": "Nature",
+        "elocationid": "doi: 10.1038/s41586-020-2188-x",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2020/04/01 00:00",
+        "sortfirstauthor": "Luck K",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

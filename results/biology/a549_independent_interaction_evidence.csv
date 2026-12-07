@@ -1,0 +1,5 @@
+gene,database,interaction_id,publication,author,method,interaction_type,negative,original_study,PMIDs,physical_evidence
+RAP1GDS1,IntAct,intact:EBI-23464087|imex:IM-25472-63661,intact:EBI-11784632|pubmed:32296183|imex:IM-25472,Luck K. et al.(2017),"psi-mi:""MI:0397""(two hybrid array)","psi-mi:""MI:0915""(physical association)",False,False,32296183,True
+RAP1GDS1,IntAct,intact:EBI-25019487|imex:IM-25472-50926,intact:EBI-11784632|pubmed:32296183|imex:IM-25472,Luck K. et al.(2017),"psi-mi:""MI:1112""(two hybrid prey pooling approach)","psi-mi:""MI:0915""(physical association)",False,False,32296183,True
+RAP1GDS1,IntAct,intact:EBI-24541823|imex:IM-25472-136443,intact:EBI-11784632|pubmed:32296183|imex:IM-25472,Luck K. et al.(2017),"psi-mi:""MI:1356""(validated two hybrid)","psi-mi:""MI:0915""(physical association)",False,False,32296183,True
+RAP1GDS1,BioGRID,2726812,PUBMED:32296183,Luck K (2020),Two-hybrid,physical,False,False,32296183,True

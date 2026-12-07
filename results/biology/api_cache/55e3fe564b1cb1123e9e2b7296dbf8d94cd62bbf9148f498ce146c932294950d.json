@@ -1,0 +1,293 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=15147733%2C15201283&retmode=json",
+  "retrieved_at": "2026-12-05T18:12:21.370549+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "15147733",
+        "15201283"
+      ],
+      "15147733": {
+        "uid": "15147733",
+        "pubdate": "2004 Aug",
+        "epubdate": "",
+        "source": "Int J Biochem Cell Biol",
+        "authors": [
+          {
+            "name": "Wu Q",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Li Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Gu S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Li N",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Zheng D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Li D",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Zheng Z",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ji C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Xie Y",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mao Y",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Mao Y",
+        "title": "Molecular cloning and characterization of a novel dual-specificity phosphatase 23 gene from human fetal brain.",
+        "sorttitle": "molecular cloning and characterization of a novel dual specificity phosphatase 23 gene from human fetal brain",
+        "volume": "36",
+        "issue": "8",
+        "pages": "1542-53",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "9508482",
+        "issn": "1357-2725",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "15147733"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1016/j.biocel.2003.12.014"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "S135727250400007X"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "received",
+            "date": "2003/09/02 00:00"
+          },
+          {
+            "pubstatus": "revised",
+            "date": "2003/12/15 00:00"
+          },
+          {
+            "pubstatus": "accepted",
+            "date": "2003/12/18 00:00"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2004/05/19 05:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2005/03/22 09:00"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2004/05/19 05:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "The international journal of biochemistry & cell biology",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2004/08/01 00:00",
+        "sortfirstauthor": "Wu Q",
+        "vernaculartitle": ""
+      },
+      "15201283": {
+        "uid": "15201283",
+        "pubdate": "2004 Aug 20",
+        "epubdate": "2004 Jun 16",
+        "source": "J Biol Chem",
+        "authors": [
+          {
+            "name": "Alonso A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Burkhalter S",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sasin J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tautz L",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Bogetz J",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Huynh H",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Bremer MC",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Holsinger LJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Godzik A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mustelin T",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Mustelin T",
+        "title": "The minimal essential core of a cysteine-based protein-tyrosine phosphatase revealed by a novel 16-kDa VH1-like phosphatase, VHZ.",
+        "sorttitle": "minimal essential core of a cysteine based protein tyrosine phosphatase revealed by a novel 16 kda vh1 like phosphatase vhz",
+        "volume": "279",
+        "issue": "34",
+        "pages": "35768-74",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "2985121R",
+        "issn": "0021-9258",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "15201283"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1074/jbc.M403412200"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "S0021-9258(20)73162-5"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "2004/06/18 05:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2005/02/16 09:00"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2004/06/18 05:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "The Journal of biological chemistry",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2004/08/20 00:00",
+        "sortfirstauthor": "Alonso A",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

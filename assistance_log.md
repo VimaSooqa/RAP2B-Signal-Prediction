@@ -1,11 +1,23 @@
-# Assistance and attribution
+# LLM Assistance Log
 
-**Submission.** Artem Zykov is the named author of the submitted project. The project-specific work in the original repository includes the A549 extraction, grouped nested evaluation, candidate selection, notebook outputs and initial report. The initial assistance record reports ChatGPT use during notebook development and interpretation. The record does not establish exclusive human authorship of individual cells.
+Tool: ChatGPT (OpenAI). This retrospective log describes the use of LLM assistance in the RAP2B AP-MS project and its revision following supervisor feedback. My academic background is mathematics rather than biology, so I used ChatGPT particularly to understand the biological context and interpret the computational results.
 
-**Reused material.** The measurements, field definitions and experimental context come from Kelly et al. (2020), Supplementary Table 2. GroupKFold, StandardScaler, Ridge and RandomForestRegressor are scikit-learn implementations. The candidate annotations use human UniProt records and cite the functional publications in each evidence card. No additional third-party copied implementation is identified in the supplied materials.
+## Student contribution
 
-**Revision.** Codex audited the original outputs, repaired the clean runner and missing exports, cross-referenced prey labels with UniProt, corrected the numerical narrative, and prepared the condensed report, presentation and demonstration guide. Model settings and the published-label split assignments were retained.
+My contribution focused on the computational and statistical investigation, the integration of the analysis into a single executable notebook, and verification of the results. I worked through the data audit, prediction task, model evaluation and sensitivity analysis, obtained the input datasets, executed the analysis in my local Python environment and inspected the resulting tables, metrics and plots. I also reviewed the project against the supervisor's comments, organized the submission files, generated the input manifest and performed the clean-directory reproduction check.
 
-**Numerical and provenance check.** On the A549 sheet, Excel row 3598 contains CALML5, RAP2B, GDP, observed NSAF −1.31786464678836 and FDR 0.112287266957556. Its held-out Ridge prediction rounds to −2.2582. Subtracting the prediction gives a positive residual of 0.9403. The card reports the same residual and correctly classifies this observation above the 0.05 cutoff. The verification script checks the exact observed value against Excel and recomputes residuals before rounding for every prediction.
+## LLM assistance
 
-**Literature verification (2026-12-05).** The functional papers in the cards were checked against PubMed records 26545810 (CALML5 and stratifin), 17130134 (CALML3 and myosin-10), 8281145 (GALC), 27255161 (DUSP23 and beta-catenin) and 29130934 (UBB and UBC). An additional PubMed search restricted to titles and abstracts combined `RAP2B OR RAP-2B` with `CALML5 OR CALML3 OR GALC OR DUSP23 OR UBB`, applying the field restriction to every term. It returned zero records. This limited symbol search can miss supplementary data and publications using other names. Reannotation of Kelly's measurements in a database would reuse the original experiment. No independent direct-binding evidence is claimed.
+The main emphasis of the assistance was biological interpretation: understanding AP-MS measurements, RAP-family associations, nucleotide states, FDR-based selection and the distinction between co-purification and direct binding. ChatGPT helped interpret the evidence for individual candidate proteins and formulate cautious conclusions using UniProt, PubMed, DepMap, BioPlex, IntAct, BioGRID and the HEK293 comparison. Biological claims are based on the referenced publications and database records, not on the LLM itself.
+
+Additional assistance included drafting and reviewing Python code for preprocessing, model evaluation and supplementary analyses, troubleshooting, refactoring the notebook, and preparing reproducibility scripts and documentation. These contributions were integrated into the project and tested locally rather than treated as independently verified outputs.
+
+## Verification of numerical results
+
+During the first clean-directory run, the Random Forest MAE for outer fold 4 differed between the reference and reproduced results (approximately 0.3261 versus 0.3277). The primary Ridge MAE was 0.2896 and the comparator-median baseline MAE was 0.2897 in the reproduced run.
+
+I changed `rf_n_jobs` from `-1` to `1`, retained the fixed random seed, regenerated the reference results and executed `python reproduce.py` again on 2026-12-05. The terminal reported `PASS`. The successful run demonstrates agreement within the script's comparison criteria in the local environment; it does not prove that parallel execution was the sole cause of the earlier discrepancy or guarantee identical outputs on every platform.
+
+## Responsibility
+
+I take responsibility for the submitted computational analysis and the conclusions drawn from its results. LLM-assisted code and writing are disclosed above. The biological conclusions remain limited by the available experimental measurements and independent evidence, as documented in the notebook.

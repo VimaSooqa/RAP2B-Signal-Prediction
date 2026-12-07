@@ -1,6 +1,6 @@
 Check,Passed
-Five outer folds,True
-Three inner folds per outer fold,True
+Correct number of outer folds,True
+Correct number of inner folds,True
 No outer gene overlap,True
 No inner gene overlap,True
 Outer test isolation,True
@@ -8,4 +8,4 @@ Same gene in one outer fold,True
 Same gene in one inner fold,True
 Every observation tested once,True
 Complete baseline predictions,True
-Four permitted predictors,True
+Correct permitted predictors,True

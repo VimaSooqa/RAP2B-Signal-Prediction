@@ -1,0 +1,4 @@
+State,FDR cutoff,U_sel,RAP1B selected,RAP2B selected,Comparator union,Shared with RAP1B,"RAP2B selected, RAP1B not selected",Shared fraction,RAP2B-only vs RAP1B fraction
+Unspecified,0.01,80,2,1,2,1,0,1.0,0.0
+Unspecified,0.05,80,8,4,8,1,3,0.25,0.75
+Unspecified,0.1,80,11,14,11,5,9,0.35714285714285715,0.6428571428571429

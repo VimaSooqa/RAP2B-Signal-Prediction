@@ -1,0 +1,49 @@
+{
+    "primary_context": "A549",
+    "validation_context": "HEK293",
+    "target_bait": "RAP2B",
+    "comparator_baits": [
+        "RAP1A",
+        "RAP1B",
+        "RAP2A"
+    ],
+    "states": [
+        "GDP",
+        "GTP"
+    ],
+    "background_bait": "Luciferase",
+    "background_fdr": 0.1,
+    "fdr_thresholds": [
+        0.01,
+        0.05,
+        0.1
+    ],
+    "primary_fdr": 0.05,
+    "random_seed": 2027,
+    "audit_sample_size": 10,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "ridge_alphas": [
+        0.1,
+        1,
+        10,
+        100
+    ],
+    "rf_n_estimators": 300,
+    "rf_max_depth": [
+        3,
+        6
+    ],
+    "rf_min_samples_leaf": [
+        3,
+        10
+    ],
+    "rf_n_jobs": 1,
+    "original_pmid": "32727735",
+    "original_doi": "10.1158/2159-8290.cd-19-1274",
+    "original_pmcid": "pmc7710624",
+    "target_accession": "P61225",
+    "depmap_sheet": "Normalized Protein Expression",
+    "depmap_a549_column": "A549_LUNG_TenPx12",
+    "bioplex_chunk_size": 500000
+}

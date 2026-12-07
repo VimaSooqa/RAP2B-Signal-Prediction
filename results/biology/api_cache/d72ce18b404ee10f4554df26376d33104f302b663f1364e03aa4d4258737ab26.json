@@ -1,0 +1,377 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=2532504%2C2936963%2C8425544&retmode=json",
+  "retrieved_at": "2026-12-05T18:12:28.482387+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "2532504",
+        "2936963",
+        "8425544"
+      ],
+      "2532504": {
+        "uid": "2532504",
+        "pubdate": "1989 Oct 1",
+        "epubdate": "",
+        "source": "Biochem J",
+        "authors": [
+          {
+            "name": "Pepinsky RB",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sinclair LK",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Chow EP",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "O'Brine-Greco B",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "O'Brine-Greco B",
+        "title": "A dimeric form of lipocortin-1 in human placenta.",
+        "sorttitle": "dimeric form of lipocortin 1 in human placenta",
+        "volume": "263",
+        "issue": "1",
+        "pages": "97-103",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "2984726R",
+        "issn": "0264-6021",
+        "essn": "1470-8728",
+        "pubtype": [
+          "Journal Article"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "2532504"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC1133395"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC1133395;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1042/bj2630097"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "1989/10/01 00:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "1989/10/01 00:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "1989/10/01 00:00"
+          },
+          {
+            "pubstatus": "pmc-release",
+            "date": "1989/10/01 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": 41,
+        "fulljournalname": "The Biochemical journal",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "1989/10/01 00:00",
+        "sortfirstauthor": "Pepinsky RB",
+        "vernaculartitle": ""
+      },
+      "2936963": {
+        "uid": "2936963",
+        "pubdate": "1986 Mar 6-12",
+        "epubdate": "",
+        "source": "Nature",
+        "authors": [
+          {
+            "name": "Wallner BP",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Mattaliano RJ",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Hession C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Cate RL",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Tizard R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Sinclair LK",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Foeller C",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Chow EP",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Browing JL",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ramachandran KL",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Ramachandran KL",
+        "title": "Cloning and expression of human lipocortin, a phospholipase A2 inhibitor with potential anti-inflammatory activity.",
+        "sorttitle": "cloning and expression of human lipocortin a phospholipase a2 inhibitor with potential anti inflammatory activity",
+        "volume": "320",
+        "issue": "6057",
+        "pages": "77-81",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "0410462",
+        "issn": "0028-0836",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "2936963"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/320077a0"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "1986/03/06 00:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "1986/03/06 00:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "1986/03/06 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract",
+          "Author List Incomplete"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "Nature",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "1986/03/06 00:00",
+        "sortfirstauthor": "Wallner BP",
+        "vernaculartitle": ""
+      },
+      "8425544": {
+        "uid": "8425544",
+        "pubdate": "1993 Jan 15",
+        "epubdate": "",
+        "source": "Eur J Biochem",
+        "authors": [
+          {
+            "name": "Arcone R",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Arpaia G",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ruoppolo M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Malorni A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Pucci P",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Marino G",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ialenti A",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Di Rosa M",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Ciliberto G",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Ciliberto G",
+        "title": "Structural characterization of a biologically active human lipocortin 1 expressed in Escherichia coli.",
+        "sorttitle": "structural characterization of a biologically active human lipocortin 1 expressed in escherichia coli",
+        "volume": "211",
+        "issue": "1-2",
+        "pages": "347-55",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "0107600",
+        "issn": "0014-2956",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "4",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "8425544"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1111/j.1432-1033.1993.tb19904.x"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "1993/01/15 00:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "1993/01/15 00:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "1993/01/15 00:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "European journal of biochemistry",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "1993/01/15 00:00",
+        "sortfirstauthor": "Arcone R",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

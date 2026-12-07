@@ -1,11 +1,21 @@
 # Python
 __pycache__/
+*.py[cod]
 .venv/
 venv/
-*.pyc
+.env
 
 # Jupyter
 .ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
 
 # LaTeX
 *.aux
@@ -20,6 +30,5 @@ venv/
 *.xdv
 build/
 
-# IDE
-.vscode/
+# Reproduction workspace
 /reproduced/

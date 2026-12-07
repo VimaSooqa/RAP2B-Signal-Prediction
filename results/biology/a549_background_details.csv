@@ -1,0 +1,361 @@
+gene,bait,bait_group,fdr_cutoff,min_FDR,valid_records,status,source_row_ids
+ANXA1,RAP1A,RAP family,0.01,0.09534029652934,2,Not selected,"[3219, 11000]"
+ANXA1,RAP1B,RAP family,0.01,0.0518861073478551,2,Not selected,"[2126, 9948]"
+ANXA1,RAP2A,RAP family,0.01,0.0725743047765583,2,Not selected,"[2622, 6279]"
+ANXA1,RAP2B,RAP family,0.01,0.032046891870376,2,Not selected,"[1620, 10758]"
+ANXA1,HRAS,Unrelated baits,0.01,0.177989645174489,2,Not selected,"[5123, 6207]"
+ANXA1,KRAS,Unrelated baits,0.01,0.0230318553731352,2,Not selected,"[1331, 2162]"
+ANXA1,NRAS,Unrelated baits,0.01,0.181454400864707,2,Not selected,"[5212, 6308]"
+ANXA1,RADIL,Unrelated baits,0.01,0.598076012847285,1,Not selected,[13150]
+ANXA1,RALA,Unrelated baits,0.01,0.0485976831899044,2,Not selected,"[2054, 2312]"
+ANXA1,RALB,Unrelated baits,0.01,0.060886367049072,2,Not selected,"[2356, 4201]"
+ANXA1,RALGDS,Unrelated baits,0.01,0.276226971870334,1,Not selected,[7262]
+ANXA1,RASGRF2,Unrelated baits,0.01,0.715305864506675,1,Not selected,[14485]
+ANXA1,RGL1,Unrelated baits,0.01,0.584184451440295,1,Not selected,[12906]
+ANXA1,RGL2,Unrelated baits,0.01,0.664112879446805,1,Not selected,[14003]
+ANXA1,Luciferase,Luciferase control,0.01,0.336685388733587,1,Not selected,[8591]
+ANXA1,RAP1A,RAP family,0.05,0.09534029652934,2,Not selected,"[3219, 11000]"
+ANXA1,RAP1B,RAP family,0.05,0.0518861073478551,2,Not selected,"[2126, 9948]"
+ANXA1,RAP2A,RAP family,0.05,0.0725743047765583,2,Not selected,"[2622, 6279]"
+ANXA1,RAP2B,RAP family,0.05,0.032046891870376,2,Selected,"[1620, 10758]"
+ANXA1,HRAS,Unrelated baits,0.05,0.177989645174489,2,Not selected,"[5123, 6207]"
+ANXA1,KRAS,Unrelated baits,0.05,0.0230318553731352,2,Selected,"[1331, 2162]"
+ANXA1,NRAS,Unrelated baits,0.05,0.181454400864707,2,Not selected,"[5212, 6308]"
+ANXA1,RADIL,Unrelated baits,0.05,0.598076012847285,1,Not selected,[13150]
+ANXA1,RALA,Unrelated baits,0.05,0.0485976831899044,2,Selected,"[2054, 2312]"
+ANXA1,RALB,Unrelated baits,0.05,0.060886367049072,2,Not selected,"[2356, 4201]"
+ANXA1,RALGDS,Unrelated baits,0.05,0.276226971870334,1,Not selected,[7262]
+ANXA1,RASGRF2,Unrelated baits,0.05,0.715305864506675,1,Not selected,[14485]
+ANXA1,RGL1,Unrelated baits,0.05,0.584184451440295,1,Not selected,[12906]
+ANXA1,RGL2,Unrelated baits,0.05,0.664112879446805,1,Not selected,[14003]
+ANXA1,Luciferase,Luciferase control,0.05,0.336685388733587,1,Not selected,[8591]
+ANXA1,RAP1A,RAP family,0.1,0.09534029652934,2,Selected,"[3219, 11000]"
+ANXA1,RAP1B,RAP family,0.1,0.0518861073478551,2,Selected,"[2126, 9948]"
+ANXA1,RAP2A,RAP family,0.1,0.0725743047765583,2,Selected,"[2622, 6279]"
+ANXA1,RAP2B,RAP family,0.1,0.032046891870376,2,Selected,"[1620, 10758]"
+ANXA1,HRAS,Unrelated baits,0.1,0.177989645174489,2,Not selected,"[5123, 6207]"
+ANXA1,KRAS,Unrelated baits,0.1,0.0230318553731352,2,Selected,"[1331, 2162]"
+ANXA1,NRAS,Unrelated baits,0.1,0.181454400864707,2,Not selected,"[5212, 6308]"
+ANXA1,RADIL,Unrelated baits,0.1,0.598076012847285,1,Not selected,[13150]
+ANXA1,RALA,Unrelated baits,0.1,0.0485976831899044,2,Selected,"[2054, 2312]"
+ANXA1,RALB,Unrelated baits,0.1,0.060886367049072,2,Selected,"[2356, 4201]"
+ANXA1,RALGDS,Unrelated baits,0.1,0.276226971870334,1,Not selected,[7262]
+ANXA1,RASGRF2,Unrelated baits,0.1,0.715305864506675,1,Not selected,[14485]
+ANXA1,RGL1,Unrelated baits,0.1,0.584184451440295,1,Not selected,[12906]
+ANXA1,RGL2,Unrelated baits,0.1,0.664112879446805,1,Not selected,[14003]
+ANXA1,Luciferase,Luciferase control,0.1,0.336685388733587,1,Not selected,[8591]
+CALML3,RAP1A,RAP family,0.01,0.48763507981145,1,Not selected,[11314]
+CALML3,RAP1B,RAP family,0.01,0.336240808351393,1,Not selected,[8582]
+CALML3,RAP2A,RAP family,0.01,0.661355688665658,1,Not selected,[13983]
+CALML3,RAP2B,RAP family,0.01,0.392188606339316,1,Not selected,[9705]
+CALML3,HRAS,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,KRAS,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,NRAS,Unrelated baits,0.01,0.34093788643845,1,Not selected,[8683]
+CALML3,RADIL,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,RALA,Unrelated baits,0.01,0.129221118342247,1,Not selected,[4008]
+CALML3,RALB,Unrelated baits,0.01,0.184370891729724,2,Not selected,"[5263, 7279]"
+CALML3,RALGDS,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,RASGRF2,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,RGL1,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,RGL2,Unrelated baits,0.01,,0,Not assessable,[]
+CALML3,Luciferase,Luciferase control,0.01,0.243733027858032,1,Not selected,[6551]
+CALML3,RAP1A,RAP family,0.05,0.48763507981145,1,Not selected,[11314]
+CALML3,RAP1B,RAP family,0.05,0.336240808351393,1,Not selected,[8582]
+CALML3,RAP2A,RAP family,0.05,0.661355688665658,1,Not selected,[13983]
+CALML3,RAP2B,RAP family,0.05,0.392188606339316,1,Not selected,[9705]
+CALML3,HRAS,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,KRAS,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,NRAS,Unrelated baits,0.05,0.34093788643845,1,Not selected,[8683]
+CALML3,RADIL,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,RALA,Unrelated baits,0.05,0.129221118342247,1,Not selected,[4008]
+CALML3,RALB,Unrelated baits,0.05,0.184370891729724,2,Not selected,"[5263, 7279]"
+CALML3,RALGDS,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,RASGRF2,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,RGL1,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,RGL2,Unrelated baits,0.05,,0,Not assessable,[]
+CALML3,Luciferase,Luciferase control,0.05,0.243733027858032,1,Not selected,[6551]
+CALML3,RAP1A,RAP family,0.1,0.48763507981145,1,Not selected,[11314]
+CALML3,RAP1B,RAP family,0.1,0.336240808351393,1,Not selected,[8582]
+CALML3,RAP2A,RAP family,0.1,0.661355688665658,1,Not selected,[13983]
+CALML3,RAP2B,RAP family,0.1,0.392188606339316,1,Not selected,[9705]
+CALML3,HRAS,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,KRAS,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,NRAS,Unrelated baits,0.1,0.34093788643845,1,Not selected,[8683]
+CALML3,RADIL,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,RALA,Unrelated baits,0.1,0.129221118342247,1,Not selected,[4008]
+CALML3,RALB,Unrelated baits,0.1,0.184370891729724,2,Not selected,"[5263, 7279]"
+CALML3,RALGDS,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,RASGRF2,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,RGL1,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,RGL2,Unrelated baits,0.1,,0,Not assessable,[]
+CALML3,Luciferase,Luciferase control,0.1,0.243733027858032,1,Not selected,[6551]
+CALML5,RAP1A,RAP family,0.01,0.765583875741186,2,Not selected,"[14838, 15225]"
+CALML5,RAP1B,RAP family,0.01,0.0873387277435989,2,Not selected,"[3012, 4215]"
+CALML5,RAP2A,RAP family,0.01,0.532363203608597,2,Not selected,"[12123, 12764]"
+CALML5,RAP2B,RAP family,0.01,0.112287266957556,2,Not selected,"[3598, 14009]"
+CALML5,HRAS,Unrelated baits,0.01,0.545942769540745,2,Not selected,"[12356, 14168]"
+CALML5,KRAS,Unrelated baits,0.01,0.0933475286517837,2,Not selected,"[3160, 5066]"
+CALML5,NRAS,Unrelated baits,0.01,0.613428127392188,2,Not selected,"[13378, 14860]"
+CALML5,RADIL,Unrelated baits,0.01,0.756906496812994,1,Not selected,[14795]
+CALML5,RALA,Unrelated baits,0.01,0.296640842818053,2,Not selected,"[7709, 10567]"
+CALML5,RALB,Unrelated baits,0.01,0.280292205694808,2,Not selected,"[7366, 10164]"
+CALML5,RALGDS,Unrelated baits,0.01,0.666857032960731,1,Not selected,[14024]
+CALML5,RASGRF2,Unrelated baits,0.01,0.397629297472474,1,Not selected,[9791]
+CALML5,RGL1,Unrelated baits,0.01,0.875606653355201,1,Not selected,[15222]
+CALML5,RGL2,Unrelated baits,0.01,0.522722642898702,1,Not selected,[11986]
+CALML5,Luciferase,Luciferase control,0.01,0.10472957599319,1,Not selected,[3437]
+CALML5,RAP1A,RAP family,0.05,0.765583875741186,2,Not selected,"[14838, 15225]"
+CALML5,RAP1B,RAP family,0.05,0.0873387277435989,2,Not selected,"[3012, 4215]"
+CALML5,RAP2A,RAP family,0.05,0.532363203608597,2,Not selected,"[12123, 12764]"
+CALML5,RAP2B,RAP family,0.05,0.112287266957556,2,Not selected,"[3598, 14009]"
+CALML5,HRAS,Unrelated baits,0.05,0.545942769540745,2,Not selected,"[12356, 14168]"
+CALML5,KRAS,Unrelated baits,0.05,0.0933475286517837,2,Not selected,"[3160, 5066]"
+CALML5,NRAS,Unrelated baits,0.05,0.613428127392188,2,Not selected,"[13378, 14860]"
+CALML5,RADIL,Unrelated baits,0.05,0.756906496812994,1,Not selected,[14795]
+CALML5,RALA,Unrelated baits,0.05,0.296640842818053,2,Not selected,"[7709, 10567]"
+CALML5,RALB,Unrelated baits,0.05,0.280292205694808,2,Not selected,"[7366, 10164]"
+CALML5,RALGDS,Unrelated baits,0.05,0.666857032960731,1,Not selected,[14024]
+CALML5,RASGRF2,Unrelated baits,0.05,0.397629297472474,1,Not selected,[9791]
+CALML5,RGL1,Unrelated baits,0.05,0.875606653355201,1,Not selected,[15222]
+CALML5,RGL2,Unrelated baits,0.05,0.522722642898702,1,Not selected,[11986]
+CALML5,Luciferase,Luciferase control,0.05,0.10472957599319,1,Not selected,[3437]
+CALML5,RAP1A,RAP family,0.1,0.765583875741186,2,Not selected,"[14838, 15225]"
+CALML5,RAP1B,RAP family,0.1,0.0873387277435989,2,Selected,"[3012, 4215]"
+CALML5,RAP2A,RAP family,0.1,0.532363203608597,2,Not selected,"[12123, 12764]"
+CALML5,RAP2B,RAP family,0.1,0.112287266957556,2,Not selected,"[3598, 14009]"
+CALML5,HRAS,Unrelated baits,0.1,0.545942769540745,2,Not selected,"[12356, 14168]"
+CALML5,KRAS,Unrelated baits,0.1,0.0933475286517837,2,Selected,"[3160, 5066]"
+CALML5,NRAS,Unrelated baits,0.1,0.613428127392188,2,Not selected,"[13378, 14860]"
+CALML5,RADIL,Unrelated baits,0.1,0.756906496812994,1,Not selected,[14795]
+CALML5,RALA,Unrelated baits,0.1,0.296640842818053,2,Not selected,"[7709, 10567]"
+CALML5,RALB,Unrelated baits,0.1,0.280292205694808,2,Not selected,"[7366, 10164]"
+CALML5,RALGDS,Unrelated baits,0.1,0.666857032960731,1,Not selected,[14024]
+CALML5,RASGRF2,Unrelated baits,0.1,0.397629297472474,1,Not selected,[9791]
+CALML5,RGL1,Unrelated baits,0.1,0.875606653355201,1,Not selected,[15222]
+CALML5,RGL2,Unrelated baits,0.1,0.522722642898702,1,Not selected,[11986]
+CALML5,Luciferase,Luciferase control,0.1,0.10472957599319,1,Not selected,[3437]
+CTNNA1,RAP1A,RAP family,0.01,0.0363999037108555,2,Not selected,"[1736, 7369]"
+CTNNA1,RAP1B,RAP family,0.01,0.293259317338873,1,Not selected,[7645]
+CTNNA1,RAP2A,RAP family,0.01,0.0513107677945576,2,Not selected,"[2115, 2564]"
+CTNNA1,RAP2B,RAP family,0.01,0.0409091047196928,2,Not selected,"[1855, 3404]"
+CTNNA1,HRAS,Unrelated baits,0.01,0.0174022551211958,2,Not selected,"[1151, 1835]"
+CTNNA1,KRAS,Unrelated baits,0.01,,0,Not assessable,[]
+CTNNA1,NRAS,Unrelated baits,0.01,0.0335372955098979,2,Not selected,"[1646, 5532]"
+CTNNA1,RADIL,Unrelated baits,0.01,0.0473452780448842,1,Not selected,[2026]
+CTNNA1,RALA,Unrelated baits,0.01,,0,Not assessable,[]
+CTNNA1,RALB,Unrelated baits,0.01,0.394326428321096,1,Not selected,[9730]
+CTNNA1,RALGDS,Unrelated baits,0.01,0.241891784835848,1,Not selected,[6510]
+CTNNA1,RASGRF2,Unrelated baits,0.01,0.205887065343304,1,Not selected,[5740]
+CTNNA1,RGL1,Unrelated baits,0.01,,0,Not assessable,[]
+CTNNA1,RGL2,Unrelated baits,0.01,,0,Not assessable,[]
+CTNNA1,Luciferase,Luciferase control,0.01,0.56607732947455,1,Not selected,[12682]
+CTNNA1,RAP1A,RAP family,0.05,0.0363999037108555,2,Selected,"[1736, 7369]"
+CTNNA1,RAP1B,RAP family,0.05,0.293259317338873,1,Not selected,[7645]
+CTNNA1,RAP2A,RAP family,0.05,0.0513107677945576,2,Not selected,"[2115, 2564]"
+CTNNA1,RAP2B,RAP family,0.05,0.0409091047196928,2,Selected,"[1855, 3404]"
+CTNNA1,HRAS,Unrelated baits,0.05,0.0174022551211958,2,Selected,"[1151, 1835]"
+CTNNA1,KRAS,Unrelated baits,0.05,,0,Not assessable,[]
+CTNNA1,NRAS,Unrelated baits,0.05,0.0335372955098979,2,Selected,"[1646, 5532]"
+CTNNA1,RADIL,Unrelated baits,0.05,0.0473452780448842,1,Selected,[2026]
+CTNNA1,RALA,Unrelated baits,0.05,,0,Not assessable,[]
+CTNNA1,RALB,Unrelated baits,0.05,0.394326428321096,1,Not selected,[9730]
+CTNNA1,RALGDS,Unrelated baits,0.05,0.241891784835848,1,Not selected,[6510]
+CTNNA1,RASGRF2,Unrelated baits,0.05,0.205887065343304,1,Not selected,[5740]
+CTNNA1,RGL1,Unrelated baits,0.05,,0,Not assessable,[]
+CTNNA1,RGL2,Unrelated baits,0.05,,0,Not assessable,[]
+CTNNA1,Luciferase,Luciferase control,0.05,0.56607732947455,1,Not selected,[12682]
+CTNNA1,RAP1A,RAP family,0.1,0.0363999037108555,2,Selected,"[1736, 7369]"
+CTNNA1,RAP1B,RAP family,0.1,0.293259317338873,1,Not selected,[7645]
+CTNNA1,RAP2A,RAP family,0.1,0.0513107677945576,2,Selected,"[2115, 2564]"
+CTNNA1,RAP2B,RAP family,0.1,0.0409091047196928,2,Selected,"[1855, 3404]"
+CTNNA1,HRAS,Unrelated baits,0.1,0.0174022551211958,2,Selected,"[1151, 1835]"
+CTNNA1,KRAS,Unrelated baits,0.1,,0,Not assessable,[]
+CTNNA1,NRAS,Unrelated baits,0.1,0.0335372955098979,2,Selected,"[1646, 5532]"
+CTNNA1,RADIL,Unrelated baits,0.1,0.0473452780448842,1,Selected,[2026]
+CTNNA1,RALA,Unrelated baits,0.1,,0,Not assessable,[]
+CTNNA1,RALB,Unrelated baits,0.1,0.394326428321096,1,Not selected,[9730]
+CTNNA1,RALGDS,Unrelated baits,0.1,0.241891784835848,1,Not selected,[6510]
+CTNNA1,RASGRF2,Unrelated baits,0.1,0.205887065343304,1,Not selected,[5740]
+CTNNA1,RGL1,Unrelated baits,0.1,,0,Not assessable,[]
+CTNNA1,RGL2,Unrelated baits,0.1,,0,Not assessable,[]
+CTNNA1,Luciferase,Luciferase control,0.1,0.56607732947455,1,Not selected,[12682]
+DUSP23,RAP1A,RAP family,0.01,0.081325299225794,2,Not selected,"[2869, 3654]"
+DUSP23,RAP1B,RAP family,0.01,0.000531772063266871,1,Selected,[285]
+DUSP23,RAP2A,RAP family,0.01,0.000324309453337834,2,Selected,"[235, 369]"
+DUSP23,RAP2B,RAP family,0.01,0.000295177495280019,2,Selected,"[227, 387]"
+DUSP23,HRAS,Unrelated baits,0.01,1.06430559771627e-05,2,Selected,"[88, 133]"
+DUSP23,KRAS,Unrelated baits,0.01,,0,Not assessable,[]
+DUSP23,NRAS,Unrelated baits,0.01,0.000428911345204539,2,Selected,"[265, 279]"
+DUSP23,RADIL,Unrelated baits,0.01,,0,Not assessable,[]
+DUSP23,RALA,Unrelated baits,0.01,,0,Not assessable,[]
+DUSP23,RALB,Unrelated baits,0.01,0.271035548348498,1,Not selected,[7123]
+DUSP23,RALGDS,Unrelated baits,0.01,0.00120096540715355,1,Selected,[385]
+DUSP23,RASGRF2,Unrelated baits,0.01,,0,Not assessable,[]
+DUSP23,RGL1,Unrelated baits,0.01,0.000935791937311878,1,Selected,[351]
+DUSP23,RGL2,Unrelated baits,0.01,0.235437847075129,1,Not selected,[6354]
+DUSP23,Luciferase,Luciferase control,0.01,,0,Not assessable,[]
+DUSP23,RAP1A,RAP family,0.05,0.081325299225794,2,Not selected,"[2869, 3654]"
+DUSP23,RAP1B,RAP family,0.05,0.000531772063266871,1,Selected,[285]
+DUSP23,RAP2A,RAP family,0.05,0.000324309453337834,2,Selected,"[235, 369]"
+DUSP23,RAP2B,RAP family,0.05,0.000295177495280019,2,Selected,"[227, 387]"
+DUSP23,HRAS,Unrelated baits,0.05,1.06430559771627e-05,2,Selected,"[88, 133]"
+DUSP23,KRAS,Unrelated baits,0.05,,0,Not assessable,[]
+DUSP23,NRAS,Unrelated baits,0.05,0.000428911345204539,2,Selected,"[265, 279]"
+DUSP23,RADIL,Unrelated baits,0.05,,0,Not assessable,[]
+DUSP23,RALA,Unrelated baits,0.05,,0,Not assessable,[]
+DUSP23,RALB,Unrelated baits,0.05,0.271035548348498,1,Not selected,[7123]
+DUSP23,RALGDS,Unrelated baits,0.05,0.00120096540715355,1,Selected,[385]
+DUSP23,RASGRF2,Unrelated baits,0.05,,0,Not assessable,[]
+DUSP23,RGL1,Unrelated baits,0.05,0.000935791937311878,1,Selected,[351]
+DUSP23,RGL2,Unrelated baits,0.05,0.235437847075129,1,Not selected,[6354]
+DUSP23,Luciferase,Luciferase control,0.05,,0,Not assessable,[]
+DUSP23,RAP1A,RAP family,0.1,0.081325299225794,2,Selected,"[2869, 3654]"
+DUSP23,RAP1B,RAP family,0.1,0.000531772063266871,1,Selected,[285]
+DUSP23,RAP2A,RAP family,0.1,0.000324309453337834,2,Selected,"[235, 369]"
+DUSP23,RAP2B,RAP family,0.1,0.000295177495280019,2,Selected,"[227, 387]"
+DUSP23,HRAS,Unrelated baits,0.1,1.06430559771627e-05,2,Selected,"[88, 133]"
+DUSP23,KRAS,Unrelated baits,0.1,,0,Not assessable,[]
+DUSP23,NRAS,Unrelated baits,0.1,0.000428911345204539,2,Selected,"[265, 279]"
+DUSP23,RADIL,Unrelated baits,0.1,,0,Not assessable,[]
+DUSP23,RALA,Unrelated baits,0.1,,0,Not assessable,[]
+DUSP23,RALB,Unrelated baits,0.1,0.271035548348498,1,Not selected,[7123]
+DUSP23,RALGDS,Unrelated baits,0.1,0.00120096540715355,1,Selected,[385]
+DUSP23,RASGRF2,Unrelated baits,0.1,,0,Not assessable,[]
+DUSP23,RGL1,Unrelated baits,0.1,0.000935791937311878,1,Selected,[351]
+DUSP23,RGL2,Unrelated baits,0.1,0.235437847075129,1,Not selected,[6354]
+DUSP23,Luciferase,Luciferase control,0.1,,0,Not assessable,[]
+GALC,RAP1A,RAP family,0.01,0.0094572604624238,1,Selected,[844]
+GALC,RAP1B,RAP family,0.01,0.0479673130073603,1,Not selected,[2037]
+GALC,RAP2A,RAP family,0.01,0.0416471644681936,2,Not selected,"[1884, 8620]"
+GALC,RAP2B,RAP family,0.01,0.0195823772773594,2,Not selected,"[1233, 6407]"
+GALC,HRAS,Unrelated baits,0.01,0.261706548549819,1,Not selected,[6928]
+GALC,KRAS,Unrelated baits,0.01,0.0123129383279498,2,Not selected,"[975, 2850]"
+GALC,NRAS,Unrelated baits,0.01,,0,Not assessable,[]
+GALC,RADIL,Unrelated baits,0.01,0.234429852640767,1,Not selected,[6339]
+GALC,RALA,Unrelated baits,0.01,0.0680819583332878,2,Not selected,"[2507, 6331]"
+GALC,RALB,Unrelated baits,0.01,0.0584370876094918,2,Not selected,"[2285, 3325]"
+GALC,RALGDS,Unrelated baits,0.01,0.0220136431890525,1,Not selected,[1305]
+GALC,RASGRF2,Unrelated baits,0.01,0.175726215841828,1,Not selected,[5087]
+GALC,RGL1,Unrelated baits,0.01,0.060201677368907,1,Not selected,[2339]
+GALC,RGL2,Unrelated baits,0.01,0.000865865053209181,1,Selected,[344]
+GALC,Luciferase,Luciferase control,0.01,0.193626151955959,1,Not selected,[5453]
+GALC,RAP1A,RAP family,0.05,0.0094572604624238,1,Selected,[844]
+GALC,RAP1B,RAP family,0.05,0.0479673130073603,1,Selected,[2037]
+GALC,RAP2A,RAP family,0.05,0.0416471644681936,2,Selected,"[1884, 8620]"
+GALC,RAP2B,RAP family,0.05,0.0195823772773594,2,Selected,"[1233, 6407]"
+GALC,HRAS,Unrelated baits,0.05,0.261706548549819,1,Not selected,[6928]
+GALC,KRAS,Unrelated baits,0.05,0.0123129383279498,2,Selected,"[975, 2850]"
+GALC,NRAS,Unrelated baits,0.05,,0,Not assessable,[]
+GALC,RADIL,Unrelated baits,0.05,0.234429852640767,1,Not selected,[6339]
+GALC,RALA,Unrelated baits,0.05,0.0680819583332878,2,Not selected,"[2507, 6331]"
+GALC,RALB,Unrelated baits,0.05,0.0584370876094918,2,Not selected,"[2285, 3325]"
+GALC,RALGDS,Unrelated baits,0.05,0.0220136431890525,1,Selected,[1305]
+GALC,RASGRF2,Unrelated baits,0.05,0.175726215841828,1,Not selected,[5087]
+GALC,RGL1,Unrelated baits,0.05,0.060201677368907,1,Not selected,[2339]
+GALC,RGL2,Unrelated baits,0.05,0.000865865053209181,1,Selected,[344]
+GALC,Luciferase,Luciferase control,0.05,0.193626151955959,1,Not selected,[5453]
+GALC,RAP1A,RAP family,0.1,0.0094572604624238,1,Selected,[844]
+GALC,RAP1B,RAP family,0.1,0.0479673130073603,1,Selected,[2037]
+GALC,RAP2A,RAP family,0.1,0.0416471644681936,2,Selected,"[1884, 8620]"
+GALC,RAP2B,RAP family,0.1,0.0195823772773594,2,Selected,"[1233, 6407]"
+GALC,HRAS,Unrelated baits,0.1,0.261706548549819,1,Not selected,[6928]
+GALC,KRAS,Unrelated baits,0.1,0.0123129383279498,2,Selected,"[975, 2850]"
+GALC,NRAS,Unrelated baits,0.1,,0,Not assessable,[]
+GALC,RADIL,Unrelated baits,0.1,0.234429852640767,1,Not selected,[6339]
+GALC,RALA,Unrelated baits,0.1,0.0680819583332878,2,Selected,"[2507, 6331]"
+GALC,RALB,Unrelated baits,0.1,0.0584370876094918,2,Selected,"[2285, 3325]"
+GALC,RALGDS,Unrelated baits,0.1,0.0220136431890525,1,Selected,[1305]
+GALC,RASGRF2,Unrelated baits,0.1,0.175726215841828,1,Not selected,[5087]
+GALC,RGL1,Unrelated baits,0.1,0.060201677368907,1,Selected,[2339]
+GALC,RGL2,Unrelated baits,0.1,0.000865865053209181,1,Selected,[344]
+GALC,Luciferase,Luciferase control,0.1,0.193626151955959,1,Not selected,[5453]
+RAP1GDS1,RAP1A,RAP family,0.01,0.0,2,Selected,"[5, 19]"
+RAP1GDS1,RAP1B,RAP family,0.01,0.0,2,Selected,"[2, 4]"
+RAP1GDS1,RAP2A,RAP family,0.01,0.000394909883075126,2,Selected,"[256, 289]"
+RAP1GDS1,RAP2B,RAP family,0.01,3.54827278670199e-13,2,Selected,"[10, 28]"
+RAP1GDS1,HRAS,Unrelated baits,0.01,0.0,2,Selected,"[8, 69]"
+RAP1GDS1,KRAS,Unrelated baits,0.01,1.63373306763859e-05,1,Selected,[94]
+RAP1GDS1,NRAS,Unrelated baits,0.01,2.71349363867301e-05,2,Selected,"[111, 5888]"
+RAP1GDS1,RADIL,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,RALA,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,RALB,Unrelated baits,0.01,0.098968575074812,1,Not selected,[3328]
+RAP1GDS1,RALGDS,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,RASGRF2,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,RGL1,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,RGL2,Unrelated baits,0.01,,0,Not assessable,[]
+RAP1GDS1,Luciferase,Luciferase control,0.01,,0,Not assessable,[]
+RAP1GDS1,RAP1A,RAP family,0.05,0.0,2,Selected,"[5, 19]"
+RAP1GDS1,RAP1B,RAP family,0.05,0.0,2,Selected,"[2, 4]"
+RAP1GDS1,RAP2A,RAP family,0.05,0.000394909883075126,2,Selected,"[256, 289]"
+RAP1GDS1,RAP2B,RAP family,0.05,3.54827278670199e-13,2,Selected,"[10, 28]"
+RAP1GDS1,HRAS,Unrelated baits,0.05,0.0,2,Selected,"[8, 69]"
+RAP1GDS1,KRAS,Unrelated baits,0.05,1.63373306763859e-05,1,Selected,[94]
+RAP1GDS1,NRAS,Unrelated baits,0.05,2.71349363867301e-05,2,Selected,"[111, 5888]"
+RAP1GDS1,RADIL,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,RALA,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,RALB,Unrelated baits,0.05,0.098968575074812,1,Not selected,[3328]
+RAP1GDS1,RALGDS,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,RASGRF2,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,RGL1,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,RGL2,Unrelated baits,0.05,,0,Not assessable,[]
+RAP1GDS1,Luciferase,Luciferase control,0.05,,0,Not assessable,[]
+RAP1GDS1,RAP1A,RAP family,0.1,0.0,2,Selected,"[5, 19]"
+RAP1GDS1,RAP1B,RAP family,0.1,0.0,2,Selected,"[2, 4]"
+RAP1GDS1,RAP2A,RAP family,0.1,0.000394909883075126,2,Selected,"[256, 289]"
+RAP1GDS1,RAP2B,RAP family,0.1,3.54827278670199e-13,2,Selected,"[10, 28]"
+RAP1GDS1,HRAS,Unrelated baits,0.1,0.0,2,Selected,"[8, 69]"
+RAP1GDS1,KRAS,Unrelated baits,0.1,1.63373306763859e-05,1,Selected,[94]
+RAP1GDS1,NRAS,Unrelated baits,0.1,2.71349363867301e-05,2,Selected,"[111, 5888]"
+RAP1GDS1,RADIL,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,RALA,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,RALB,Unrelated baits,0.1,0.098968575074812,1,Selected,[3328]
+RAP1GDS1,RALGDS,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,RASGRF2,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,RGL1,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,RGL2,Unrelated baits,0.1,,0,Not assessable,[]
+RAP1GDS1,Luciferase,Luciferase control,0.1,,0,Not assessable,[]
+UBB,RAP1A,RAP family,0.01,0.0359416537792648,2,Not selected,"[1710, 1883]"
+UBB,RAP1B,RAP family,0.01,,0,Not assessable,[]
+UBB,RAP2A,RAP family,0.01,,0,Not assessable,[]
+UBB,RAP2B,RAP family,0.01,0.000193091386602773,2,Selected,"[205, 564]"
+UBB,HRAS,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,KRAS,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,NRAS,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RADIL,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RALA,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RALB,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RALGDS,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RASGRF2,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RGL1,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,RGL2,Unrelated baits,0.01,,0,Not assessable,[]
+UBB,Luciferase,Luciferase control,0.01,,0,Not assessable,[]
+UBB,RAP1A,RAP family,0.05,0.0359416537792648,2,Selected,"[1710, 1883]"
+UBB,RAP1B,RAP family,0.05,,0,Not assessable,[]
+UBB,RAP2A,RAP family,0.05,,0,Not assessable,[]
+UBB,RAP2B,RAP family,0.05,0.000193091386602773,2,Selected,"[205, 564]"
+UBB,HRAS,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,KRAS,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,NRAS,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RADIL,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RALA,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RALB,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RALGDS,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RASGRF2,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RGL1,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,RGL2,Unrelated baits,0.05,,0,Not assessable,[]
+UBB,Luciferase,Luciferase control,0.05,,0,Not assessable,[]
+UBB,RAP1A,RAP family,0.1,0.0359416537792648,2,Selected,"[1710, 1883]"
+UBB,RAP1B,RAP family,0.1,,0,Not assessable,[]
+UBB,RAP2A,RAP family,0.1,,0,Not assessable,[]
+UBB,RAP2B,RAP family,0.1,0.000193091386602773,2,Selected,"[205, 564]"
+UBB,HRAS,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,KRAS,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,NRAS,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RADIL,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RALA,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RALB,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RALGDS,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RASGRF2,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RGL1,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,RGL2,Unrelated baits,0.1,,0,Not assessable,[]
+UBB,Luciferase,Luciferase control,0.1,,0,Not assessable,[]

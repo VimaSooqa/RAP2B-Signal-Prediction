@@ -1,0 +1,9 @@
+gene,Raw_records_RAP1B,Raw_FDR_RAP1B,FDR_RAP1B,Exclusions_RAP1B,Status_RAP1B,Raw_records_RAP2B,Raw_FDR_RAP2B,FDR_RAP2B,Exclusions_RAP2B,Status_RAP2B,Replication_status
+CALML5,2,5.030e-01; 5.795e-01,,Ambiguous duplicate,Not assessable,2,4.729e-01; 6.271e-01,,Ambiguous duplicate,Not assessable,Replication not assessable
+CALML3,1,2.489e-01,0.248899499957022,,Not selected,1,1.807e-01,0.180740698277711,,Not selected,RAP2B not selected at primary FDR
+GALC,0,,,,No measurement,0,,,,No measurement,Replication not assessable
+DUSP23,0,,,,No measurement,0,,,,No measurement,Replication not assessable
+UBB,0,,,,No measurement,0,,,,No measurement,Replication not assessable
+RAP1GDS1,2,5.533e-10; 6.243e-10,,Ambiguous duplicate,Not assessable,2,1.157e-05; 9.397e-04,,Ambiguous duplicate,Not assessable,Replication not assessable
+ANXA1,2,3.466e-01; 4.080e-01,,Ambiguous duplicate,Not assessable,2,2.661e-01; 3.437e-01,,Ambiguous duplicate,Not assessable,Replication not assessable
+CTNNA1,0,,,,No measurement,0,,,,No measurement,Replication not assessable

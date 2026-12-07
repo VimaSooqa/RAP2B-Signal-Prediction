@@ -1,0 +1,930 @@
+Verified and copied 30 input files.
+
+Executing notebook cell 3
+
+Executing notebook cell 7
+Checked: 10 out of 10
+
+Executing notebook cell 9
+Unique genes in background: 85
+Original panel rows: 5187
+Duplicate key rows: 0
+Clean panel rows: 5006
+Invalid NSAF values: 0
+Invalid FDR values: 0
+                             Count
+exclusion_reason                  
+Included                      5006
+Missing prey identifier          0
+Unresolved nucleotide state      0
+Luciferase background          165
+Bait gene                       16
+Ambiguous duplicate              0
+
+Executing notebook cell 11
+       U_ML  U_sel
+State             
+GDP      98     98
+GTP      36     36
+
+Executing notebook cell 13
+Total observations: 134
+Unique genes: 103
+    gene state   x_RAP1A   x_RAP1B   x_RAP2A   y_RAP2B                                     source_row_ids
+0   ACTB   GDP -1.628256 -2.581472 -2.122123 -2.544861  {"RAP1A": 3617, "RAP1B": 13645, "RAP2A": 10245...
+1   ACTB   GTP -2.011503 -1.917070 -2.481973 -2.707435  {"RAP1A": 6244, "RAP1B": 6224, "RAP2A": 12311,...
+2  AIFM1   GDP -3.065489 -2.790391 -3.218003 -2.807557  {"RAP1A": 14218, "RAP1B": 12465, "RAP2A": 1447...
+3   ALG1   GDP -3.329269 -3.400958 -3.050418 -2.866230  {"RAP1A": 9417, "RAP1B": 10264, "RAP2A": 6826,...
+4  ANXA1   GDP -3.423675 -3.273516 -2.810272 -3.173712  {"RAP1A": 11000, "RAP1B": 9948, "RAP2A": 6279,...
+
+Executing notebook cell 15
+       gene state     FDR_RAP1A     FDR_RAP1B  ...  valid_FDR_RAP2A  valid_FDR_RAP2B  ML_eligible  Selection_eligible
+0  RAP1GDS1   GDP  0.000000e+00  0.000000e+00  ...             True             True         True                True
+1  RAP1GDS1   GTP  4.829854e-10  0.000000e+00  ...             True             True         True                True
+2    TRIM32   GTP           NaN           NaN  ...             True             True        False               False
+3   LGALS7B   GDP           NaN  1.008761e-08  ...             True            False        False               False
+4   PHACTR4   GTP           NaN  1.095370e-10  ...            False            False        False               False
+
+[5 rows x 16 columns]
+
+Executing notebook cell 17
+state                                      GDP          GTP
+Original records                   2592.000000  2595.000000
+Records after exclusions           2495.000000  2511.000000
+Excluded records                     97.000000    84.000000
+Original gene-state pairs          1550.000000  1403.000000
+Gene-state pairs after exclusions  1501.000000  1359.000000
+Valid RAP2B NSAF                    767.000000   728.000000
+Missing or invalid RAP2B NSAF       783.000000   675.000000
+Comparator coverage loss            669.000000   692.000000
+U_ML                                 98.000000    36.000000
+U_sel                                98.000000    36.000000
+Total ML coverage loss             1452.000000  1367.000000
+Total selection coverage loss      1452.000000  1367.000000
+Target min                           -4.463940    -4.251503
+Target max                           -1.317865    -1.602820
+
+Executing notebook cell 18
+   state measurement                 reason  Count
+0    GDP         FDR              Bait gene      8
+1    GDP         FDR  Luciferase background     89
+2    GDP         FDR    Missing observation   3608
+3    GDP        NSAF              Bait gene      8
+4    GDP        NSAF  Luciferase background     89
+5    GDP        NSAF    Missing observation   3608
+6    GTP         FDR              Bait gene      8
+7    GTP         FDR  Luciferase background     76
+8    GTP         FDR    Missing observation   3017
+9    GTP        NSAF              Bait gene      8
+10   GTP        NSAF  Luciferase background     76
+11   GTP        NSAF    Missing observation   3017
+
+Executing notebook cell 21
+  state  Observations  Unique_genes  Mean_NSAF  Median_NSAF  Std_NSAF  Min_NSAF  Max_NSAF     Group
+0   GDP           669           669    -3.6304      -3.7127    0.3803   -4.1590   -1.5312  Excluded
+1   GDP            98            98    -2.9725      -2.9185    0.5785   -4.4639   -1.3179  Included
+2   GTP           692           692    -3.3746      -3.4467    0.4142   -3.9473   -1.2277  Excluded
+3   GTP            36            36    -2.8706      -2.8994    0.6015   -4.2515   -1.6028  Included
+<pandas.io.formats.style.Styler object at 0x0000023FFC09E510>
+       Valid_target  Included  Inclusion_rate  Excluded
+state                                                  
+GDP             767        98          0.1278       669
+GTP             728        36          0.0495       692
+Observations: 1495
+Included: 134
+Excluded: 1361
+Unique genes: 1058
+Model converged: True
+
+Executing notebook cell 22
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 25
+Number of observations: 134
+Number of unique genes: 103
+    x_RAP1A   x_RAP1B   x_RAP2A  state_indicator
+0 -1.628256 -2.581472 -2.122123                0
+1 -2.011503 -1.917070 -2.481973                1
+2 -3.065489 -2.790391 -3.218003                0
+3 -3.329269 -3.400958 -3.050418                0
+4 -3.423675 -3.273516 -2.810272                0
+
+Executing notebook cell 27
+
+Executing notebook cell 29
+   Outer fold  Train rows  Test rows  Train genes  Test genes  Gene overlap
+0           1         107         27           83          20             0
+1           2         107         27           82          21             0
+2           3         107         27           82          21             0
+3           4         107         27           82          21             0
+4           5         108         26           83          20             0
+
+Executing notebook cell 31
+    Outer fold  Inner fold  Train rows  Validation rows  Train genes  Validation genes  Gene overlap  Outer test gene overlap
+0            1           1          71               36           55                28             0                        0
+1            1           2          71               36           55                28             0                        0
+2            1           3          72               35           56                27             0                        0
+3            2           1          71               36           55                27             0                        0
+4            2           2          71               36           54                28             0                        0
+5            2           3          72               35           55                27             0                        0
+6            3           1          71               36           55                27             0                        0
+7            3           2          71               36           54                28             0                        0
+8            3           3          72               35           55                27             0                        0
+9            4           1          71               36           55                27             0                        0
+10           4           2          71               36           54                28             0                        0
+11           4           3          72               35           55                27             0                        0
+12           5           1          72               36           56                27             0                        0
+13           5           2          72               36           55                28             0                        0
+14           5           3          72               36           55                28             0                        0
+
+Executing notebook cell 33
+All validation and data leakage checks passed.
+
+Executing notebook cell 35
+    gene state   y_RAP2B  outer_fold  pred_training_mean  pred_comparator_median
+0   ACTB   GDP -2.544861           1           -2.931044               -2.122123
+1   ACTB   GTP -2.707435           1           -2.931044               -2.011503
+2  AIFM1   GDP -2.807557           4           -2.981426               -3.065489
+3   ALG1   GDP -2.866230           3           -2.932881               -3.329269
+4  ANXA1   GDP -3.173712           5           -2.932589               -3.273516
+5  ANXA1   GTP -2.212227           5           -2.932589               -2.414833
+6  ANXA2   GDP -2.476445           4           -2.981426               -2.295587
+7  ANXA2   GTP -2.633615           4           -2.981426               -2.487774
+8   APRT   GDP -2.971865           3           -2.932881               -3.106431
+9   APRT   GTP -3.095220           3           -2.932881               -3.120874
+                               Passed
+Check                                
+Correct number of outer folds    True
+Correct number of inner folds    True
+No outer gene overlap            True
+No inner gene overlap            True
+Outer test isolation             True
+Same gene in one outer fold      True
+Same gene in one inner fold      True
+Every observation tested once    True
+Complete baseline predictions    True
+Correct permitted predictors     True
+
+Executing notebook cell 38
+   model__alpha
+0           0.1
+1           1.0
+2          10.0
+3         100.0
+   max_depth  min_samples_leaf
+0          3                 3
+1          3                10
+2          6                 3
+3          6                10
+
+Executing notebook cell 40
+
+Executing notebook cell 42
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.299792
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296003
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.263901
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.288395
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.295051
+   model  outer_fold  search_order             parameters  mean_inner_MAE  inner_MAE_1  inner_MAE_2  inner_MAE_3  selected
+0  Ridge           1             3   {"model__alpha": 10}        0.299792     0.293505     0.284515     0.321357      True
+1  Ridge           2             2    {"model__alpha": 1}        0.296003     0.301909     0.275048     0.311053      True
+2  Ridge           3             1  {"model__alpha": 0.1}        0.263901     0.274122     0.245916     0.271664      True
+3  Ridge           4             1  {"model__alpha": 0.1}        0.288395     0.309182     0.295569     0.260433      True
+4  Ridge           5             1  {"model__alpha": 0.1}        0.295051     0.326653     0.310578     0.247922      True
+    gene state  model  outer_fold  observed  prediction  residual                                model_configuration
+0   ACTB   GDP  Ridge           1 -2.544861   -2.057271 -0.487591  {"selected_parameters": {"model__alpha": 10}, ...
+1   ACTB   GTP  Ridge           1 -2.707435   -2.347365 -0.360070  {"selected_parameters": {"model__alpha": 10}, ...
+2  AIFM1   GDP  Ridge           4 -2.807557   -3.200897  0.393340  {"selected_parameters": {"model__alpha": 0.1},...
+3   ALG1   GDP  Ridge           3 -2.866230   -3.194025  0.327795  {"selected_parameters": {"model__alpha": 0.1},...
+4  ANXA1   GDP  Ridge           5 -3.173712   -3.028876 -0.144836  {"selected_parameters": {"model__alpha": 0.1},...
+5  ANXA1   GTP  Ridge           5 -2.212227   -2.574865  0.362639  {"selected_parameters": {"model__alpha": 0.1},...
+6  ANXA2   GDP  Ridge           4 -2.476445   -2.359777 -0.116668  {"selected_parameters": {"model__alpha": 0.1},...
+7  ANXA2   GTP  Ridge           4 -2.633615   -2.596642 -0.036974  {"selected_parameters": {"model__alpha": 0.1},...
+8   APRT   GDP  Ridge           3 -2.971865   -3.332837  0.360973  {"selected_parameters": {"model__alpha": 0.1},...
+9   APRT   GTP  Ridge           3 -3.095220   -3.144664  0.049443  {"selected_parameters": {"model__alpha": 0.1},...
+
+Executing notebook cell 44
+Random Forest | Outer fold 1 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 10} | Inner MAE: 0.362749
+Random Forest | Outer fold 2 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 3} | Inner MAE: 0.351218
+Random Forest | Outer fold 3 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 10} | Inner MAE: 0.297398
+Random Forest | Outer fold 4 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 10} | Inner MAE: 0.360006
+Random Forest | Outer fold 5 | Best parameters: {'max_depth': 3, 'min_samples_leaf': 3} | Inner MAE: 0.352390
+           model  outer_fold  search_order  ...  inner_MAE_2  inner_MAE_3  selected
+0  Random Forest           1             2  ...     0.371904     0.370552      True
+1  Random Forest           2             1  ...     0.358577     0.375553      True
+2  Random Forest           3             2  ...     0.303569     0.327983      True
+3  Random Forest           4             2  ...     0.403406     0.364358      True
+4  Random Forest           5             1  ...     0.343324     0.364288      True
+
+[5 rows x 9 columns]
+    gene state          model  outer_fold  observed  prediction  residual                                model_configuration
+0   ACTB   GDP  Random Forest           1 -2.544861   -2.112890 -0.431971  {"selected_parameters": {"max_depth": 3, "min_...
+1   ACTB   GTP  Random Forest           1 -2.707435   -2.243560 -0.463875  {"selected_parameters": {"max_depth": 3, "min_...
+2  AIFM1   GDP  Random Forest           4 -2.807557   -3.111013  0.303456  {"selected_parameters": {"max_depth": 3, "min_...
+3   ALG1   GDP  Random Forest           3 -2.866230   -3.188140  0.321910  {"selected_parameters": {"max_depth": 3, "min_...
+4  ANXA1   GDP  Random Forest           5 -3.173712   -3.064849 -0.108863  {"selected_parameters": {"max_depth": 3, "min_...
+5  ANXA1   GTP  Random Forest           5 -2.212227   -2.311737  0.099511  {"selected_parameters": {"max_depth": 3, "min_...
+6  ANXA2   GDP  Random Forest           4 -2.476445   -2.174434 -0.302011  {"selected_parameters": {"max_depth": 3, "min_...
+7  ANXA2   GTP  Random Forest           4 -2.633615   -2.354674 -0.278941  {"selected_parameters": {"max_depth": 3, "min_...
+8   APRT   GDP  Random Forest           3 -2.971865   -3.536140  0.564275  {"selected_parameters": {"max_depth": 3, "min_...
+9   APRT   GTP  Random Forest           3 -3.095220   -3.145364  0.050144  {"selected_parameters": {"max_depth": 3, "min_...
+
+Executing notebook cell 46
+     gene state          model  outer_fold  observed  prediction  residual                                model_configuration
+0    ACTB   GDP  Training Mean           1 -2.544861   -2.931044  0.386182  {"method": "training_mean", "training_target_m...
+1    ACTB   GTP  Training Mean           1 -2.707435   -2.931044  0.223608  {"method": "training_mean", "training_target_m...
+2    ARF4   GDP  Training Mean           1 -2.713817   -2.931044  0.217227  {"method": "training_mean", "training_target_m...
+3    ARL1   GDP  Training Mean           1 -2.884445   -2.931044  0.046598  {"method": "training_mean", "training_target_m...
+4    ARL1   GTP  Training Mean           1 -3.177159   -2.931044 -0.246115  {"method": "training_mean", "training_target_m...
+5   CDIPT   GDP  Training Mean           1 -2.990033   -2.931044 -0.058989  {"method": "training_mean", "training_target_m...
+6  DNAJA2   GDP  Training Mean           1 -2.823564   -2.931044  0.107479  {"method": "training_mean", "training_target_m...
+7  EEF1A1   GDP  Training Mean           1 -2.493852   -2.931044  0.437191  {"method": "training_mean", "training_target_m...
+8  EEF1A1   GTP  Training Mean           1 -2.785811   -2.931044  0.145232  {"method": "training_mean", "training_target_m...
+9    GALC   GTP  Training Mean           1 -3.071340   -2.931044 -0.140296  {"method": "training_mean", "training_target_m...
+                   rows  unique_genes  outer_folds
+model                                             
+Training Mean       134           103            5
+Comparator Median   134           103            5
+Ridge               134           103            5
+Random Forest       134           103            5
+
+Executing notebook cell 48
+
+Executing notebook cell 50
+               Model  Unique genes    N     MAE  Spearman Spearman_status
+0      Training Mean           103  134  0.4580   -0.0898         Defined
+1  Comparator Median           103  134  0.2897    0.7526         Defined
+2              Ridge           103  134  0.2896    0.7574         Defined
+3      Random Forest           103  134  0.3217    0.6899         Defined
+                Model  Outer fold  Unique genes   N     MAE  Spearman                  Spearman_status
+0       Training Mean           1            20  27  0.4574       NaN  Undefined: constant predictions
+1       Training Mean           2            21  27  0.4292       NaN  Undefined: constant predictions
+2       Training Mean           3            21  27  0.5626       NaN  Undefined: constant predictions
+3       Training Mean           4            21  27  0.4179       NaN  Undefined: constant predictions
+4       Training Mean           5            20  26  0.4217       NaN  Undefined: constant predictions
+5   Comparator Median           1            20  27  0.2523    0.8663                          Defined
+6   Comparator Median           2            21  27  0.2807    0.7241                          Defined
+7   Comparator Median           3            21  27  0.3831    0.6490                          Defined
+8   Comparator Median           4            21  27  0.2882    0.7143                          Defined
+9   Comparator Median           5            20  26  0.2426    0.8092                          Defined
+10              Ridge           1            20  27  0.2469    0.8816                          Defined
+11              Ridge           2            21  27  0.2778    0.7399                          Defined
+12              Ridge           3            21  27  0.3791    0.6514                          Defined
+13              Ridge           4            21  27  0.2859    0.7869                          Defined
+14              Ridge           5            20  26  0.2573    0.7853                          Defined
+15      Random Forest           1            20  27  0.3069    0.8288                          Defined
+16      Random Forest           2            21  27  0.2962    0.6557                          Defined
+17      Random Forest           3            21  27  0.3992    0.5800                          Defined
+18      Random Forest           4            21  27  0.3261    0.7742                          Defined
+19      Random Forest           5            20  26  0.2786    0.7176                          Defined
+
+Executing notebook cell 51
+               Model  Unique genes    N  OOF_MAE  ...  Spearman_std  Spearman_defined_folds  Total_folds  Spearman_undefined_folds
+0      Training Mean           103  134   0.4580  ...           NaN                       0            5                         5
+1  Comparator Median           103  134   0.2897  ...        0.0854                       5            5                         0
+2              Ridge           103  134   0.2896  ...        0.0836                       5            5                         0
+3      Random Forest           103  134   0.3217  ...        0.0976                       5            5                         0
+
+[4 rows x 13 columns]
+
+Executing notebook cell 53
+               Model State   N  OOF_MAE  ...  Spearman_std  Spearman_defined_folds  Total_folds  Spearman_undefined_folds
+0      Training Mean   GDP  98   0.4509  ...           NaN                       0            5                         5
+1      Training Mean   GTP  36   0.4773  ...           NaN                       0            5                         5
+2  Comparator Median   GDP  98   0.2834  ...        0.0926                       5            5                         0
+3  Comparator Median   GTP  36   0.3069  ...        0.1354                       5            5                         0
+4              Ridge   GDP  98   0.2867  ...        0.0657                       5            5                         0
+5              Ridge   GTP  36   0.2976  ...        0.2963                       5            5                         0
+6      Random Forest   GDP  98   0.3112  ...        0.0650                       5            5                         0
+7      Random Forest   GTP  36   0.3503  ...        0.3341                       5            5                         0
+
+[8 rows x 14 columns]
+                Model State  Outer fold   N     MAE  Spearman                  Spearman_status
+0       Training Mean   GDP           1  18  0.4675       NaN  Undefined: constant predictions
+1       Training Mean   GDP           2  21  0.4236       NaN  Undefined: constant predictions
+2       Training Mean   GDP           3  20  0.5468       NaN  Undefined: constant predictions
+3       Training Mean   GDP           4  21  0.3882       NaN  Undefined: constant predictions
+4       Training Mean   GDP           5  18  0.4329       NaN  Undefined: constant predictions
+5       Training Mean   GTP           1   9  0.4370       NaN  Undefined: constant predictions
+6       Training Mean   GTP           2   6  0.4487       NaN  Undefined: constant predictions
+7       Training Mean   GTP           3   7  0.6077       NaN  Undefined: constant predictions
+8       Training Mean   GTP           4   6  0.5219       NaN  Undefined: constant predictions
+9       Training Mean   GTP           5   8  0.3966       NaN  Undefined: constant predictions
+10  Comparator Median   GDP           1  18  0.2548    0.8803                          Defined
+11  Comparator Median   GDP           2  21  0.2576    0.7610                          Defined
+12  Comparator Median   GDP           3  20  0.3707    0.6767                          Defined
+13  Comparator Median   GDP           4  21  0.2928    0.6805                          Defined
+14  Comparator Median   GDP           5  18  0.2343    0.8431                          Defined
+15  Comparator Median   GTP           1   9  0.2474    0.8500                          Defined
+16  Comparator Median   GTP           2   6  0.3615    0.4857                          Defined
+17  Comparator Median   GTP           3   7  0.4187    0.5714                          Defined
+18  Comparator Median   GTP           4   6  0.2720    0.6571                          Defined
+19  Comparator Median   GTP           5   8  0.2613    0.6190                          Defined
+20              Ridge   GDP           1  18  0.2859    0.8844                          Defined
+21              Ridge   GDP           2  21  0.2476    0.8013                          Defined
+22              Ridge   GDP           3  20  0.3694    0.7053                          Defined
+23              Ridge   GDP           4  21  0.2869    0.7597                          Defined
+24              Ridge   GDP           5  18  0.2411    0.7730                          Defined
+25              Ridge   GTP           1   9  0.1691    0.8500                          Defined
+26              Ridge   GTP           2   6  0.3836    0.0857                          Defined
+27              Ridge   GTP           3   7  0.4069    0.4286                          Defined
+28              Ridge   GTP           4   6  0.2823    0.6571                          Defined
+29              Ridge   GTP           5   8  0.2936    0.6905                          Defined
+30      Random Forest   GDP           1  18  0.3179    0.8263                          Defined
+31      Random Forest   GDP           2  21  0.2669    0.7662                          Defined
+32      Random Forest   GDP           3  20  0.3665    0.6571                          Defined
+33      Random Forest   GDP           4  21  0.3196    0.7675                          Defined
+34      Random Forest   GDP           5  18  0.2852    0.7049                          Defined
+35      Random Forest   GTP           1   9  0.2849    0.8500                          Defined
+36      Random Forest   GTP           2   6  0.3986   -0.0286                          Defined
+37      Random Forest   GTP           3   7  0.4928    0.3571                          Defined
+38      Random Forest   GTP           4   6  0.3490    0.6571                          Defined
+39      Random Forest   GTP           5   8  0.2637    0.5476                          Defined
+
+Executing notebook cell 54
+State             GDP     GTP
+Model                        
+Ridge          0.2867  0.2976
+Random Forest  0.3112  0.3503
+
+Executing notebook cell 56
+rap2b_analysis.ipynb:cell-56:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 58
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 62
+   Comparator count                                    Features  Rows  Unique genes
+0                 1                    x_RAP2A, state_indicator   134           103
+1                 2           x_RAP2A, x_RAP1B, state_indicator   134           103
+2                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator   134           103
+
+Executing notebook cell 64
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.317938
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296533
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.278548
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.307082
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.289956
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.327500
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.308077
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.279020
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.306444
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.295620
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.299792
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296003
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.263901
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.288395
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.295051
+    gene state  model  ...                                model_configuration  comparator_count                  features
+0   ACTB   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 10}, ...                 1  x_RAP2A, state_indicator
+1   ACTB   GTP  Ridge  ...  {"selected_parameters": {"model__alpha": 10}, ...                 1  x_RAP2A, state_indicator
+2  AIFM1   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+3   ALG1   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+4  ANXA1   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+5  ANXA1   GTP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+6  ANXA2   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+7  ANXA2   GTP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+8   APRT   GDP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+9   APRT   GTP  Ridge  ...  {"selected_parameters": {"model__alpha": 0.1},...                 1  x_RAP2A, state_indicator
+
+[10 rows x 10 columns]
+    model  outer_fold  search_order  ...  selected  comparator_count                                    features
+2   Ridge           1             3  ...      True                 1                    x_RAP2A, state_indicator
+5   Ridge           2             2  ...      True                 1                    x_RAP2A, state_indicator
+8   Ridge           3             1  ...      True                 1                    x_RAP2A, state_indicator
+12  Ridge           4             1  ...      True                 1                    x_RAP2A, state_indicator
+16  Ridge           5             1  ...      True                 1                    x_RAP2A, state_indicator
+22  Ridge           1             3  ...      True                 2           x_RAP2A, x_RAP1B, state_indicator
+24  Ridge           2             1  ...      True                 2           x_RAP2A, x_RAP1B, state_indicator
+28  Ridge           3             1  ...      True                 2           x_RAP2A, x_RAP1B, state_indicator
+32  Ridge           4             1  ...      True                 2           x_RAP2A, x_RAP1B, state_indicator
+36  Ridge           5             1  ...      True                 2           x_RAP2A, x_RAP1B, state_indicator
+42  Ridge           1             3  ...      True                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator
+45  Ridge           2             2  ...      True                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator
+48  Ridge           3             1  ...      True                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator
+52  Ridge           4             1  ...      True                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator
+56  Ridge           5             1  ...      True                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator
+
+[15 rows x 11 columns]
+
+Executing notebook cell 66
+   Comparator count                                    Features    N  OOF_MAE  MAE_mean  MAE_std
+0                 1                    x_RAP2A, state_indicator  134   0.3008    0.3009   0.0647
+1                 2           x_RAP2A, x_RAP1B, state_indicator  134   0.3008    0.3008   0.0629
+2                 3  x_RAP1A, x_RAP1B, x_RAP2A, state_indicator  134   0.2896    0.2894   0.0525
+
+Executing notebook cell 67
+Comparator count   MAE_1   MAE_2   MAE_3  Delta_2_vs_1  Delta_3_vs_2  Delta_3_vs_1
+Outer fold                                                                        
+1                 0.2092  0.2103  0.2469        0.0011        0.0367        0.0378
+2                 0.2971  0.3063  0.2778        0.0092       -0.0285       -0.0193
+3                 0.3911  0.3879  0.3791       -0.0032       -0.0087       -0.0119
+4                 0.2938  0.2983  0.2859        0.0045       -0.0124       -0.0079
+5                 0.3133  0.3013  0.2573       -0.0120       -0.0440       -0.0561
+                    mean     std
+Comparator count                
+Delta_2_vs_1     -0.0001  0.0081
+Delta_3_vs_2     -0.0114  0.0303
+Delta_3_vs_1     -0.0115  0.0335
+
+Executing notebook cell 69
+rap2b_analysis.ipynb:cell-69:42: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 71
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 73
+comparator_count    2   3  Total
+state                           
+GDP               126  98    224
+GTP               321  36    357
+Original observations: 134
+Extended observations: 581
+Additional observations: 447
+Unique genes: 449
+   Outer fold  Train rows  Test rows  Train genes  Test genes  Gene overlap
+0           1         464        117          358          91             0
+1           2         465        116          360          89             0
+2           3         465        116          358          91             0
+3           4         465        116          361          88             0
+4           5         465        116          359          90             0
+
+Executing notebook cell 74
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.263441
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.257575
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.239851
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.249360
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.256340
+Random Forest | Outer fold 1 | Best parameters: {'model__max_depth': 3, 'model__min_samples_leaf': 3} | Inner MAE: 0.267057
+Random Forest | Outer fold 2 | Best parameters: {'model__max_depth': 3, 'model__min_samples_leaf': 10} | Inner MAE: 0.262097
+Random Forest | Outer fold 3 | Best parameters: {'model__max_depth': 3, 'model__min_samples_leaf': 10} | Inner MAE: 0.246744
+Random Forest | Outer fold 4 | Best parameters: {'model__max_depth': 3, 'model__min_samples_leaf': 10} | Inner MAE: 0.255284
+Random Forest | Outer fold 5 | Best parameters: {'model__max_depth': 6, 'model__min_samples_leaf': 10} | Inner MAE: 0.252884
+    model  outer_fold  search_order             parameters  mean_inner_MAE  inner_MAE_1  inner_MAE_2  inner_MAE_3  selected
+1   Ridge           1             2    {"model__alpha": 1}        0.263441     0.264233     0.275355     0.250734      True
+6   Ridge           2             3   {"model__alpha": 10}        0.257575     0.260737     0.238190     0.273797      True
+9   Ridge           3             2    {"model__alpha": 1}        0.239851     0.235164     0.236586     0.247802      True
+13  Ridge           4             2    {"model__alpha": 1}        0.249360     0.239653     0.257114     0.251314      True
+16  Ridge           5             1  {"model__alpha": 0.1}        0.256340     0.243804     0.267845     0.257370      True
+            model  outer_fold  search_order  ...  inner_MAE_2  inner_MAE_3  selected
+0   Random Forest           1             1  ...     0.279243     0.261754      True
+5   Random Forest           2             2  ...     0.256190     0.280669      True
+9   Random Forest           3             2  ...     0.257310     0.248393      True
+13  Random Forest           4             2  ...     0.257788     0.261459      True
+19  Random Forest           5             4  ...     0.270633     0.245328      True
+
+[5 rows x 9 columns]
+    gene state   y_RAP2B  outer_fold  pred_training_mean  pred_comparator_median
+0  ABCB6   GTP -3.084270           1           -3.194053               -3.352328
+1  ABCC1   GDP -2.947779           1           -3.194053               -3.294185
+2  ABCC1   GTP -2.825021           1           -3.194053               -2.931532
+3  ABCC3   GTP -3.107390           2           -3.195992               -3.435587
+4  ABCD3   GTP -2.948054           3           -3.185580               -3.213730
+
+Executing notebook cell 75
+Performance across sensitivity subsets
+              Subset              Model  Observations     MAE  Spearman
+0     Complete cases      Training Mean           134  0.5064   -0.1384
+1     Complete cases  Comparator Median           134  0.2897    0.7526
+2     Complete cases              Ridge           134  0.2872    0.7595
+3     Complete cases      Random Forest           134  0.3083    0.7198
+4   Incomplete cases      Training Mean           447  0.3528   -0.0438
+5   Incomplete cases  Comparator Median           447  0.2608    0.5921
+6   Incomplete cases              Ridge           447  0.2398    0.6662
+7   Incomplete cases      Random Forest           447  0.2451    0.6442
+8   Extended dataset      Training Mean           581  0.3882   -0.0700
+9   Extended dataset  Comparator Median           581  0.2675    0.6553
+10  Extended dataset              Ridge           581  0.2507    0.7073
+11  Extended dataset      Random Forest           581  0.2597    0.6863
+MAE comparison
+Subset             Complete cases  Extended dataset  Incomplete cases
+Model                                                                
+Comparator Median          0.2897            0.2675            0.2608
+Random Forest              0.3083            0.2597            0.2451
+Ridge                      0.2872            0.2507            0.2398
+Training Mean              0.5064            0.3882            0.3528
+Comparison on the original complete-case subset
+               Model  Original_MAE  Original_Spearman  Extended_training_MAE  Extended_training_Spearman  Delta_MAE  Delta_Spearman
+0      Training Mean        0.4580            -0.0898                 0.5064                     -0.1384     0.0483         -0.0486
+1  Comparator Median        0.2897             0.7526                 0.2897                      0.7526    -0.0000          0.0000
+2              Ridge        0.2896             0.7574                 0.2872                      0.7595    -0.0024          0.0021
+3      Random Forest        0.3217             0.6899                 0.3083                      0.7198    -0.0134          0.0299
+
+Executing notebook cell 76
+rap2b_analysis.ipynb:cell-76:50: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+State-specific sensitivity analysis
+              Subset State              Model  Observations     MAE  Spearman
+0     Complete cases   GDP      Training Mean            98  0.4983   -0.1471
+1     Complete cases   GDP  Comparator Median            98  0.2834    0.7515
+2     Complete cases   GDP              Ridge            98  0.2876    0.7745
+3     Complete cases   GDP      Random Forest            98  0.3101    0.7177
+4     Complete cases   GTP      Training Mean            36  0.5283   -0.1626
+5     Complete cases   GTP  Comparator Median            36  0.3069    0.7418
+6     Complete cases   GTP              Ridge            36  0.2863    0.7192
+7     Complete cases   GTP      Random Forest            36  0.3034    0.7166
+8   Incomplete cases   GDP      Training Mean           126  0.3736    0.0577
+9   Incomplete cases   GDP  Comparator Median           126  0.2889    0.5549
+10  Incomplete cases   GDP              Ridge           126  0.2654    0.5955
+11  Incomplete cases   GDP      Random Forest           126  0.2799    0.5580
+12  Incomplete cases   GTP      Training Mean           321  0.3446   -0.0868
+13  Incomplete cases   GTP  Comparator Median           321  0.2498    0.6108
+14  Incomplete cases   GTP              Ridge           321  0.2297    0.6864
+15  Incomplete cases   GTP      Random Forest           321  0.2314    0.6711
+16  Extended dataset   GDP      Training Mean           224  0.4282   -0.0501
+17  Extended dataset   GDP  Comparator Median           224  0.2865    0.6829
+18  Extended dataset   GDP              Ridge           224  0.2751    0.7113
+19  Extended dataset   GDP      Random Forest           224  0.2932    0.6781
+20  Extended dataset   GTP      Training Mean           357  0.3631   -0.0883
+21  Extended dataset   GTP  Comparator Median           357  0.2555    0.6447
+22  Extended dataset   GTP              Ridge           357  0.2354    0.7011
+23  Extended dataset   GTP      Random Forest           357  0.2387    0.6874
+
+Executing notebook cell 77
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 80
+rap2b_analysis.ipynb:cell-80:31: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 82
+  state  fdr_cutoff  U_sel  RAP1A_selected  RAP1B_selected  RAP2A_selected  RAP2B_selected
+0   GDP        0.01     98               4               2               2               2
+1   GDP        0.05     98               7               5               5               5
+2   GDP        0.10     98              14               6              10              10
+3   GTP        0.01     36               2               1               1               1
+4   GTP        0.05     36               5               3               2               3
+5   GTP        0.10     36               6               8               4               7
+
+Executing notebook cell 84
+Family sharing summary
+  State  FDR cutoff  U_sel  RAP1A selected  ...  Family shared  RAP2B only  Shared fraction  RAP2B-only fraction
+0   GDP        0.01     98               4  ...              2           0              1.0                  0.0
+1   GDP        0.05     98               7  ...              4           1              0.8                  0.2
+2   GDP        0.10     98              14  ...             10           0              1.0                  0.0
+3   GTP        0.01     36               2  ...              1           0              1.0                  0.0
+4   GTP        0.05     36               5  ...              2           1           0.6667               0.3333
+5   GTP        0.10     36               6  ...              6           1           0.8571               0.1429
+
+[6 rows x 12 columns]
+Selected genes at primary FDR cutoff q = 0.05
+       gene state  fdr_cutoff     FDR_RAP1A  FDR_RAP1B  FDR_RAP2A     FDR_RAP2B selection_status
+0  RAP1GDS1   GDP        0.05  0.000000e+00   0.000000   0.000395  3.548273e-13    Family shared
+1    DUSP23   GDP        0.05  8.132530e-02   0.000532   0.000324  1.221545e-03    Family shared
+2      ARF3   GDP        0.05  9.424344e-02   0.047010   0.286628  3.953399e-02    Family shared
+3    CTNNA1   GDP        0.05  2.804576e-01   0.293259   0.070361  4.090910e-02       RAP2B only
+4     GSTP1   GDP        0.05  2.901124e-01   0.167395   0.031125  4.801622e-02    Family shared
+5  RAP1GDS1   GTP        0.05  4.829854e-10   0.000000   0.000560  1.845543e-08    Family shared
+6      GALC   GTP        0.05  9.457260e-03   0.047967   0.041647  1.958238e-02    Family shared
+7     ANXA1   GTP        0.05  9.534030e-02   0.051886   0.072574  3.204689e-02       RAP2B only
+Threshold sensitivity of selected genes
+            gene state       q = 0.01       q = 0.05       q = 0.10
+0          ANXA1   GTP   Not selected     RAP2B only  Family shared
+1           ARF3   GDP   Not selected  Family shared  Family shared
+2           ARF4   GDP   Not selected   Not selected  Family shared
+3         CTNNA1   GDP   Not selected     RAP2B only  Family shared
+4         DUSP23   GDP  Family shared  Family shared  Family shared
+5           GALC   GTP   Not selected  Family shared  Family shared
+6          GAPDH   GTP   Not selected   Not selected  Family shared
+7          GSTP1   GDP   Not selected  Family shared  Family shared
+8   LOC102724334   GDP   Not selected   Not selected  Family shared
+9   LOC102724334   GTP   Not selected   Not selected  Family shared
+10          MDH2   GDP   Not selected   Not selected  Family shared
+11      RAP1GDS1   GDP  Family shared  Family shared  Family shared
+12      RAP1GDS1   GTP  Family shared  Family shared  Family shared
+13          RNH1   GTP   Not selected   Not selected     RAP2B only
+14        SLC3A2   GDP   Not selected   Not selected  Family shared
+15          SQOR   GDP   Not selected   Not selected  Family shared
+16         SYTL4   GTP   Not selected   Not selected  Family shared
+
+Executing notebook cell 85
+  State  U_ML  U_sel  Intersection  Family shared at q=0.05  RAP2B only at q=0.05
+0   GDP    98     98            98                        4                     1
+1   GTP    36     36            36                        2                     1
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 87
+RAP2B-only candidates
+       gene state  FDR_RAP2B     selection_status
+287   ANXA1   GTP   0.032047  RAP2B-only selected
+329  CTNNA1   GDP   0.040909  RAP2B-only selected
+Robust family-shared candidates
+       gene state     FDR_RAP2B selection_status
+0  RAP1GDS1   GDP  3.548273e-13    Family shared
+1  RAP1GDS1   GTP  1.845543e-08    Family shared
+2    DUSP23   GDP  1.221545e-03    Family shared
+
+Executing notebook cell 88
+                                     Category  Requested  Selected  Shortfall
+0                   Largest positive residual          2         2          0
+1  Family shared with small absolute residual          2         2          0
+2              Incomplete comparator coverage          1         1          0
+3              Robust family-shared candidate          1         1          0
+4              RAP2B-only candidate at q=0.05          2         2          0
+   card_id      gene state                          candidate_category  ...  observed  prediction  residual unavailable_comparators
+0        1    CALML5   GDP                   Largest positive residual  ...   -1.3179     -2.2582    0.9403                        
+1        2    CALML3   GDP                   Largest positive residual  ...   -2.9839     -3.8304    0.8464                        
+2        3      GALC   GTP  Family shared with small absolute residual  ...   -3.0713     -3.1772    0.1059                        
+3        4    DUSP23   GDP  Family shared with small absolute residual  ...   -2.8619     -3.1839    0.3220                        
+4        5       UBB   GTP              Incomplete comparator coverage  ...   -1.2277         NaN       NaN            RAP1B, RAP2A
+5        6  RAP1GDS1   GDP              Robust family-shared candidate  ...   -1.9162     -2.3477    0.4315                        
+6        7     ANXA1   GTP              RAP2B-only candidate at q=0.05  ...   -2.2122     -2.5749    0.3626                        
+7        8    CTNNA1   GDP              RAP2B-only candidate at q=0.05  ...   -2.6957     -3.1847    0.4890                        
+
+[8 rows x 9 columns]
+Original evidence cards: 5
+Additional biological cards: 3
+Total evidence cards: 8
+
+Executing notebook cell 90
+CALML5: completed
+CALML3: completed
+GALC: completed
+DUSP23: completed
+UBB: completed
+RAP1GDS1: completed
+ANXA1: completed
+CTNNA1: completed
+       gene uniprot                                    protein                   uniprot_status      PMID  pubmed_hit_count
+0    CALML5  Q9NZT1                  Calmodulin-like protein 5  Exact reviewed human gene match                           0
+1    CALML3  P27482                  Calmodulin-like protein 3  Exact reviewed human gene match  11278607                 0
+2      GALC  P54803                       Galactocerebrosidase  Exact reviewed human gene match   8281145                 0
+3    DUSP23  Q9BVJ7    Dual specificity protein phosphatase 23  Exact reviewed human gene match  15147733                 0
+4       UBB  P0CG47                            Polyubiquitin-B  Exact reviewed human gene match  16543144                 0
+5  RAP1GDS1  P52306  Rap1 GTPase-GDP dissociation stimulator 1  Exact reviewed human gene match   1549351                 0
+6     ANXA1  P04083                                 Annexin A1  Exact reviewed human gene match   2532504                 0
+7    CTNNA1  P35221                            Catenin alpha-1  Exact reviewed human gene match  25653389                 0
+        gene                       category  ...                                        url     verification_status
+0     CALML3  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/11278607/  Manual review required
+1     CALML3  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/18295593/  Manual review required
+2       GALC  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/8281145/  Manual review required
+3       GALC  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/8399327/  Manual review required
+4     DUSP23  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/15147733/  Manual review required
+5     DUSP23  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/15201283/  Manual review required
+6        UBB  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/16543144/  Manual review required
+7        UBB  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/19754430/  Manual review required
+8        UBB  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/34239127/  Manual review required
+9   RAP1GDS1  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/1549351/  Manual review required
+10  RAP1GDS1  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/11948427/  Manual review required
+11  RAP1GDS1  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/12551911/  Manual review required
+12     ANXA1  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/2532504/  Manual review required
+13     ANXA1  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/2936963/  Manual review required
+14     ANXA1  UniProt functional annotation  ...   https://pubmed.ncbi.nlm.nih.gov/8425544/  Manual review required
+15    CTNNA1  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/25653389/  Manual review required
+16    CTNNA1  UniProt functional annotation  ...  https://pubmed.ncbi.nlm.nih.gov/40983751/  Manual review required
+
+[17 rows x 6 columns]
+
+Executing notebook cell 91
+<pandas.io.formats.style.Styler object at 0x0000023FFBA74A50>
+        gene state        q = 0.01        q = 0.05        q = 0.10
+0     CALML5   GDP    Not selected    Not selected    Not selected
+1     CALML5   GTP    Not selected    Not selected    Not selected
+2     CALML3   GDP    Not selected    Not selected    Not selected
+3     CALML3   GTP  Not assessable  Not assessable  Not assessable
+4       GALC   GDP  Not assessable  Not assessable  Not assessable
+5       GALC   GTP    Not selected   Family shared   Family shared
+6     DUSP23   GDP   Family shared   Family shared   Family shared
+7     DUSP23   GTP  Not assessable  Not assessable  Not assessable
+8        UBB   GDP  Not assessable  Not assessable  Not assessable
+9        UBB   GTP  Not assessable  Not assessable  Not assessable
+10  RAP1GDS1   GDP   Family shared   Family shared   Family shared
+11  RAP1GDS1   GTP   Family shared   Family shared   Family shared
+12     ANXA1   GDP    Not selected    Not selected    Not selected
+13     ANXA1   GTP    Not selected      RAP2B only   Family shared
+14    CTNNA1   GDP    Not selected      RAP2B only   Family shared
+15    CTNNA1   GTP  Not assessable  Not assessable  Not assessable
+
+Executing notebook cell 93
+Number of non-RAP baits: 10
+Non-RAP baits: HRAS, KRAS, NRAS, RADIL, RALA, RALB, RALGDS, RASGRF2, RGL1, RGL2
+Background analysis at q = 0.05
+        gene          bait_group  total_baits  ...  unmeasured_baits  selected_fraction         selected_bait_names
+3      ANXA1          RAP family            4  ...                 0             0.2500                       RAP2B
+4      ANXA1     Unrelated baits           10  ...                 0             0.2000                  KRAS, RALA
+5      ANXA1  Luciferase control            1  ...                 0             0.0000                            
+12    CALML3          RAP family            4  ...                 0             0.0000                            
+13    CALML3     Unrelated baits           10  ...                 7             0.0000                            
+14    CALML3  Luciferase control            1  ...                 0             0.0000                            
+21    CALML5          RAP family            4  ...                 0             0.0000                            
+22    CALML5     Unrelated baits           10  ...                 0             0.0000                            
+23    CALML5  Luciferase control            1  ...                 0             0.0000                            
+30    CTNNA1          RAP family            4  ...                 0             0.5000                RAP1A, RAP2B
+31    CTNNA1     Unrelated baits           10  ...                 4             0.5000           HRAS, NRAS, RADIL
+32    CTNNA1  Luciferase control            1  ...                 0             0.0000                            
+39    DUSP23          RAP family            4  ...                 0             0.7500         RAP1B, RAP2A, RAP2B
+40    DUSP23     Unrelated baits           10  ...                 4             0.6667    HRAS, NRAS, RALGDS, RGL1
+41    DUSP23  Luciferase control            1  ...                 1                NaN                            
+48      GALC          RAP family            4  ...                 0             1.0000  RAP1A, RAP1B, RAP2A, RAP2B
+49      GALC     Unrelated baits           10  ...                 1             0.3333          KRAS, RALGDS, RGL2
+50      GALC  Luciferase control            1  ...                 0             0.0000                            
+57  RAP1GDS1          RAP family            4  ...                 0             1.0000  RAP1A, RAP1B, RAP2A, RAP2B
+58  RAP1GDS1     Unrelated baits           10  ...                 6             0.7500            HRAS, KRAS, NRAS
+59  RAP1GDS1  Luciferase control            1  ...                 1                NaN                            
+66       UBB          RAP family            4  ...                 2             1.0000                RAP1A, RAP2B
+67       UBB     Unrelated baits           10  ...                10                NaN                            
+68       UBB  Luciferase control            1  ...                 1                NaN                            
+
+[24 rows x 8 columns]
+Candidate occurrence across non-RAP baits
+        gene  total_baits  measured_baits  selected_baits  selected_fraction       selected_bait_names
+58  RAP1GDS1           10               4               3             0.7500          HRAS, KRAS, NRAS
+40    DUSP23           10               6               4             0.6667  HRAS, NRAS, RALGDS, RGL1
+31    CTNNA1           10               6               3             0.5000         HRAS, NRAS, RADIL
+49      GALC           10               9               3             0.3333        KRAS, RALGDS, RGL2
+4      ANXA1           10              10               2             0.2000                KRAS, RALA
+22    CALML5           10              10               0             0.0000                          
+13    CALML3           10               3               0             0.0000                          
+67       UBB           10               0               0                NaN                          
+Background threshold sensitivity
+fdr_cutoff  0.01  0.05  0.10
+gene                        
+ANXA1          0     2     3
+CALML3         0     0     0
+CALML5         0     0     1
+CTNNA1         0     3     3
+DUSP23         4     4     4
+GALC           1     3     6
+RAP1GDS1       3     3     4
+UBB            0     0     0
+
+Executing notebook cell 94
+rap2b_analysis.ipynb:cell-94:63: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 95
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 97
+Total protein records: 12755
+Valid protein records: 9777
+Unique genes: 9493
+Duplicate gene records: 533
+
+Protein expression distribution:
+count    9777.000000
+mean       -0.046624
+std         1.022703
+min       -16.190765
+25%        -0.453710
+50%        -0.024301
+75%         0.372449
+max         6.090928
+Name: protein_expression, dtype: float64
+
+Candidate protein expression:
+                  Protein_Id      gene  Group_ID   uniprot  protein_expression  valid_expression
+2737   sp|P04083|ANXA1_HUMAN     ANXA1      1828    P04083            1.393017              True
+706    sp|P27482|CALL3_HUMAN    CALML3       404    P27482           -0.668246              True
+162    sp|P35221|CTNA1_HUMAN    CTNNA1       104    P35221           -0.727889              True
+8952   sp|Q9BVJ7|DUS23_HUMAN    DUSP23      8213    Q9BVJ7            0.060457              True
+9381    sp|P54803|GALC_HUMAN      GALC      8831    P54803           -0.020544              True
+3666  sp|P52306-5|GDS1_HUMAN  RAP1GDS1      2509  P52306-5           -0.464130              True
+
+Executing notebook cell 98
+Matched observations: 1266
+Matched genes: 892
+  State  Observations  Pearson  Spearman
+0   GDP           644  -0.0261    0.0049
+1   GTP           622   0.0463    0.0561
+<pandas.io.formats.style.Styler object at 0x0000023FFB94ED50>
+R-squared: 0.0543
+<pandas.io.formats.style.Styler object at 0x0000023FFB94E0D0>
+
+Executing notebook cell 99
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 101
+Total unfiltered records: 5851900
+Unique baits in unfiltered data: 10128
+Filtered interaction records: 129687
+<pandas.io.formats.style.Styler object at 0x0000023FFB94DBD0>
+
+Executing notebook cell 102
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 104
+Total IntAct records: 52
+Total BioGRID records: 50
+Matched candidate records: 4
+Kelly records excluded: 0
+Independent physical evidence records: 4
+
+Candidate interaction summary
+       gene  IntAct_records  ...                                            Methods               Independent_support
+0     ANXA1               0  ...                                                     No qualifying evidence retrieved
+1    CALML3               0  ...                                                     No qualifying evidence retrieved
+2    CALML5               0  ...                                                     No qualifying evidence retrieved
+3    CTNNA1               0  ...                                                     No qualifying evidence retrieved
+4    DUSP23               0  ...                                                     No qualifying evidence retrieved
+5      GALC               0  ...                                                     No qualifying evidence retrieved
+6  RAP1GDS1               3  ...  Two-hybrid; psi-mi:"MI:0397"(two hybrid array)...           Database evidence found
+7       UBB               0  ...                                                     No qualifying evidence retrieved
+
+[8 rows x 8 columns]
+
+Independent interaction evidence
+       gene database                            interaction_id  ...  original_study     PMIDs  physical_evidence
+0  RAP1GDS1   IntAct   intact:EBI-23464087|imex:IM-25472-63661  ...           False  32296183               True
+1  RAP1GDS1   IntAct   intact:EBI-25019487|imex:IM-25472-50926  ...           False  32296183               True
+2  RAP1GDS1   IntAct  intact:EBI-24541823|imex:IM-25472-136443  ...           False  32296183               True
+3  RAP1GDS1  BioGRID                                   2726812  ...           False  32296183               True
+
+[4 rows x 11 columns]
+
+Excluded original-study records
+Empty DataFrame
+Columns: [gene, database, interaction_id, publication, author, method, interaction_type, negative, original_study, PMIDs, physical_evidence]
+Index: []
+
+Executing notebook cell 105
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 107
+HEK293 dataset shape: (5205, 6)
+Available comparators: ['RAP1B']
+Missing comparators: ['RAP1A', 'RAP2A']
+Luciferase control available: False
+
+HEK293 data audit
+                             Count
+exclusion_reason                  
+Included                       699
+Missing prey identifier          0
+Unresolved nucleotide state      0
+Luciferase background            0
+Bait gene                        3
+Ambiguous duplicate           1080
+
+HEK293 eligibility summary
+             U_ML  U_sel
+State                   
+Unspecified    80     80
+
+HEK293 family sharing summary
+         State  FDR cutoff  U_sel  ...  RAP2B selected, RAP1B not selected  Shared fraction  RAP2B-only vs RAP1B fraction
+0  Unspecified        0.01     80  ...                                   0              1.0                           0.0
+1  Unspecified        0.05     80  ...                                   3             0.25                          0.75
+2  Unspecified        0.10     80  ...                                   9           0.3571                        0.6429
+
+[3 rows x 10 columns]
+
+HEK293 selected genes at q = 0.05
+     gene        state  fdr_cutoff     FDR_RAP1B     FDR_RAP2B                    selection_status
+0   RADIL  Unspecified        0.05  4.652798e-07  3.446560e-07                   Shared with RAP1B
+1  SYNGR3  Unspecified        0.05  1.775538e-01  1.722947e-02  RAP2B selected, RAP1B not selected
+2   FTSJ1  Unspecified        0.05  2.253473e-01  1.763946e-02  RAP2B selected, RAP1B not selected
+3    YBEY  Unspecified        0.05  1.283629e-01  4.556915e-02  RAP2B selected, RAP1B not selected
+
+Executing notebook cell 108
+HEK293 candidate replication
+<pandas.io.formats.style.Styler object at 0x0000023FFB94DD10>
+Raw candidate measurements and exclusions
+       gene  Raw_records_RAP1B  Raw_records_RAP2B  ...         Raw_FDR_RAP2B     Exclusions_RAP1B     Exclusions_RAP2B
+0    CALML5                  2                  2  ...  4.729e-01; 6.271e-01  Ambiguous duplicate  Ambiguous duplicate
+1    CALML3                  1                  1  ...             1.807e-01                                          
+2      GALC                  0                  0  ...                                                                
+3    DUSP23                  0                  0  ...                                                                
+4       UBB                  0                  0  ...                                                                
+5  RAP1GDS1                  2                  2  ...  1.157e-05; 9.397e-04  Ambiguous duplicate  Ambiguous duplicate
+6     ANXA1                  2                  2  ...  2.661e-01; 3.437e-01  Ambiguous duplicate  Ambiguous duplicate
+7    CTNNA1                  0                  0  ...                                                                
+
+[8 rows x 7 columns]
+
+Executing notebook cell 109
+HEK293 measurement concordance at q = 0.05
+<pandas.io.formats.style.Styler object at 0x0000023FFB94DD10>
+RAP2B cross-cell-line threshold sensitivity
+fdr_cutoff                  0.01                  0.05                  0.10
+gene                                                                        
+ANXA1        No records selected   No records selected   No records selected
+CALML3       No records selected   No records selected   No records selected
+CALML5       No records selected   No records selected   No records selected
+CTNNA1            No measurement        No measurement        No measurement
+DUSP23            No measurement        No measurement        No measurement
+GALC              No measurement        No measurement        No measurement
+RAP1GDS1    All records selected  All records selected  All records selected
+UBB               No measurement        No measurement        No measurement
+
+Executing notebook cell 110
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 112
+       gene    A549_non_RAP  ...         HEK293_status                                  Final_verdict
+0  RAP1GDS1     3/4 (75.0%)  ...  All records selected               Robust family-shared association
+1    CTNNA1     3/6 (50.0%)  ...        No measurement                Potential nonspecific detection
+2     ANXA1    2/10 (20.0%)  ...   No records selected  Provisional RAP2B-only candidate, unconfirmed
+3    CALML5     0/10 (0.0%)  ...   No records selected                   Not supported at primary FDR
+4    CALML3      0/3 (0.0%)  ...   No records selected                   Not supported at primary FDR
+5      GALC     3/9 (33.3%)  ...        No measurement                          Family shared in A549
+6    DUSP23     4/6 (66.7%)  ...        No measurement                          Family shared in A549
+7       UBB  Not assessable  ...        No measurement       Insufficient evidence for classification
+
+[8 rows x 7 columns]
+<pandas.io.formats.style.Styler object at 0x0000023FFB94ED50>
+
+Executing notebook cell 114
+<IPython.core.display.Markdown object>
+
+Executing notebook cell 116
+<IPython.core.display.Markdown object>
+PASS: 93 CSV tables, 2 JSON files, 2 Markdown files matched; 5 figures regenerated (not pixel-compared).
+PASS: clean reproduction

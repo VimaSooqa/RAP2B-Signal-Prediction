@@ -1,0 +1,19 @@
+gene,category,PMID,title,url,verification_status
+CALML3,UniProt functional annotation,11278607,The tumor-sensitive calmodulin-like protein is a specific light chain of human unconventional myosin X.,https://pubmed.ncbi.nlm.nih.gov/11278607/,Manual review required
+CALML3,UniProt functional annotation,18295593,Calmodulin-like protein enhances myosin-10 translation.,https://pubmed.ncbi.nlm.nih.gov/18295593/,Manual review required
+GALC,UniProt functional annotation,8281145,"Cloning and expression of cDNA encoding human galactocerebrosidase, the enzyme deficient in globoid cell leukodystrophy.",https://pubmed.ncbi.nlm.nih.gov/8281145/,Manual review required
+GALC,UniProt functional annotation,8399327,Galactocerebrosidase from human urine: purification and partial characterization.,https://pubmed.ncbi.nlm.nih.gov/8399327/,Manual review required
+DUSP23,UniProt functional annotation,15147733,Molecular cloning and characterization of a novel dual-specificity phosphatase 23 gene from human fetal brain.,https://pubmed.ncbi.nlm.nih.gov/15147733/,Manual review required
+DUSP23,UniProt functional annotation,15201283,"The minimal essential core of a cysteine-based protein-tyrosine phosphatase revealed by a novel 16-kDa VH1-like phosphatase, VHZ.",https://pubmed.ncbi.nlm.nih.gov/15201283/,Manual review required
+UBB,UniProt functional annotation,16543144,Differential regulation of EGF receptor internalization and degradation by multiubiquitination within the kinase domain.,https://pubmed.ncbi.nlm.nih.gov/16543144/,Manual review required
+UBB,UniProt functional annotation,19754430,The emerging complexity of protein ubiquitination.,https://pubmed.ncbi.nlm.nih.gov/19754430/,Manual review required
+UBB,UniProt functional annotation,34239127,K29-linked ubiquitin signaling regulates proteotoxic stress response and cell cycle.,https://pubmed.ncbi.nlm.nih.gov/34239127/,Manual review required
+RAP1GDS1,UniProt functional annotation,1549351,Molecular cloning of the human cDNA for a stimulatory GDP/GTP exchange protein for c-Ki-ras p21 and smg p21.,https://pubmed.ncbi.nlm.nih.gov/1549351/,Manual review required
+RAP1GDS1,UniProt functional annotation,11948427,SmgGDS displays differential binding and exchange activity towards different Ras isoforms.,https://pubmed.ncbi.nlm.nih.gov/11948427/,Manual review required
+RAP1GDS1,UniProt functional annotation,12551911,Novel mechanism of the co-regulation of nuclear transport of SmgGDS and Rac1.,https://pubmed.ncbi.nlm.nih.gov/12551911/,Manual review required
+ANXA1,UniProt functional annotation,2532504,A dimeric form of lipocortin-1 in human placenta.,https://pubmed.ncbi.nlm.nih.gov/2532504/,Manual review required
+ANXA1,UniProt functional annotation,2936963,"Cloning and expression of human lipocortin, a phospholipase A2 inhibitor with potential anti-inflammatory activity.",https://pubmed.ncbi.nlm.nih.gov/2936963/,Manual review required
+ANXA1,UniProt functional annotation,8425544,Structural characterization of a biologically active human lipocortin 1 expressed in Escherichia coli.,https://pubmed.ncbi.nlm.nih.gov/8425544/,Manual review required
+CTNNA1,UniProt functional annotation,25653389,α-Catenin phosphorylation promotes intercellular adhesion through a dual-kinase mechanism.,https://pubmed.ncbi.nlm.nih.gov/25653389/,Manual review required
+CTNNA1,UniProt functional annotation,40983751,UBE2O-mediated ubiquitylation directs cytoplasmic CTNNA1 to promote cell-to-ECM adhesions.,https://pubmed.ncbi.nlm.nih.gov/40983751/,Manual review required
+RAP1GDS1,Curated independent RAP2B interaction,32296183,A reference map of the human binary protein interactome.,https://pubmed.ncbi.nlm.nih.gov/32296183/,Database-curated physical evidence

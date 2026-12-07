@@ -1,0 +1,25 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22UBB%22%5BTitle%2FAbstract%5D%29+AND+%22RAP2B%22%5BTitle%2FAbstract%5D+NOT+32727735%5BPMID%5D&retmode=json&retmax=20",
+  "retrieved_at": "2026-12-05T18:12:24.651723+00:00",
+  "data": {
+    "header": {
+      "type": "esearch",
+      "version": "0.3"
+    },
+    "esearchresult": {
+      "count": "0",
+      "retmax": "0",
+      "retstart": "0",
+      "idlist": [],
+      "translationset": [],
+      "querytranslation": "(\"UBB\"[Title/Abstract] AND \"RAP2B\"[Title/Abstract]) NOT 32727735[UID]",
+      "warninglist": {
+        "phrasesignored": [],
+        "quotedphrasesnotfound": [],
+        "outputmessages": [
+          "No items found."
+        ]
+      }
+    }
+  }
+}

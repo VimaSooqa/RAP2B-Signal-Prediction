@@ -1,0 +1,209 @@
+{
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=11278607%2C18295593&retmode=json",
+  "retrieved_at": "2026-12-05T18:12:16.667788+00:00",
+  "data": {
+    "header": {
+      "type": "esummary",
+      "version": "0.3"
+    },
+    "result": {
+      "uids": [
+        "11278607",
+        "18295593"
+      ],
+      "11278607": {
+        "uid": "11278607",
+        "pubdate": "2001 Apr 13",
+        "epubdate": "2001 Jan 22",
+        "source": "J Biol Chem",
+        "authors": [
+          {
+            "name": "Rogers MS",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Strehler EE",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Strehler EE",
+        "title": "The tumor-sensitive calmodulin-like protein is a specific light chain of human unconventional myosin X.",
+        "sorttitle": "tumor sensitive calmodulin like protein is a specific light chain of human unconventional myosin x",
+        "volume": "276",
+        "issue": "15",
+        "pages": "12182-9",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "2985121R",
+        "issn": "0021-9258",
+        "essn": "",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, U.S. Gov't, Non-P.H.S.",
+          "Research Support, U.S. Gov't, P.H.S."
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "11278607"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1074/jbc.M010056200"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "S0021-9258(19)46103-6"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "pubmed",
+            "date": "2001/03/30 10:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2001/05/26 10:01"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2001/03/30 10:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "The Journal of biological chemistry",
+        "elocationid": "",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2001/04/13 00:00",
+        "sortfirstauthor": "Rogers MS",
+        "vernaculartitle": ""
+      },
+      "18295593": {
+        "uid": "18295593",
+        "pubdate": "2008 May 2",
+        "epubdate": "2008 Feb 22",
+        "source": "Biochem Biophys Res Commun",
+        "authors": [
+          {
+            "name": "Bennett RD",
+            "authtype": "Author",
+            "clusterid": ""
+          },
+          {
+            "name": "Strehler EE",
+            "authtype": "Author",
+            "clusterid": ""
+          }
+        ],
+        "lastauthor": "Strehler EE",
+        "title": "Calmodulin-like protein enhances myosin-10 translation.",
+        "sorttitle": "calmodulin like protein enhances myosin 10 translation",
+        "volume": "369",
+        "issue": "2",
+        "pages": "654-9",
+        "lang": [
+          "eng"
+        ],
+        "nlmuniqueid": "0372516",
+        "issn": "0006-291X",
+        "essn": "1090-2104",
+        "pubtype": [
+          "Journal Article",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "recordstatus": "PubMed - indexed for MEDLINE",
+        "pubstatus": "256",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "18295593"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1016/j.bbrc.2008.02.056"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "S0006-291X(08)00330-6"
+          }
+        ],
+        "history": [
+          {
+            "pubstatus": "received",
+            "date": "2008/02/12 00:00"
+          },
+          {
+            "pubstatus": "accepted",
+            "date": "2008/02/15 00:00"
+          },
+          {
+            "pubstatus": "pubmed",
+            "date": "2008/02/26 09:00"
+          },
+          {
+            "pubstatus": "medline",
+            "date": "2008/04/23 09:00"
+          },
+          {
+            "pubstatus": "entrez",
+            "date": "2008/02/26 09:00"
+          }
+        ],
+        "references": [],
+        "attributes": [
+          "Has Abstract"
+        ],
+        "pmcrefcount": "",
+        "fulljournalname": "Biochemical and biophysical research communications",
+        "elocationid": "doi: 10.1016/j.bbrc.2008.02.056",
+        "doctype": "citation",
+        "srccontriblist": [],
+        "booktitle": "",
+        "medium": "",
+        "edition": "",
+        "publisherlocation": "",
+        "publishername": "",
+        "srcdate": "",
+        "reportnumber": "",
+        "availablefromurl": "",
+        "locationlabel": "",
+        "doccontriblist": [],
+        "docdate": "",
+        "bookname": "",
+        "chapter": "",
+        "sortpubdate": "2008/05/02 00:00",
+        "sortfirstauthor": "Bennett RD",
+        "vernaculartitle": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+gene,state,q = 0.01,q = 0.05,q = 0.10
+AFG3L2,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+CLU,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+CNP,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+DHRS3,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+FTSJ1,Unspecified,Not selected,"RAP2B selected, RAP1B not selected","RAP2B selected, RAP1B not selected"
+NDUFAF4,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+RAB39A,Unspecified,Not selected,Not selected,"RAP2B selected, RAP1B not selected"
+RADIL,Unspecified,Shared with RAP1B,Shared with RAP1B,Shared with RAP1B
+RHOA,Unspecified,Not selected,Not selected,Shared with RAP1B
+RNF5,Unspecified,Not selected,Not selected,Shared with RAP1B
+RTL8A,Unspecified,Not selected,Not selected,Shared with RAP1B
+STX8,Unspecified,Not selected,Not selected,Shared with RAP1B
+SYNGR3,Unspecified,Not selected,"RAP2B selected, RAP1B not selected","RAP2B selected, RAP1B not selected"
+YBEY,Unspecified,Not selected,"RAP2B selected, RAP1B not selected","RAP2B selected, RAP1B not selected"
