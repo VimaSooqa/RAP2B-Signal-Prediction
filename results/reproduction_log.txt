@@ -1,4 +1,4 @@
-Verified and copied 31 input files.
+Verified and copied 34 input files.
 
 Executing notebook cell 3
 
@@ -102,7 +102,7 @@ Executing notebook cell 23
 1   GDP            98            98    -2.9725      -2.9185    0.5785   -4.4639   -1.3179  Included
 2   GTP           692           692    -3.3746      -3.4467    0.4142   -3.9473   -1.2277  Excluded
 3   GTP            36            36    -2.8706      -2.8994    0.6015   -4.2515   -1.6028  Included
-<pandas.io.formats.style.Styler object at 0x000001B2BE00AE40>
+<pandas.io.formats.style.Styler object at 0x000001DFBF95EE40>
        Valid_target  Included  Inclusion_rate  Excluded
 state                                                  
 GDP             767        98          0.1278       669
@@ -624,7 +624,7 @@ Executing notebook cell 92
                model  Pearson  Spearman  abs_q50  abs_q75  abs_q90  abs_q95  fraction_abs_gt_0_5
 0              Ridge   0.6118    0.5924   0.2556   0.3968   0.5276   0.7257               0.1119
 1  Comparator Median   0.6200    0.5988   0.2196   0.3892   0.6574   0.7728               0.1866
-rap2b_analysis.ipynb:cell-92:25: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+rap2b_analysis.ipynb:cell-92:29: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
 
 Executing notebook cell 94
   state  fdr_cutoff  U_sel  RAP1A_selected  RAP1B_selected  RAP2A_selected  RAP2B_selected
@@ -755,7 +755,7 @@ CTNNA1: completed
 [17 rows x 6 columns]
 
 Executing notebook cell 103
-<pandas.io.formats.style.Styler object at 0x000001B2BDF61450>
+<pandas.io.formats.style.Styler object at 0x000001DFBF1A5D10>
         gene state        q = 0.01        q = 0.05        q = 0.10
 0     CALML5   GDP    Not selected    Not selected    Not selected
 1     CALML5   GTP    Not selected    Not selected    Not selected
@@ -881,9 +881,9 @@ Matched genes: 892
   State  Observations  Pearson  Spearman
 0   GDP           644  -0.0261    0.0049
 1   GTP           622   0.0463    0.0561
-<pandas.io.formats.style.Styler object at 0x000001B2BD77AFD0>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157C50>
 R-squared: 0.0543
-<pandas.io.formats.style.Styler object at 0x000001B2BD77AFD0>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157C50>
 
 Executing notebook cell 113
 <IPython.core.display.Markdown object>
@@ -900,7 +900,7 @@ Executing notebook cell 117
 Total unfiltered records: 5851900
 Unique baits in unfiltered data: 10128
 Filtered interaction records: 129687
-<pandas.io.formats.style.Styler object at 0x000001B2BD77BB10>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157250>
 
 Executing notebook cell 118
 <IPython.core.display.Markdown object>
@@ -988,7 +988,7 @@ HEK293 selected genes at q = 0.05
 
 Executing notebook cell 126
 HEK293 candidate replication
-<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157110>
 Raw candidate measurements and exclusions
        gene  Raw_records_RAP1B  Raw_records_RAP2B  ...         Raw_FDR_RAP2B     Exclusions_RAP1B     Exclusions_RAP2B
 0    CALML5                  2                  2  ...  4.729e-01; 6.271e-01  Ambiguous duplicate  Ambiguous duplicate
@@ -1004,7 +1004,7 @@ Raw candidate measurements and exclusions
 
 Executing notebook cell 127
 HEK293 measurement concordance at q = 0.05
-<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157110>
 RAP2B cross-cell-line threshold sensitivity
 fdr_cutoff                  0.01                  0.05                  0.10
 gene                                                                        
@@ -1032,7 +1032,7 @@ Executing notebook cell 130
 7       UBB  Not assessable  ...                                      Not specified       Insufficient evidence for classification
 
 [8 rows x 9 columns]
-<pandas.io.formats.style.Styler object at 0x000001B2BD77AAD0>
+<pandas.io.formats.style.Styler object at 0x000001DFC4157110>
 
 Executing notebook cell 132
        gene  GTP_minus_GDP  ...                               State_interpretation                                  Final_verdict
@@ -1078,5 +1078,367 @@ Name: count, dtype: int64
 
 [2 rows x 10 columns]
 <IPython.core.display.Markdown object>
-PASS: 110 CSV tables, 2 JSON files, 2 Markdown files matched; 8 figures regenerated (not pixel-compared).
+
+Executing notebook cell 140
+
+Executing notebook cell 142
+  state  known_partners  raw_measured  ...  fraction_target_selected  selection_fraction_assessable  fraction_complete_model
+0   GDP              51            14  ...                    0.0392                         0.1818                   0.0196
+1   GTP              51            10  ...                    0.0392                         0.2857                   0.0196
+
+[2 rows x 14 columns]
+Unresolved qualifying IntAct records: 0
+
+Executing notebook cell 144
+                        row_type    gene state  ...  seed  conditional_null_only_frequency  conditional_p_for_fixed_gene
+0                  State summary           GDP  ...  2027                              NaN                           NaN
+1  Observed panel-only candidate  CTNNA1   GDP  ...  2027                            0.851                        0.8511
+2                  State summary           GTP  ...  2027                              NaN                           NaN
+3  Observed panel-only candidate   ANXA1   GTP  ...  2027                            0.746                        0.7463
+
+[4 rows x 15 columns]
+
+Executing notebook cell 146
+  State  FDR cutoff  U_sel  ...  Shared_exact_CI_lower  Shared_exact_CI_upper  Shared_bootstrap_replicates
+0   GDP        0.01     98  ...                 0.1581                 1.0000                         1000
+1   GDP        0.05     98  ...                 0.2836                 0.9949                         1000
+2   GDP        0.10     98  ...                 0.6915                 1.0000                         1000
+3   GTP        0.01     36  ...                 0.0250                 1.0000                         1000
+4   GTP        0.05     36  ...                 0.0943                 0.9916                         1000
+5   GTP        0.10     36  ...                 0.4213                 0.9964                         1000
+
+[6 rows x 17 columns]
+
+Executing notebook cell 148
+        gene  background_threshold  ...                         threshold_rule_verdict  verdict_changes_across_thresholds
+0   RAP1GDS1                  0.05  ...               Robust family-shared association                              False
+1   RAP1GDS1                  0.10  ...               Robust family-shared association                              False
+2   RAP1GDS1                  0.20  ...               Robust family-shared association                              False
+3     CTNNA1                  0.05  ...                Potential nonspecific detection                              False
+4     CTNNA1                  0.10  ...                Potential nonspecific detection                              False
+5     CTNNA1                  0.20  ...                Potential nonspecific detection                              False
+6      ANXA1                  0.05  ...  Provisional RAP2B-only candidate, unconfirmed                              False
+7      ANXA1                  0.10  ...  Provisional RAP2B-only candidate, unconfirmed                              False
+8      ANXA1                  0.20  ...  Provisional RAP2B-only candidate, unconfirmed                              False
+9     CALML5                  0.05  ...                   Not supported at primary FDR                              False
+10    CALML5                  0.10  ...                   Not supported at primary FDR                              False
+11    CALML5                  0.20  ...                   Not supported at primary FDR                              False
+12    CALML3                  0.05  ...                   Not supported at primary FDR                              False
+13    CALML3                  0.10  ...                   Not supported at primary FDR                              False
+14    CALML3                  0.20  ...                   Not supported at primary FDR                              False
+15      GALC                  0.05  ...                          Family shared in A549                              False
+16      GALC                  0.10  ...                          Family shared in A549                              False
+17      GALC                  0.20  ...                          Family shared in A549                              False
+18    DUSP23                  0.05  ...                          Family shared in A549                              False
+19    DUSP23                  0.10  ...                          Family shared in A549                              False
+20    DUSP23                  0.20  ...                          Family shared in A549                              False
+21       UBB                  0.05  ...       Insufficient evidence for classification                              False
+22       UBB                  0.10  ...       Insufficient evidence for classification                              False
+23       UBB                  0.20  ...       Insufficient evidence for classification                              False
+
+[24 rows x 9 columns]
+
+Executing notebook cell 150
+    dataset              Model    N     MAE  Spearman      R2
+0  complete  Comparator Median  134  0.2897    0.7526  0.5892
+1  complete              Ridge  134  0.2896    0.7574  0.6163
+2  complete  Median regression  134  0.2985    0.7387  0.5801
+3  extended  Comparator Median  581  0.2675    0.6553  0.5142
+4  extended              Ridge  581  0.2507    0.7073  0.5859
+5  extended  Median regression  581  0.2502    0.7062  0.5777
+
+Executing notebook cell 152
+               Model  Unique genes    N  OOF_MAE  ...  Total_folds  Spearman_undefined_folds  OOF_R2_complete  OOF_R2_extended
+0      Training Mean           103  134   0.4580  ...            5                         5          -0.0097          -0.0016
+1  Comparator Median           103  134   0.2897  ...            5                         0           0.5892           0.5142
+2              Ridge           103  134   0.2896  ...            5                         0           0.6163           0.5859
+3      Random Forest           103  134   0.3217  ...            5                         0           0.5316           0.5622
+
+[4 rows x 15 columns]
+                Model   dataset state    N     MAE  Spearman      R2
+0       Training Mean  complete   All  134  0.4580   -0.0898 -0.0097
+1       Training Mean  complete   GDP   98  0.4509   -0.0590 -0.0095
+2       Training Mean  complete   GTP   36  0.4773   -0.2162 -0.0322
+3       Training Mean  extended   All  581  0.3882   -0.0700 -0.0016
+4       Training Mean  extended   GDP  224  0.4282   -0.0501 -0.0010
+5       Training Mean  extended   GTP  357  0.3631   -0.0883 -0.0022
+6   Comparator Median  complete   All  134  0.2897    0.7526  0.5892
+7   Comparator Median  complete   GDP   98  0.2834    0.7515  0.5977
+8   Comparator Median  complete   GTP   36  0.3069    0.7418  0.5585
+9   Comparator Median  extended   All  581  0.2675    0.6553  0.5142
+10  Comparator Median  extended   GDP  224  0.2865    0.6829  0.5361
+11  Comparator Median  extended   GTP  357  0.2555    0.6447  0.4955
+12              Ridge  complete   All  134  0.2896    0.7574  0.6163
+13              Ridge  complete   GDP   98  0.2867    0.7728  0.6187
+14              Ridge  complete   GTP   36  0.2976    0.6875  0.6018
+15              Ridge  extended   All  581  0.2507    0.7073  0.5859
+16              Ridge  extended   GDP  224  0.2751    0.7113  0.5896
+17              Ridge  extended   GTP  357  0.2354    0.7011  0.5826
+18      Random Forest  complete   All  134  0.3217    0.6899  0.5316
+19      Random Forest  complete   GDP   98  0.3112    0.7212  0.5481
+20      Random Forest  complete   GTP   36  0.3503    0.6134  0.4791
+21      Random Forest  extended   All  581  0.2597    0.6863  0.5622
+22      Random Forest  extended   GDP  224  0.2932    0.6781  0.5412
+23      Random Forest  extended   GTP  357  0.2387    0.6874  0.5800
+
+Executing notebook cell 154
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.330051
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.359360
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.320829
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.338017
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.352764
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.327539
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.355294
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.312997
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.333293
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.349023
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.383020
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.395666
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.383608
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.408023
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.412686
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.380642
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.397168
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.383328
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.407920
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.412945
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.317938
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.296533
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.278548
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.307082
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.289956
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.315690
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.295890
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.275043
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.305350
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 1} | Inner MAE: 0.287523
+  comparator  state_included  Pearson_with_RAP2B  Spearman_with_RAP2B    N     MAE  Spearman      R2
+0      RAP1A            True              0.7087               0.6753  134  0.3391    0.6692  0.4861
+1      RAP1A           False              0.7087               0.6753  134  0.3354    0.6722  0.4909
+2      RAP1B            True              0.5336               0.5030  134  0.3834    0.4920  0.2766
+3      RAP1B           False              0.5336               0.5030  134  0.3875    0.4899  0.2747
+4      RAP2A            True              0.7701               0.7394  134  0.3008    0.7262  0.5732
+5      RAP2A           False              0.7701               0.7394  134  0.2955    0.7325  0.5822
+
+Executing notebook cell 156
+    genes  expected_gene_state_rows  planning_effect  simulated_power  valid_simulations  alpha_two_sided  target_power
+0     153                       198           -0.017           0.4445               2000             0.05           0.8
+1     230                       298           -0.017           0.5935               2000             0.05           0.8
+2     307                       398           -0.017           0.7185               2000             0.05           0.8
+3     345                       447           -0.017           0.7680               2000             0.05           0.8
+4     384                       497           -0.017           0.8065               2000             0.05           0.8
+5     422                       547           -0.017           0.8320               2000             0.05           0.8
+6     449                       581           -0.017           0.8595               2000             0.05           0.8
+7     460                       596           -0.017           0.8665               2000             0.05           0.8
+8     537                       695           -0.017           0.9245               2000             0.05           0.8
+9     614                       795           -0.017           0.9445               2000             0.05           0.8
+10    768                       994           -0.017           0.9795               2000             0.05           0.8
+Conditional planning estimate: 384 genes, approximately 497 gene-state rows; observed 581 rows from 449 genes; clean target measurements: 1495
+
+Executing notebook cell 158
+     dataset                          removed  rows_removed  ...  MAE_median  delta_Ridge_minus_median  delta_change
+0   complete                             None             0  ...      0.2897                   -0.0001        0.0000
+1   complete                   Row: PDE4D GDP             1  ...      0.2839                    0.0017        0.0018
+2   complete                  Row: TUBA1C GTP             1  ...      0.2839                    0.0005        0.0006
+3   complete                   Row: GSDMA GDP             1  ...      0.2846                    0.0001        0.0002
+4   complete                  Row: CALML5 GDP             1  ...      0.2858                   -0.0011       -0.0010
+5   complete                  Row: CALML3 GDP             1  ...      0.2878                   -0.0023       -0.0022
+6   complete                    Row: ARG1 GTP             1  ...      0.2863                   -0.0007       -0.0006
+7   complete                    Row: PAXX GDP             1  ...      0.2857                    0.0034        0.0035
+8   complete                   Row: AZGP1 GDP             1  ...      0.2857                    0.0010        0.0011
+9   complete                   Row: PRDX1 GTP             1  ...      0.2857                    0.0004        0.0005
+10  complete                    Row: NME3 GDP             1  ...      0.2866                    0.0041        0.0042
+11  complete  Two largest-error rows together             2  ...      0.2780                    0.0023        0.0024
+12  complete                   Gene: RAP1GDS1             2  ...      0.2903                   -0.0029       -0.0028
+13  complete                      Gene: PCMT1             2  ...      0.2875                    0.0046        0.0047
+14  extended                             None             0  ...      0.2675                   -0.0168        0.0000
+15  extended                   Row: PDE4D GDP             1  ...      0.2661                   -0.0162        0.0006
+16  extended                  Row: TUBA1C GTP             1  ...      0.2661                   -0.0167        0.0001
+17  extended                     Row: PNP GDP             1  ...      0.2662                   -0.0164        0.0003
+18  extended                   Row: DHRS7 GTP             1  ...      0.2662                   -0.0168       -0.0000
+19  extended                   Row: GSDMA GDP             1  ...      0.2663                   -0.0168       -0.0000
+20  extended                   Row: PSMA7 GDP             1  ...      0.2663                   -0.0167        0.0001
+21  extended                  Row: CALML3 GDP             1  ...      0.2670                   -0.0175       -0.0008
+22  extended                    Row: PHB2 GTP             1  ...      0.2663                   -0.0163        0.0005
+23  extended                   Row: RPS13 GDP             1  ...      0.2663                   -0.0165        0.0002
+24  extended                     Row: PHB GTP             1  ...      0.2664                   -0.0162        0.0006
+25  extended  Two largest-error rows together             2  ...      0.2647                   -0.0161        0.0007
+26  extended                   Gene: RAP1GDS1             2  ...      0.2675                   -0.0178       -0.0011
+27  extended                       Gene: NME3             1  ...      0.2667                   -0.0157        0.0011
+
+[28 rows x 8 columns]
+
+Executing notebook cell 160
+    bait state  raw_rows  ...  missing_among_target_rows  missing_fraction_among_target_rows  sole_missing_comparator
+0  RAP1A   GDP       289  ...                        583                              0.7601                       48
+1  RAP1B   GDP       233  ...                        617                              0.8044                       76
+2  RAP2A   GDP      1271  ...                        191                              0.2490                        2
+3  RAP2B   GDP       799  ...                          0                              0.0000                        0
+4  RAP1A   GTP       689  ...                        358                              0.4918                        4
+5  RAP1B   GTP        91  ...                        683                              0.9382                      314
+6  RAP2A   GTP      1060  ...                        158                              0.2170                        3
+7  RAP2B   GTP       755  ...                          0                              0.0000                        0
+
+[8 rows x 14 columns]
+
+Executing notebook cell 162
+    bait state  observations  median_log10_NSAF  mean_log10_NSAF  q25_log10_NSAF  q75_log10_NSAF  sum_linear_NSAF_observed
+0  RAP1A   GDP           278            -3.2642          -3.1469         -3.4735         -2.9687                    0.6104
+1  RAP1A   GTP           673            -3.3866          -3.2933         -3.5775         -3.0855                    0.6403
+2  RAP1B   GDP           219            -3.1324          -3.0255         -3.3354         -2.7989                    0.3810
+3  RAP1B   GTP            86            -2.8179          -2.7370         -3.1141         -2.4211                    0.2936
+4  RAP2A   GDP          1231            -3.6065          -3.5377         -3.8650         -3.3092                    0.6579
+5  RAP2A   GTP          1024            -3.4690          -3.4030         -3.6903         -3.1949                    0.6990
+6  RAP2B   GDP           767            -3.6439          -3.5464         -3.9067         -3.2984                    0.5451
+7  RAP2B   GTP           728            -3.4294          -3.3497         -3.6941         -3.0951                    0.7148
+    dataset                                       Model    N     MAE  Spearman      R2
+0  complete  Training-median centered comparator median  134  0.2905    0.7466  0.5994
+1  complete                  Original comparator median  134  0.2897    0.7526  0.5892
+2  extended  Training-median centered comparator median  581  0.2643    0.6619  0.5314
+3  extended                  Original comparator median  581  0.2675    0.6553  0.5142
+
+Executing notebook cell 164
+        gene state  target_NSAF  comparator_count missing_comparators  FDR_RAP2B
+59       UBB   GTP      -1.2277                 1        RAP1B, RAP2A     0.0002
+2     TRIM32   GTP      -1.3955                 1        RAP1A, RAP1B     0.0000
+158      UBB   GDP      -1.5312                 1        RAP1B, RAP2A     0.0034
+1128  TUBA1B   GTP      -1.7814                 2               RAP1B     0.2127
+293    PRKDC   GTP      -1.7912                 2               RAP1B     0.0138
+111      PHB   GTP      -1.8837                 2               RAP1B     0.0013
+427     GCN1   GTP      -1.8938                 2               RAP1B     0.0285
+305     PHB2   GTP      -1.9879                 2               RAP1B     0.0150
+552    SYTL4   GDP      -2.0185                 2               RAP1B     0.2244
+370   SLC3A2   GTP      -2.0518                 2               RAP1B     0.0214
+
+Executing notebook cell 166
+                           population  paired_genes  mean_delta  median_delta  positive_fraction
+0     All valid paired target signals           437      0.2127        0.2124             0.7094
+1  Primary complete-case paired genes            31     -0.1822       -0.1626             0.3226
+         gene     GDP     GTP  GTP_minus_GDP  percentile  evidence_candidate
+25      ANXA1 -3.1737 -2.2122         0.9615     94.3936                True
+57     CALML5 -1.3179 -2.2620        -0.9442      1.0297                True
+92     CTNNA1 -2.6957 -3.1460        -0.4503      5.1487                True
+120    DUSP23 -2.8619 -2.8993        -0.0374     26.4302                True
+154      GALC -3.4364 -3.0713         0.3650     66.2471                True
+274  RAP1GDS1 -1.9162 -2.3586        -0.4424      5.3776                True
+413       UBB -1.5312 -1.2277         0.3035     59.3822                True
+rap2b_analysis.ipynb:cell-166:22: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+
+Executing notebook cell 168
+                   residual state               background_metric    N  Pearson  Spearman
+0   complete_Ridge_residual   All               background_median  134  -0.0211   -0.0476
+1   complete_Ridge_residual   All                  background_q90  134   0.0261   -0.0132
+2   complete_Ridge_residual   All  signal_minus_background_median  134   0.6351    0.6786
+3   complete_Ridge_residual   All     signal_minus_background_q90  134   0.6528    0.6688
+4   complete_Ridge_residual   GDP               background_median   98   0.0195   -0.0385
+5   complete_Ridge_residual   GDP                  background_q90   98   0.0861    0.0113
+6   complete_Ridge_residual   GDP  signal_minus_background_median   98   0.6600    0.7035
+7   complete_Ridge_residual   GDP     signal_minus_background_q90   98   0.6508    0.6954
+8   complete_Ridge_residual   GTP               background_median   36  -0.1070   -0.1066
+9   complete_Ridge_residual   GTP                  background_q90   36  -0.0989   -0.0911
+10  complete_Ridge_residual   GTP  signal_minus_background_median   36   0.5877    0.6474
+11  complete_Ridge_residual   GTP     signal_minus_background_q90   36   0.6622    0.5928
+12  extended_Ridge_residual   All               background_median  581  -0.0045   -0.0322
+13  extended_Ridge_residual   All                  background_q90  581   0.0056   -0.0060
+14  extended_Ridge_residual   All  signal_minus_background_median  581   0.5935    0.5880
+15  extended_Ridge_residual   All     signal_minus_background_q90  581   0.5792    0.5647
+16  extended_Ridge_residual   GDP               background_median  224   0.0542    0.0114
+17  extended_Ridge_residual   GDP                  background_q90  224   0.0722    0.0414
+18  extended_Ridge_residual   GDP  signal_minus_background_median  224   0.6292    0.6508
+19  extended_Ridge_residual   GDP     signal_minus_background_q90  224   0.6499    0.6644
+20  extended_Ridge_residual   GTP               background_median  357  -0.0471   -0.0535
+21  extended_Ridge_residual   GTP                  background_q90  357  -0.0364   -0.0244
+22  extended_Ridge_residual   GTP  signal_minus_background_median  357   0.6074    0.6033
+23  extended_Ridge_residual   GTP     signal_minus_background_q90  357   0.5905    0.5707
+          gene state  ...                                  Final_verdict       continuous_background_interpretation
+1     RAP1GDS1   GDP  ...               Robust family-shared association      Signal above empirical background q90
+2     RAP1GDS1   GTP  ...               Robust family-shared association      Signal above empirical background q90
+21         UBB   GTP  ...       Insufficient evidence for classification      Signal above empirical background q90
+25      DUSP23   GTP  ...                          Family shared in A549      Signal above empirical background q90
+45      DUSP23   GDP  ...                          Family shared in A549      Signal above empirical background q90
+69         UBB   GDP  ...       Insufficient evidence for classification      Signal above empirical background q90
+169       GALC   GTP  ...                          Family shared in A549      Signal above empirical background q90
+220      ANXA1   GTP  ...  Provisional RAP2B-only candidate, unconfirmed      Signal above empirical background q90
+237     CTNNA1   GDP  ...                Potential nonspecific detection      Signal above empirical background q90
+380     CTNNA1   GTP  ...                Potential nonspecific detection      Signal above empirical background q90
+396     CALML5   GDP  ...                   Not supported at primary FDR      Signal above empirical background q90
+619       GALC   GDP  ...                          Family shared in A549      Signal above empirical background q90
+837     CALML3   GDP  ...                   Not supported at primary FDR  Signal not above empirical background q90
+934      ANXA1   GDP  ...  Provisional RAP2B-only candidate, unconfirmed  Signal not above empirical background q90
+1338    CALML5   GTP  ...                   Not supported at primary FDR  Signal not above empirical background q90
+
+[15 rows x 12 columns]
+
+Executing notebook cell 170
+Ridge | Outer fold 1 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.255396
+Ridge | Outer fold 2 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.239855
+Ridge | Outer fold 3 | Best parameters: {'model__alpha': 100} | Inner MAE: 0.229947
+Ridge | Outer fold 4 | Best parameters: {'model__alpha': 10} | Inner MAE: 0.233205
+Ridge | Outer fold 5 | Best parameters: {'model__alpha': 0.1} | Inner MAE: 0.230153
+                   Model  unique_genes     status   N     MAE  Spearman      R2
+0          Training Mean            80  Evaluated  80  0.2468   -0.0875 -0.0099
+1  RAP1B signal baseline            80  Evaluated  80  0.2972    0.2811 -0.4288
+2                  Ridge            80  Evaluated  80  0.2380    0.2545  0.0971
+
+Executing notebook cell 172
+   A549_state                     HEK293_rule  ...  Jaccard                                 intersection_genes
+0   Any state          Unique audited records  ...   0.0228            ATR; FLOT1; MAP4K4; RADIL; TFRC; TRIM32
+1   Any state          Unique audited records  ...   0.1500            ATR; FLOT1; MAP4K4; RADIL; TFRC; TRIM32
+2   Any state  All valid raw records selected  ...   0.0804  ATP5F1A; ATP5F1B; ATP5MF; ATR; BAX; BRI3BP; EN...
+3   Any state  All valid raw records selected  ...   0.1966  ATP5F1A; ATP5F1B; ATP5MF; ATR; BAX; BRI3BP; EN...
+4         GDP          Unique audited records  ...   0.0000                                                   
+5         GDP          Unique audited records  ...   0.0000                                                   
+6         GDP  All valid raw records selected  ...   0.0446          ATP5F1A; ATP5F1B; ATP5MF; RAP1GDS1; REEP5
+7         GDP  All valid raw records selected  ...   0.1515          ATP5F1A; ATP5F1B; ATP5MF; RAP1GDS1; REEP5
+8         GTP          Unique audited records  ...   0.0245            ATR; FLOT1; MAP4K4; RADIL; TFRC; TRIM32
+9         GTP          Unique audited records  ...   0.1714            ATR; FLOT1; MAP4K4; RADIL; TFRC; TRIM32
+10        GTP  All valid raw records selected  ...   0.0858  ATP5F1A; ATP5F1B; ATP5MF; ATR; BAX; BRI3BP; EN...
+11        GTP  All valid raw records selected  ...   0.2091  ATP5F1A; ATP5F1B; ATP5MF; ATR; BAX; BRI3BP; EN...
+
+[12 rows x 12 columns]
+
+Executing notebook cell 174
+  state  target_rows  empirical_tested  ...  empirical_BH_selected  selected_by_both  agreement_fraction
+0   GDP          767               767  ...                      0                 0              0.9439
+1   GTP          728               728  ...                      0                 0              0.7019
+
+[2 rows x 13 columns]
+        gene state  background_n  background_ge_signal  Kelly_FDR  empirical_p  empirical_q_BH  Kelly_selected  empirical_selected
+0   RAP1GDS1   GDP         116.0                   0.0    0.00000      0.00855         0.19865            True               False
+1   RAP1GDS1   GTP         116.0                   0.0    0.00000      0.00855         0.05458            True               False
+2     CTNNA1   GDP         116.0                   3.0    0.04091      0.03419         0.30491            True               False
+3     CTNNA1   GTP         116.0                   8.0    0.10314      0.07692         0.16519           False               False
+4      ANXA1   GDP         116.0                  23.0    0.45378      0.20513         0.47677           False               False
+5      ANXA1   GTP         116.0                   1.0    0.03205      0.01709         0.07071            True               False
+6     CALML5   GDP         116.0                   0.0    0.11229      0.00855         0.19865           False               False
+7     CALML5   GTP         116.0                  74.0    0.66457      0.64103         0.67437           False               False
+8     CALML3   GDP         116.0                  26.0    0.39219      0.23077         0.49580           False               False
+9     CALML3   GTP           NaN                   NaN        NaN          NaN             NaN            <NA>                <NA>
+10      GALC   GDP         116.0                  10.0    0.23798      0.09402         0.38154           False               False
+11      GALC   GTP         116.0                   3.0    0.01958      0.03419         0.10327            True               False
+12    DUSP23   GDP         116.0                   2.0    0.00122      0.02564         0.30256            True               False
+13    DUSP23   GTP         116.0                   2.0    0.00030      0.02564         0.08931            True               False
+14       UBB   GDP         116.0                   3.0    0.00341      0.03419         0.30491            True               False
+15       UBB   GTP         116.0                   2.0    0.00019      0.02564         0.08931            True               False
+
+Executing notebook cell 176
+   query_set                         status  rows
+0  Any state                  Returned term     6
+1        GDP  No significant terms returned     1
+2        GTP                  Returned term     1
+   query_set  input_query_genes  input_background_genes  ...  effective_domain_size  precision    recall
+0  Any state                336                    1058  ...                 1051.0   0.612308  0.403651
+1  Any state                336                    1058  ...                 1051.0   0.390769  0.456835
+2  Any state                336                    1058  ...                 1051.0   0.341538  0.456790
+3  Any state                336                    1058  ...                 1051.0   0.329231  0.451477
+4  Any state                336                    1058  ...                 1051.0   0.326154  0.451064
+5  Any state                336                    1058  ...                 1051.0   0.849231  0.348925
+6        GDP                 76                     767  ...                    NaN        NaN       NaN
+7        GTP                300                     728  ...                  721.0   0.652921  0.485934
+
+[8 rows x 17 columns]
+
+Executing notebook cell 178
+<IPython.core.display.Markdown object>
+PASS: 144 CSV tables, 3 JSON files, 2 Markdown files matched; 9 figures regenerated (not pixel-compared).
 PASS: clean reproduction

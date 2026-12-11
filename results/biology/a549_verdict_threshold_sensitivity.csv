@@ -1,0 +1,25 @@
+gene,background_threshold,BioPlex_frequency,high_BioPlex_flag,nonpanel_selected_baits,nonpanel_selected_fraction,original_verdict,threshold_rule_verdict,verdict_changes_across_thresholds
+RAP1GDS1,0.05,0.018074074074074076,False,"HRAS, KRAS, NRAS",0.75,Robust family-shared association,Robust family-shared association,False
+RAP1GDS1,0.1,0.018074074074074076,False,"HRAS, KRAS, NRAS",0.75,Robust family-shared association,Robust family-shared association,False
+RAP1GDS1,0.2,0.018074074074074076,False,"HRAS, KRAS, NRAS",0.75,Robust family-shared association,Robust family-shared association,False
+CTNNA1,0.05,0.30735802469135803,True,"HRAS, NRAS, RADIL",0.5,Potential nonspecific detection,Potential nonspecific detection,False
+CTNNA1,0.1,0.30735802469135803,True,"HRAS, NRAS, RADIL",0.5,Potential nonspecific detection,Potential nonspecific detection,False
+CTNNA1,0.2,0.30735802469135803,True,"HRAS, NRAS, RADIL",0.5,Potential nonspecific detection,Potential nonspecific detection,False
+ANXA1,0.05,0.022518518518518518,False,"KRAS, RALA",0.2,"Provisional RAP2B-only candidate, unconfirmed","Provisional RAP2B-only candidate, unconfirmed",False
+ANXA1,0.1,0.022518518518518518,False,"KRAS, RALA",0.2,"Provisional RAP2B-only candidate, unconfirmed","Provisional RAP2B-only candidate, unconfirmed",False
+ANXA1,0.2,0.022518518518518518,False,"KRAS, RALA",0.2,"Provisional RAP2B-only candidate, unconfirmed","Provisional RAP2B-only candidate, unconfirmed",False
+CALML5,0.05,0.013135802469135802,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+CALML5,0.1,0.013135802469135802,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+CALML5,0.2,0.013135802469135802,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+CALML3,0.05,0.020641975308641976,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+CALML3,0.1,0.020641975308641976,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+CALML3,0.2,0.020641975308641976,False,,0.0,Not supported at primary FDR,Not supported at primary FDR,False
+GALC,0.05,0.004049382716049383,False,"KRAS, RALGDS, RGL2",0.3333333333333333,Family shared in A549,Family shared in A549,False
+GALC,0.1,0.004049382716049383,False,"KRAS, RALGDS, RGL2",0.3333333333333333,Family shared in A549,Family shared in A549,False
+GALC,0.2,0.004049382716049383,False,"KRAS, RALGDS, RGL2",0.3333333333333333,Family shared in A549,Family shared in A549,False
+DUSP23,0.05,0.0,False,"HRAS, NRAS, RALGDS, RGL1",0.6666666666666666,Family shared in A549,Family shared in A549,False
+DUSP23,0.1,0.0,False,"HRAS, NRAS, RALGDS, RGL1",0.6666666666666666,Family shared in A549,Family shared in A549,False
+DUSP23,0.2,0.0,False,"HRAS, NRAS, RALGDS, RGL1",0.6666666666666666,Family shared in A549,Family shared in A549,False
+UBB,0.05,0.017282243729014417,False,,,Insufficient evidence for classification,Insufficient evidence for classification,False
+UBB,0.1,0.017282243729014417,False,,,Insufficient evidence for classification,Insufficient evidence for classification,False
+UBB,0.2,0.017282243729014417,False,,,Insufficient evidence for classification,Insufficient evidence for classification,False

@@ -1,0 +1,103 @@
+gene,state,databases,PMIDs,raw_target_measured,clean_target_measured,valid_target_FDR,target_q_le_005,selection_eligible,selected_in_panel,complete_model_eligible,extended_model_eligible
+ABCE1,GDP,BioGRID,25659154,False,False,False,False,False,False,False,False
+ABCE1,GTP,BioGRID,25659154,False,False,False,False,False,False,False,False
+AFG2A,GDP,IntAct,38554706,False,False,False,False,False,False,False,False
+AFG2A,GTP,IntAct,38554706,False,False,False,False,False,False,False,False
+ANLN,GDP,BioGRID,31586073,False,False,False,False,False,False,False,False
+ANLN,GTP,BioGRID,31586073,False,False,False,False,False,False,False,False
+CACYBP,GDP,IntAct,37316325,False,False,False,False,False,False,False,False
+CACYBP,GTP,IntAct,37316325,False,False,False,False,False,False,False,False
+CAMK2B,GDP,BioGRID; IntAct,25416956; 32296183,False,False,False,False,False,False,False,False
+CAMK2B,GTP,BioGRID; IntAct,25416956; 32296183,False,False,False,False,False,False,False,False
+CAPRIN1,GDP,IntAct,37316325,True,False,False,False,False,False,False,False
+CAPRIN1,GTP,IntAct,37316325,True,False,False,False,False,False,False,False
+CCT6A,GDP,BioGRID,26344197,True,True,True,False,False,False,False,True
+CCT6A,GTP,BioGRID,26344197,True,True,True,False,False,False,False,True
+CDC34,GDP,BioGRID,29564676,False,False,False,False,False,False,False,False
+CDC34,GTP,BioGRID,29564676,False,False,False,False,False,False,False,False
+CDC42,GDP,BioGRID,31871319,True,True,True,False,False,False,False,False
+CDC42,GTP,BioGRID,31871319,True,True,True,False,False,False,False,False
+CHMP4B,GDP,BioGRID,31586073,False,False,False,False,False,False,False,False
+CHMP4B,GTP,BioGRID,31586073,False,False,False,False,False,False,False,False
+CLIC1,GDP,BioGRID,41275297,True,True,True,False,False,False,False,False
+CLIC1,GTP,BioGRID,41275297,False,False,False,False,False,False,False,False
+CNP,GDP,BioGRID,40437099,True,True,True,False,False,False,False,False
+CNP,GTP,BioGRID,40437099,False,False,False,False,False,False,False,False
+DPF2,GDP,BioGRID,28533407,False,False,False,False,False,False,False,False
+DPF2,GTP,BioGRID,28533407,False,False,False,False,False,False,False,False
+EIF4A1,GDP,IntAct,37316325,True,True,True,False,False,False,False,True
+EIF4A1,GTP,IntAct,37316325,False,False,False,False,False,False,False,False
+ESR1,GDP,BioGRID; IntAct,31527615,False,False,False,False,False,False,False,False
+ESR1,GTP,BioGRID; IntAct,31527615,False,False,False,False,False,False,False,False
+ESR2,GDP,BioGRID,29509190,False,False,False,False,False,False,False,False
+ESR2,GTP,BioGRID,29509190,False,False,False,False,False,False,False,False
+FECH,GDP,IntAct,36836934,True,True,True,False,False,False,False,True
+FECH,GTP,IntAct,36836934,True,True,True,False,False,False,False,True
+FIS1,GDP,BioGRID,31843624,True,True,True,False,False,False,False,False
+FIS1,GTP,BioGRID,31843624,False,False,False,False,False,False,False,False
+FN1,GDP,BioGRID; IntAct,19738201,False,False,False,False,False,False,False,False
+FN1,GTP,BioGRID; IntAct,19738201,False,False,False,False,False,False,False,False
+HSPA1A,GDP,BioGRID,32687490,False,False,False,False,False,False,False,False
+HSPA1A,GTP,BioGRID,32687490,False,False,False,False,False,False,False,False
+ITGA4,GDP,BioGRID,22623428,False,False,False,False,False,False,False,False
+ITGA4,GTP,BioGRID,22623428,False,False,False,False,False,False,False,False
+KDELR1,GDP,BioGRID,40437099,True,False,False,False,False,False,False,False
+KDELR1,GTP,BioGRID,40437099,True,False,False,False,False,False,False,False
+KIF14,GDP,BioGRID,31586073,False,False,False,False,False,False,False,False
+KIF14,GTP,BioGRID,31586073,False,False,False,False,False,False,False,False
+KRTCAP2,GDP,BioGRID; IntAct,33961781,False,False,False,False,False,False,False,False
+KRTCAP2,GTP,BioGRID; IntAct,33961781,False,False,False,False,False,False,False,False
+LGALS9,GDP,BioGRID,31995728,False,False,False,False,False,False,False,False
+LGALS9,GTP,BioGRID,31995728,False,False,False,False,False,False,False,False
+MIDN,GDP,BioGRID,37616343,False,False,False,False,False,False,False,False
+MIDN,GTP,BioGRID,37616343,False,False,False,False,False,False,False,False
+MME,GDP,BioGRID; IntAct,17342744,False,False,False,False,False,False,False,False
+MME,GTP,BioGRID; IntAct,17342744,False,False,False,False,False,False,False,False
+NPC1,GDP,BioGRID,33144569,False,False,False,False,False,False,False,False
+NPC1,GTP,BioGRID,33144569,True,True,True,False,False,False,False,False
+NUPR1,GDP,BioGRID,32780723,False,False,False,False,False,False,False,False
+NUPR1,GTP,BioGRID,32780723,False,False,False,False,False,False,False,False
+PARP6,GDP,BioGRID,40057523,False,False,False,False,False,False,False,False
+PARP6,GTP,BioGRID,40057523,False,False,False,False,False,False,False,False
+PDE6D,GDP,BioGRID,11786539,True,True,True,False,False,False,False,False
+PDE6D,GTP,BioGRID,11786539,False,False,False,False,False,False,False,False
+PDK1,GDP,BioGRID,36068586,False,False,False,False,False,False,False,False
+PDK1,GTP,BioGRID,36068586,False,False,False,False,False,False,False,False
+PGRMC1,GDP,IntAct,41129951,True,True,True,False,False,False,False,True
+PGRMC1,GTP,IntAct,41129951,True,True,True,False,False,False,False,True
+POLI,GDP,BioGRID,37935254,False,False,False,False,False,False,False,False
+POLI,GTP,BioGRID,37935254,False,False,False,False,False,False,False,False
+RAB40B,GDP,BioGRID,35293963,False,False,False,False,False,False,False,False
+RAB40B,GTP,BioGRID,35293963,False,False,False,False,False,False,False,False
+RALGDS,GDP,BioGRID,10085114; 11786539,False,False,False,False,False,False,False,False
+RALGDS,GTP,BioGRID,10085114; 11786539,False,False,False,False,False,False,False,False
+RAP1GDS1,GDP,BioGRID; IntAct,32296183,True,True,True,True,True,True,True,True
+RAP1GDS1,GTP,BioGRID; IntAct,32296183,True,True,True,True,True,True,True,True
+RAP2A,GDP,BioGRID; IntAct,33961781; 40437099,True,False,False,False,False,False,False,False
+RAP2A,GTP,BioGRID; IntAct,33961781; 40437099,True,False,False,False,False,False,False,False
+RAPGEF1,GDP,BioGRID,9266971,False,False,False,False,False,False,False,False
+RAPGEF1,GTP,BioGRID,9266971,False,False,False,False,False,False,False,False
+RAPGEF2,GDP,BioGRID,10934204,False,False,False,False,False,False,False,False
+RAPGEF2,GTP,BioGRID,10934204,False,False,False,False,False,False,False,False
+RASSF5,GDP,BioGRID; IntAct,25416956,False,False,False,False,False,False,False,False
+RASSF5,GTP,BioGRID; IntAct,25416956,False,False,False,False,False,False,False,False
+RHOA,GDP,BioGRID,31871319,True,True,True,True,False,False,False,False
+RHOA,GTP,BioGRID,31871319,False,False,False,False,False,False,False,False
+RIN1,GDP,BioGRID; IntAct,27173435; 40205054,False,False,False,False,False,False,False,False
+RIN1,GTP,BioGRID; IntAct,27173435; 40205054,True,True,True,True,False,False,False,False
+RUNDC3A,GDP,BioGRID; IntAct,16189514; 25416956; 32296183,False,False,False,False,False,False,False,False
+RUNDC3A,GTP,BioGRID; IntAct,16189514; 25416956; 32296183,False,False,False,False,False,False,False,False
+SPCS3,GDP,BioGRID; IntAct,33961781; 40205054,False,False,False,False,False,False,False,False
+SPCS3,GTP,BioGRID; IntAct,33961781; 40205054,False,False,False,False,False,False,False,False
+SPRTN,GDP,BioGRID,33567341,False,False,False,False,False,False,False,False
+SPRTN,GTP,BioGRID,33567341,False,False,False,False,False,False,False,False
+TOP3B,GDP,BioGRID,35748872,False,False,False,False,False,False,False,False
+TOP3B,GTP,BioGRID,35748872,False,False,False,False,False,False,False,False
+TOPBP1,GDP,BioGRID,41524403,False,False,False,False,False,False,False,False
+TOPBP1,GTP,BioGRID,41524403,False,False,False,False,False,False,False,False
+VCAM1,GDP,BioGRID; IntAct,19738201; 22623428,False,False,False,False,False,False,False,False
+VCAM1,GTP,BioGRID; IntAct,19738201; 22623428,False,False,False,False,False,False,False,False
+WTAP,GDP,BioGRID,39671515,False,False,False,False,False,False,False,False
+WTAP,GTP,BioGRID,39671515,False,False,False,False,False,False,False,False
+ZBTB18,GDP,IntAct,35800763,False,False,False,False,False,False,False,False
+ZBTB18,GTP,IntAct,35800763,False,False,False,False,False,False,False,False

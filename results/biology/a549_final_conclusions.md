@@ -109,3 +109,39 @@ assume zero. Review FDR, GDP/GTP contrasts, protein identity, and independent ev
 before advancing any candidate. The extended-data Ridge advantage does not negate the
 simplicity of the median for complete-case screening. The BioPlex frequencies must be
 obtained for new genes; the existing candidate-only table is insufficient for arbitrary inputs.
+
+#### Second post-hoc validation stage
+
+Of 51 independently reported mapped partners, only
+11 GDP and 7 GTP partners
+have valid audited target measurements; 2 and
+2 pass the primary FDR cutoff. Non-confirmation is not evidence of absence.
+Panel-only selection is defined relative to the three RAP comparators in the assessable four-bait panel.
+CTNNA1 and ANXA1 are also selected for non-panel baits in available conditions, so exclusivity is not established.
+Conditional label permutations and wide family-sharing intervals further limit the specificity interpretation.
+
+Median regression MAE is 0.2985 on complete cases and
+0.2502 on extended cases. Ridge achieves held-out R²
+of 0.6163 and 0.5859.
+RAP2A is the strongest individual comparator; conditional power and deletion diagnostics are not independent validation.
+
+The RAP2B paired mean GTP–GDP contrast is -0.1822 among
+31 complete-case genes, but +0.2127 among
+437 genes with both valid audited target measurements, with
+70.94% positive contrasts. The complete-case conclusion cannot be generalized to all paired genes.
+These observational contrasts do not establish causal nucleotide-state effects or GEF activity.
+
+The HEK293 model is fitted separately and has weaker predictive performance; it does not demonstrate transfer
+of the trained A549 model. Continuous-background diagnostics are exploratory, not a fully refitted verdict system.
+SAINTexpress could not be completed because purification and suitable control assignments were not verified.
+The alternative empirical background-tail diagnostic yields 0 GDP and
+0 GTP selections after BH correction at the primary cutoff.
+Finite background size and unverified exchangeability limit this diagnostic; it is not SAINT or independent confirmation.
+The published FDR remains the primary selection criterion.
+
+g:Profiler returned 0 GDP,
+1 GTP and
+6 any-state significant terms.
+The returned terms support membrane-associated cellular components, not direct binding or pathway activation.
+RAP1GDS1 remains the best-supported family-shared association, CTNNA1 has substantial background evidence,
+and ANXA1 remains provisional. No unique direct RAP2B interaction has been established.

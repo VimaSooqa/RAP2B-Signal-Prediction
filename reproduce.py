@@ -20,7 +20,6 @@ MANIFEST = ROOT / "input_manifest.csv"
 CACHE = Path("results/biology/api_cache")
 API_LOG = Path("results/biology/a549_api_request_log.csv")
 
-# Suggested source pages or direct download URLs; confirm during manifest creation.
 SOURCES = {
     "kelly_table_2.xlsx": "https://pubmed.ncbi.nlm.nih.gov/32727735/",
     "Table_S2_Protein_Quant_Normalized.xlsx": "https://gygi.hms.harvard.edu/publications/ccle.html",
@@ -44,7 +43,6 @@ def create_manifest():
         if not (ROOT / relative).is_file():
             raise FileNotFoundError(relative)
 
-    # Only cache files actually referenced by the reference run are inputs.
     log = pd.read_csv(ROOT / API_LOG, dtype=str)
     cache_names = sorted(set(log["cache_file"]))
     if not cache_names:
@@ -117,8 +115,10 @@ def run_notebook(output):
     os.environ["MPLBACKEND"] = "Agg"
     os.chdir(output)
     try:
-        # All API requests must be satisfied by the frozen cache.
-        with patch("requests.get", side_effect=RuntimeError("Uncached API request: restore the reference cache")):
+        with (
+            patch("requests.get", side_effect=RuntimeError("Uncached GET request: restore the reference cache")),
+            patch("requests.post", side_effect=RuntimeError("Uncached POST request: restore the g:Profiler cache")),
+        ):
             for number, cell in enumerate(notebook["cells"], 1):
                 if cell["cell_type"] != "code":
                     continue
@@ -127,6 +127,8 @@ def run_notebook(output):
                 exec(compile(code, f"{NOTEBOOK.name}:cell-{number}", "exec"), namespace)
     finally:
         os.chdir(previous_dir)
+    if (output / MANIFEST.name).read_bytes() != MANIFEST.read_bytes():
+        raise ValueError("Replay modified the input manifest. Freeze all required snapshots before reproduction.")
 
 
 def output_files(directory):
@@ -153,9 +155,23 @@ def verify_outputs(output):
         Path("results/figures/a549_observed_vs_predicted.png"),
         Path("results/figures/a549_ridge_residual_plot.png"),
         Path("results/figures/a549_feature_count_curve.png"),
+        Path("results/biology/a549_known_partner_recall.csv"),
+        Path("results/biology/a549_only_selection_permutation.csv"),
+        Path("results/biology/a549_verdict_threshold_sensitivity.csv"),
+        Path("results/metrics/a549_quantile_regression.csv"),
+        Path("results/metrics/a549_sample_size_power.csv"),
+        Path("results/metrics/a549_outlier_sensitivity.csv"),
+        Path("results/audit/a549_bait_state_coverage.csv"),
+        Path("results/audit/a549_top_excluded.csv"),
+        Path("results/biology/a549_state_delta_distribution.csv"),
+        Path("results/figures/a549_state_delta_distribution.png"),
+        Path("results/biology/a549_empirical_background_summary.csv"),
+        Path("results/metrics/hek293_two_bait_model.csv"),
+        Path("results/biology/a549_pathway_enrichment.csv"),
+        Path("results/biology/a549_pathway_enrichment_queries.json"),
     }
     if not required <= reference or not required <= generated:
-        raise ValueError("Missing required reference or regenerated outputs.")
+        raise ValueError(f"Missing required reference outputs: {sorted(required - reference)}; regenerated: {sorted(required - generated)}")
     if reference != generated:
         raise ValueError(f"Output file sets differ. Missing: {sorted(reference - generated)}; new: {sorted(generated - reference)}")
 
@@ -166,7 +182,6 @@ def verify_outputs(output):
         if suffix == "csv":
             a, b = pd.read_csv(old), pd.read_csv(new)
             if relative == API_LOG:
-                # A reference run may have downloaded data; a replay uses cache.
                 if not b["cached"].astype(str).str.lower().eq("true").all():
                     raise ValueError("Replay did not use only cached API responses.")
                 a, b = a.drop(columns="cached"), b.drop(columns="cached")

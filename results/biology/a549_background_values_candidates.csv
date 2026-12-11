@@ -1,0 +1,16 @@
+gene,state,observed_target,FDR,background_n,background_median,background_q90,signal_minus_background_q90,exceeds_background_q90,published_target_selected,Final_verdict,continuous_background_interpretation
+RAP1GDS1,GDP,-1.91618066728425,3.54827278670199e-13,116,-4.180975182822747,-3.7781951202087773,1.8620144529245273,True,True,Robust family-shared association,Signal above empirical background q90
+RAP1GDS1,GTP,-2.35856239371125,1.84554313498175e-08,116,-4.180975182822747,-3.7781951202087773,1.4196327264975275,True,True,Robust family-shared association,Signal above empirical background q90
+UBB,GTP,-1.22774774692143,0.000193091386602773,116,-3.9921581582336962,-1.9097905074073187,0.6820427604858887,True,True,Insufficient evidence for classification,Signal above empirical background q90
+DUSP23,GTP,-2.89932072883316,0.000295177495280019,116,-4.1333149729165495,-3.7362288432668906,0.8369081144337307,True,True,Family shared in A549,Signal above empirical background q90
+DUSP23,GDP,-2.86187956968033,0.00122154462704507,116,-4.1333149729165495,-3.7362288432668906,0.8743492735865606,True,True,Family shared in A549,Signal above empirical background q90
+UBB,GDP,-1.53124208675318,0.00341186173739697,116,-3.9921581582336962,-1.9097905074073187,0.37854842065413874,True,True,Insufficient evidence for classification,Signal above empirical background q90
+GALC,GTP,-3.07133953825772,0.0195823772773594,116,-4.074472991325014,-3.5557047254878915,0.4843651872301713,True,True,Family shared in A549,Signal above empirical background q90
+ANXA1,GTP,-2.21222670422694,0.032046891870376,116,-3.6909554069849775,-2.862660536972615,0.6504338327456747,True,True,"Provisional RAP2B-only candidate, unconfirmed",Signal above empirical background q90
+CTNNA1,GDP,-2.69571931432246,0.0409091047196928,116,-3.829345349579917,-3.2315471217959137,0.5358278074734537,True,True,Potential nonspecific detection,Signal above empirical background q90
+CTNNA1,GTP,-3.14604083194027,0.103139464358451,116,-3.829345349579917,-3.2315471217959137,0.08550628985564357,True,False,Potential nonspecific detection,Signal above empirical background q90
+CALML5,GDP,-1.31786464678836,0.112287266957556,116,-2.145850257767464,-1.643477230380269,0.32561258359190903,True,False,Not supported at primary FDR,Signal above empirical background q90
+GALC,GDP,-3.43638601552764,0.237975391774823,116,-4.074472991325014,-3.5557047254878915,0.11931870996025173,True,False,Family shared in A549,Signal above empirical background q90
+CALML3,GDP,-2.98391331564522,0.392188606339316,116,-3.790350194550646,-2.6417673066175222,-0.34214600902769776,False,False,Not supported at primary FDR,Signal not above empirical background q90
+ANXA1,GDP,-3.17371188697004,0.453781805394643,116,-3.6909554069849775,-2.862660536972615,-0.31105134999742523,False,False,"Provisional RAP2B-only candidate, unconfirmed",Signal not above empirical background q90
+CALML5,GTP,-2.26204123838444,0.664570717865964,116,-2.145850257767464,-1.643477230380269,-0.6185640080041712,False,False,Not supported at primary FDR,Signal not above empirical background q90

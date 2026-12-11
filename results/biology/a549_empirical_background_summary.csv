@@ -1,0 +1,3 @@
+state,target_rows,empirical_tested,background_n_min,background_n_max,minimum_empirical_p,minimum_BH_q,jointly_assessable,Kelly_selected,empirical_p_le_0.05,empirical_BH_selected,selected_by_both,agreement_fraction
+GDP,767,767,116,116,0.008547008547008548,0.1986531986531987,767,43,103,0,0,0.9439374185136897
+GTP,728,728,116,116,0.008547008547008548,0.05458089668615985,728,217,271,0,0,0.7019230769230769

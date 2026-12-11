@@ -1,0 +1,11 @@
+outer_fold,solver,quantreg_iterations,warning_count,dataset
+1,statsmodels QuantReg,26,0,complete
+2,statsmodels QuantReg,4403,0,complete
+3,statsmodels QuantReg,128,0,complete
+4,statsmodels QuantReg,26,0,complete
+5,statsmodels QuantReg,187,0,complete
+1,statsmodels QuantReg,133,0,extended
+2,statsmodels QuantReg,85,0,extended
+3,statsmodels QuantReg,155,0,extended
+4,statsmodels QuantReg,90,0,extended
+5,statsmodels QuantReg,73,0,extended

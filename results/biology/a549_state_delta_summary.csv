@@ -1,0 +1,3 @@
+population,paired_genes,mean_delta,median_delta,positive_fraction
+All valid paired target signals,437,0.21273023332161317,0.21243631406376018,0.7093821510297483
+Primary complete-case paired genes,31,-0.18223477783267583,-0.1625737339620401,0.3225806451612903

@@ -24,3 +24,6 @@ https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=2565338
 https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22CTNNA1%22%5BTitle%2FAbstract%5D%29+AND+%22RAP2B%22%5BTitle%2FAbstract%5D+NOT+32727735%5BPMID%5D&retmode=json&retmax=20,2026-12-05T18:12:31.850242+00:00,True,d6cab2a21ab4973f04e75cdd21c60ef91a89b5ec8b6937b7813ca60b66a17672.json
 https://rest.uniprot.org/uniprotkb/search?query=gene_exact%3ALOC102724334+AND+organism_id%3A9606&format=json&size=100,2026-12-07T09:42:52.014526+00:00,True,40f20e5d9478d310a49e356dc8b9209fd65423e77a83cc2e560b2437a6960055.json
 https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=32296183&retmode=json,2026-12-05T18:13:03.362304+00:00,True,1b0c44ae88579a3f277e574b621093f3a8b4e1cb051973d06fd1108344fdc346.json
+https://biit.cs.ut.ee/gprofiler/api/gost/profile/,2026-12-11T08:16:51.103335+00:00,True,0e90f011744833af604072b5b215eb6562bdbae8d22d327fea4935037ba44a37.json
+https://biit.cs.ut.ee/gprofiler/api/gost/profile/,2026-12-11T08:16:52.894622+00:00,True,b40c33e8855fe042e4441b498b224fd4d143f71fb3746c337e1052c65dcd02ec.json
+https://biit.cs.ut.ee/gprofiler/api/gost/profile/,2026-12-11T08:16:53.681380+00:00,True,68be079bc6dbc02d67c8b5edf768651418614bfd9304224f2383fb3864130ff1.json

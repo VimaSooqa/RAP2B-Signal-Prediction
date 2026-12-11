@@ -1,0 +1,2649 @@
+{
+  "url": "https://biit.cs.ut.ee/gprofiler/api/gost/profile/",
+  "payload": {
+    "organism": "hsapiens",
+    "query": [
+      "ABCB6",
+      "ABCC1",
+      "ABCC2",
+      "ABCC3",
+      "ABCC4",
+      "ABCD3",
+      "ABHD12",
+      "ABHD16A",
+      "ACBD5",
+      "ACSL3",
+      "AFDN",
+      "AGTRAP",
+      "ALDH3A2",
+      "ALDH3B1",
+      "ALG6",
+      "ANKRD28",
+      "ANXA1",
+      "ARAF",
+      "ARF3",
+      "ARFGAP1",
+      "ARFGEF1",
+      "ARFGEF2",
+      "ARFIP2",
+      "ARL6IP5",
+      "ATM",
+      "ATP13A1",
+      "ATP1B1",
+      "ATP5F1A",
+      "ATP5F1B",
+      "ATP5MF",
+      "ATP6V0A1",
+      "ATP6V1H",
+      "ATR",
+      "AUP1",
+      "BASP1",
+      "BAX",
+      "BCAM",
+      "BRI3BP",
+      "BZW2",
+      "C12orf57",
+      "C16orf58",
+      "CA12",
+      "CAND1",
+      "CAV1",
+      "CD44",
+      "CD63",
+      "CERS2",
+      "CFAP47",
+      "CHCHD2",
+      "CISD2",
+      "CKAP5",
+      "CLASP2",
+      "CLCC1",
+      "CLDN2",
+      "CLN3",
+      "CLPTM1",
+      "CLPTM1L",
+      "CNEP1R1",
+      "COG1",
+      "COG2",
+      "COG3",
+      "COG4",
+      "COG5",
+      "COG6",
+      "COG7",
+      "COG8",
+      "CPT1A",
+      "CSE1L",
+      "CTDNEP1",
+      "CUL4B",
+      "CYB5B",
+      "CYP24A1",
+      "CYP2S1",
+      "CYP4F2",
+      "CYSTM1",
+      "DAD1",
+      "DERL2",
+      "DHCR24",
+      "DHCR7",
+      "DHRS3",
+      "DNAAF5",
+      "DOCK5",
+      "DPY19L1",
+      "DUSP23",
+      "DYNC1LI2",
+      "EGFR",
+      "EIF5",
+      "ENDOD1",
+      "EPHX1",
+      "EPRS",
+      "ERGIC1",
+      "ERGIC2",
+      "ERLIN2",
+      "ERMP1",
+      "EXOC8",
+      "FADS2",
+      "FAF2",
+      "FAM8A1",
+      "FAR1",
+      "FLOT1",
+      "FLVCR1",
+      "GALC",
+      "GALNT1",
+      "GAPDH",
+      "GBF1",
+      "GCN1",
+      "GCNT3",
+      "GGCX",
+      "GOLGA7",
+      "GPAA1",
+      "GPD2",
+      "GPR89A",
+      "HEATR5A",
+      "HKDC1",
+      "HM13",
+      "IARS",
+      "IMMT",
+      "INCA1",
+      "INF2",
+      "IPO4",
+      "IPO7",
+      "ITGB1",
+      "ITGB4",
+      "KCTD9",
+      "KIAA0368",
+      "KPNB1",
+      "LETM1",
+      "LMAN1",
+      "LMF1",
+      "LMF2",
+      "LNPK",
+      "LOC102724334",
+      "LOC102724985",
+      "LPCAT4",
+      "LPGAT1",
+      "LRPPRC",
+      "MAP4K4",
+      "MAVS",
+      "MBOAT7",
+      "MGST2",
+      "MISP",
+      "MLST8",
+      "MMGT1",
+      "MON2",
+      "MPDU1",
+      "MROH1",
+      "MTDH",
+      "MTOR",
+      "MYADM",
+      "MYOF",
+      "MYOG",
+      "NCEH1",
+      "NDUFS1",
+      "NME2",
+      "NOMO2",
+      "ORMDL3",
+      "PEX11B",
+      "PFKP",
+      "PHB",
+      "PHB2",
+      "PIGG",
+      "PIGK",
+      "PIGS",
+      "PIGT",
+      "PLIN3",
+      "PON3",
+      "POP1",
+      "POR",
+      "PPP6R1",
+      "PRAF2",
+      "PRKDC",
+      "PTDSS1",
+      "PTGES",
+      "PTRH2",
+      "PVR",
+      "RAB1B",
+      "RAB30",
+      "RABEP2",
+      "RAC2",
+      "RADIL",
+      "RAF1",
+      "RALGAPA2",
+      "RAP1GDS1",
+      "RAP2C",
+      "RAPGEF6",
+      "RASGEF1A",
+      "RDH10",
+      "REEP5",
+      "REEP6",
+      "RGL1",
+      "RGL3",
+      "RHBDD3",
+      "RHOF",
+      "RHOG",
+      "RIN1",
+      "RNF213",
+      "RNH1",
+      "RPN1",
+      "RRBP1",
+      "RRP12",
+      "RTN4",
+      "S100A10",
+      "S100A7A",
+      "SCAMP4",
+      "SCARB1",
+      "SCCPDH",
+      "SCD",
+      "SEC62",
+      "SELENOT",
+      "SGPL1",
+      "SLC12A2",
+      "SLC12A7",
+      "SLC16A1",
+      "SLC16A4",
+      "SLC1A4",
+      "SLC22A3",
+      "SLC25A31",
+      "SLC27A2",
+      "SLC27A4",
+      "SLC2A1",
+      "SLC30A1",
+      "SLC30A5",
+      "SLC30A6",
+      "SLC35B2",
+      "SLC35E1",
+      "SLC38A2",
+      "SLC39A7",
+      "SLC3A2",
+      "SLC46A1",
+      "SLC7A11",
+      "SLC7A2",
+      "SOAT1",
+      "SPCS2",
+      "SPINT2",
+      "SQOR",
+      "ST18",
+      "STAT3",
+      "STEAP2",
+      "STIM1",
+      "STOM",
+      "STOML2",
+      "STRA6",
+      "STT3A",
+      "SURF4",
+      "SYMPK",
+      "SYTL4",
+      "TAP1",
+      "TAP2",
+      "TARBP1",
+      "TBC1D5",
+      "TBRG4",
+      "TCEANC2",
+      "TFB2M",
+      "TFRC",
+      "THADA",
+      "THEM6",
+      "TKFC",
+      "TM9SF3",
+      "TM9SF4",
+      "TMED10",
+      "TMEM184C",
+      "TMEM214",
+      "TMEM41A",
+      "TMEM41B",
+      "TMEM43",
+      "TMTC2",
+      "TMTC3",
+      "TMX2",
+      "TNPO1",
+      "TNPO3",
+      "TRIM32",
+      "TRIM59",
+      "TROVE2",
+      "TTI2",
+      "UBAP1",
+      "UBB",
+      "UBE2G2",
+      "UBE3C",
+      "UFL1",
+      "UGDH",
+      "UNC93B1",
+      "USP26",
+      "UTP20",
+      "VAC14",
+      "VAMP3",
+      "VDAC1",
+      "VDAC2",
+      "VMP1",
+      "VPS13C",
+      "VRK2",
+      "VSIR",
+      "XPO1",
+      "XPO5",
+      "XPO7",
+      "YIF1A",
+      "YIPF5",
+      "ZCWPW1",
+      "ZDHHC13",
+      "ZNF783",
+      "ZW10"
+    ],
+    "background": [
+      "AAAS",
+      "ABCB6",
+      "ABCC1",
+      "ABCC2",
+      "ABCC3",
+      "ABCC4",
+      "ABCD3",
+      "ABCG1",
+      "ABHD12",
+      "ABHD16A",
+      "ACADVL",
+      "ACBD5",
+      "ACOT8",
+      "ACOT9",
+      "ACSL3",
+      "ACTB",
+      "ACTC1",
+      "ACTN4",
+      "ACTR1A",
+      "ADGRG1",
+      "ADPGK",
+      "AFDN",
+      "AFG3L2",
+      "AGK",
+      "AGTRAP",
+      "AHNAK",
+      "AIFM1",
+      "AIMP1",
+      "AIMP2",
+      "ALDH3A2",
+      "ALDH3B1",
+      "ALG1",
+      "ALG6",
+      "AMIGO2",
+      "ANKRD26",
+      "ANKRD28",
+      "ANO6",
+      "ANXA1",
+      "ANXA2",
+      "APOL2",
+      "APRT",
+      "ARAF",
+      "ARCN1",
+      "ARF3",
+      "ARFGAP1",
+      "ARFGEF1",
+      "ARFGEF2",
+      "ARFIP2",
+      "ARG1",
+      "ARL1",
+      "ARL6IP1",
+      "ARL6IP4",
+      "ARL6IP5",
+      "ASPH",
+      "ASS1",
+      "ATAD3A",
+      "ATG9A",
+      "ATL3",
+      "ATM",
+      "ATP13A1",
+      "ATP1A1",
+      "ATP1B1",
+      "ATP2A2",
+      "ATP2C1",
+      "ATP5F1A",
+      "ATP5F1B",
+      "ATP5F1C",
+      "ATP5MF",
+      "ATP5PD",
+      "ATP6V0A1",
+      "ATP6V1H",
+      "ATR",
+      "ATXN10",
+      "AUP1",
+      "AZGP1",
+      "B3GAT3",
+      "BASP1",
+      "BAX",
+      "BCAM",
+      "BCAP31",
+      "BET1",
+      "BRAT1",
+      "BRI3BP",
+      "BSG",
+      "BTAF1",
+      "BZW1",
+      "BZW2",
+      "C12orf57",
+      "C16orf58",
+      "CA12",
+      "CALML5",
+      "CAND1",
+      "CANX",
+      "CAPZA2",
+      "CASP14",
+      "CAV1",
+      "CCDC47",
+      "CCT3",
+      "CCT4",
+      "CCT6A",
+      "CCT7",
+      "CD44",
+      "CD63",
+      "CDC42",
+      "CDIPT",
+      "CDS2",
+      "CDSN",
+      "CEP350",
+      "CERS2",
+      "CFAP47",
+      "CFL1",
+      "CHCHD2",
+      "CHP1",
+      "CISD1",
+      "CISD2",
+      "CKAP4",
+      "CKAP5",
+      "CLASP2",
+      "CLCC1",
+      "CLDN2",
+      "CLGN",
+      "CLN3",
+      "CLPTM1",
+      "CLPTM1L",
+      "CLTC",
+      "CNEP1R1",
+      "CNIH4",
+      "COG1",
+      "COG2",
+      "COG3",
+      "COG4",
+      "COG5",
+      "COG6",
+      "COG7",
+      "COG8",
+      "COPA",
+      "COPB1",
+      "COPB2",
+      "COPE",
+      "COPG1",
+      "COPZ1",
+      "COQ8B",
+      "COX4I1",
+      "CPT1A",
+      "CSE1L",
+      "CTDNEP1",
+      "CTNNA1",
+      "CTNNB1",
+      "CUL4B",
+      "CUL5",
+      "CYB5B",
+      "CYBA",
+      "CYP24A1",
+      "CYP2S1",
+      "CYP4F2",
+      "CYSTM1",
+      "DAD1",
+      "DARS",
+      "DDOST",
+      "DDX1",
+      "DDX17",
+      "DDX20",
+      "DDX3X",
+      "DDX5",
+      "DDX51",
+      "DDX6",
+      "DECR1",
+      "DERL1",
+      "DERL2",
+      "DGKE",
+      "DHCR24",
+      "DHCR7",
+      "DHRS3",
+      "DHRS7",
+      "DHX9",
+      "DNAAF5",
+      "DNAJA1",
+      "DNAJA2",
+      "DNAJA3",
+      "DNAJB12",
+      "DNAJC1",
+      "DNM1L",
+      "DNM2",
+      "DOCK5",
+      "DOPEY2",
+      "DPM1",
+      "DPY19L1",
+      "DUSP23",
+      "DYNC1H1",
+      "DYNC1LI2",
+      "EBP",
+      "EEF1A1",
+      "EEF1E1",
+      "EEF1G",
+      "EFNB2",
+      "EFTUD2",
+      "EGFR",
+      "EIF2B4",
+      "EIF2B5",
+      "EIF4G1",
+      "EIF5",
+      "ELMO2",
+      "ELOB",
+      "ELOC",
+      "ELP3",
+      "EMD",
+      "ENDOD1",
+      "ENO1",
+      "EPHX1",
+      "EPRS",
+      "ERGIC1",
+      "ERGIC2",
+      "ERH",
+      "ERLIN2",
+      "ERMP1",
+      "ESYT1",
+      "ESYT2",
+      "ETFA",
+      "EXOC2",
+      "EXOC4",
+      "EXOC5",
+      "EXOC6",
+      "EXOC8",
+      "FADS1",
+      "FADS2",
+      "FAF2",
+      "FAM241B",
+      "FAM8A1",
+      "FAR1",
+      "FARP2",
+      "FASTKD1",
+      "FASTKD5",
+      "FECH",
+      "FIG4",
+      "FKBP8",
+      "FLNA",
+      "FLOT1",
+      "FLVCR1",
+      "FUS",
+      "GAK",
+      "GALC",
+      "GALNT1",
+      "GALNT2",
+      "GAPDH",
+      "GBF1",
+      "GCN1",
+      "GCNT3",
+      "GEMIN4",
+      "GGCT",
+      "GGCX",
+      "GLRX3",
+      "GLUD1",
+      "GNAI1",
+      "GNB1",
+      "GNB4",
+      "GNG12",
+      "GNPAT",
+      "GOLGA7",
+      "GOLIM4",
+      "GOLM1",
+      "GPAA1",
+      "GPAT3",
+      "GPAT4",
+      "GPD2",
+      "GPR89A",
+      "GPX8",
+      "GSR",
+      "HACD3",
+      "HADHA",
+      "HADHB",
+      "HCCS",
+      "HEATR1",
+      "HEATR5A",
+      "HEATR6",
+      "HKDC1",
+      "HM13",
+      "HNRNPA1",
+      "HNRNPA2B1",
+      "HNRNPF",
+      "HNRNPH1",
+      "HNRNPK",
+      "HNRNPM",
+      "HNRNPU",
+      "HNRNPUL1",
+      "HSD17B12",
+      "HUWE1",
+      "IARS",
+      "IKBIP",
+      "ILF2",
+      "ILF3",
+      "ILVBL",
+      "IMMT",
+      "INCA1",
+      "INF2",
+      "IPO11",
+      "IPO13",
+      "IPO4",
+      "IPO5",
+      "IPO7",
+      "IPO8",
+      "IQGAP1",
+      "ISOC2",
+      "IST1",
+      "ITGA3",
+      "ITGAV",
+      "ITGB1",
+      "ITGB4",
+      "ITPRIPL2",
+      "KCTD9",
+      "KHDRBS1",
+      "KIAA0368",
+      "KNTC1",
+      "KPNB1",
+      "KPRP",
+      "LANCL1",
+      "LARS",
+      "LETM1",
+      "LMAN1",
+      "LMBRD1",
+      "LMBRD2",
+      "LMF1",
+      "LMF2",
+      "LNPK",
+      "LOC102724334",
+      "LOC102724985",
+      "LPCAT1",
+      "LPCAT4",
+      "LPGAT1",
+      "LRPPRC",
+      "LRRD1",
+      "LTN1",
+      "MAGT1",
+      "MAN1B1",
+      "MAP4K4",
+      "MAP7",
+      "MAPKAP1",
+      "MARCKS",
+      "MARCKSL1",
+      "MARS",
+      "MATR3",
+      "MAVS",
+      "MBLAC2",
+      "MBOAT7",
+      "MFSD10",
+      "MFSD3",
+      "MGST2",
+      "MINK1",
+      "MISP",
+      "MLEC",
+      "MLST8",
+      "MMGT1",
+      "MMS19",
+      "MOGS",
+      "MON2",
+      "MPDU1",
+      "MPZL1",
+      "MROH1",
+      "MRPS18B",
+      "MTDH",
+      "MTOR",
+      "MTUS1",
+      "MYADM",
+      "MYBBP1A",
+      "MYL6B",
+      "MYOF",
+      "MYOG",
+      "NAMPT",
+      "NBR1",
+      "NCEH1",
+      "NCL",
+      "NCLN",
+      "NCSTN",
+      "NDUFA13",
+      "NDUFA4",
+      "NDUFA5",
+      "NDUFA9",
+      "NDUFS1",
+      "NDUFS2",
+      "NF1",
+      "NME2",
+      "NOC2L",
+      "NOMO2",
+      "NONO",
+      "NPC1",
+      "NPM1",
+      "NR3C1",
+      "NRAS",
+      "NSF",
+      "NTPCR",
+      "NUBP1",
+      "NUP188",
+      "NUP93",
+      "OPRM1",
+      "ORAI1",
+      "ORMDL3",
+      "OSTC",
+      "PCBP2",
+      "PCMT1",
+      "PDE3A",
+      "PDS5A",
+      "PEX11B",
+      "PFKM",
+      "PFKP",
+      "PGRMC1",
+      "PGRMC2",
+      "PHB",
+      "PHB2",
+      "PHGDH",
+      "PHKB",
+      "PHTF2",
+      "PIGG",
+      "PIGK",
+      "PIGM",
+      "PIGS",
+      "PIGT",
+      "PIP4P1",
+      "PLAA",
+      "PLIN3",
+      "PNKD",
+      "PNPLA6",
+      "POLR3C",
+      "PON3",
+      "POP1",
+      "POR",
+      "PPIA",
+      "PPIB",
+      "PPP2R1A",
+      "PPP2R5E",
+      "PPP6C",
+      "PPP6R1",
+      "PPP6R3",
+      "PRAF2",
+      "PRDX1",
+      "PREB",
+      "PRKDC",
+      "PRPF3",
+      "PRSS1",
+      "PSEUDO",
+      "PSMC2",
+      "PSMC3",
+      "PSMC6",
+      "PTDSS1",
+      "PTDSS2",
+      "PTGES",
+      "PTPN1",
+      "PTRH2",
+      "PUF60",
+      "PVR",
+      "QARS",
+      "QPCTL",
+      "RAB10",
+      "RAB13",
+      "RAB18",
+      "RAB1B",
+      "RAB2A",
+      "RAB30",
+      "RAB39A",
+      "RAB5A",
+      "RAB5C",
+      "RAB6A",
+      "RAB7A",
+      "RABAC1",
+      "RABEP2",
+      "RAC2",
+      "RADIL",
+      "RAF1",
+      "RALA",
+      "RALGAPA2",
+      "RAP1GDS1",
+      "RAP2C",
+      "RAPGEF6",
+      "RARS",
+      "RASGEF1A",
+      "RBM14",
+      "RBM3",
+      "RBM4",
+      "RDH10",
+      "RDH11",
+      "RDH13",
+      "REEP5",
+      "REEP6",
+      "RER1",
+      "RETSAT",
+      "RGL1",
+      "RGL3",
+      "RHBDD2",
+      "RHBDD3",
+      "RHOF",
+      "RHOG",
+      "RIN1",
+      "RIN2",
+      "RNF170",
+      "RNF213",
+      "RNH1",
+      "RPL23A",
+      "RPL27",
+      "RPLP0",
+      "RPLP1",
+      "RPLP2",
+      "RPN1",
+      "RPN2",
+      "RPS13",
+      "RPS14",
+      "RPS15A",
+      "RPS17",
+      "RPS18",
+      "RPS28",
+      "RPS3",
+      "RPS3A",
+      "RPS5",
+      "RPSA",
+      "RRAS2",
+      "RRBP1",
+      "RRP12",
+      "RSAD2",
+      "RTCB",
+      "RTN3",
+      "RTN4",
+      "RUVBL1",
+      "RUVBL2",
+      "S100A10",
+      "S100A7",
+      "S100A7A",
+      "S100A8",
+      "S100A9",
+      "SACM1L",
+      "SAMD4B",
+      "SCAMP2",
+      "SCAMP3",
+      "SCAMP4",
+      "SCARB1",
+      "SCCPDH",
+      "SCD",
+      "SEC22B",
+      "SEC61A1",
+      "SEC61B",
+      "SEC62",
+      "SEC63",
+      "SEL1L",
+      "SELENOS",
+      "SELENOT",
+      "SERBP1",
+      "SERINC1",
+      "SERPINA12",
+      "SERPINB3",
+      "SF3B1",
+      "SFPQ",
+      "SFXN1",
+      "SGPL1",
+      "SKP1",
+      "SLC12A2",
+      "SLC12A7",
+      "SLC16A1",
+      "SLC16A3",
+      "SLC16A4",
+      "SLC17A5",
+      "SLC1A4",
+      "SLC1A5",
+      "SLC22A18",
+      "SLC22A3",
+      "SLC23A2",
+      "SLC25A11",
+      "SLC25A13",
+      "SLC25A3",
+      "SLC25A31",
+      "SLC25A5",
+      "SLC25A6",
+      "SLC27A2",
+      "SLC27A4",
+      "SLC2A1",
+      "SLC30A1",
+      "SLC30A5",
+      "SLC30A6",
+      "SLC30A7",
+      "SLC35B2",
+      "SLC35E1",
+      "SLC38A10",
+      "SLC38A2",
+      "SLC39A7",
+      "SLC3A2",
+      "SLC46A1",
+      "SLC7A11",
+      "SLC7A2",
+      "SLIRP",
+      "SNRPD2",
+      "SNRPD3",
+      "SOAT1",
+      "SPCS2",
+      "SPINT2",
+      "SPNS1",
+      "SPTLC1",
+      "SQOR",
+      "SRSF1",
+      "SRSF2",
+      "SSR1",
+      "SSR3",
+      "SSR4",
+      "ST18",
+      "STAT1",
+      "STAT3",
+      "STEAP2",
+      "STEAP3",
+      "STIM1",
+      "STK11IP",
+      "STOM",
+      "STOML2",
+      "STRA6",
+      "STT3A",
+      "STT3B",
+      "STX7",
+      "SUB1",
+      "SURF4",
+      "SYMPK",
+      "SYNCRIP",
+      "SYTL4",
+      "SYVN1",
+      "TAF15",
+      "TAP1",
+      "TAP2",
+      "TARBP1",
+      "TARDBP",
+      "TBC1D5",
+      "TBL2",
+      "TBRG4",
+      "TCAF1",
+      "TCEANC2",
+      "TCP1",
+      "TECR",
+      "TEKT2",
+      "TELO2",
+      "TFB2M",
+      "TFRC",
+      "TGM2",
+      "THADA",
+      "THAP5",
+      "THEM6",
+      "THSD4",
+      "TIAL1",
+      "TIMM50",
+      "TKFC",
+      "TM9SF1",
+      "TM9SF3",
+      "TM9SF4",
+      "TMED10",
+      "TMED2",
+      "TMED9",
+      "TMEM109",
+      "TMEM120A",
+      "TMEM126A",
+      "TMEM147",
+      "TMEM165",
+      "TMEM184C",
+      "TMEM214",
+      "TMEM33",
+      "TMEM41A",
+      "TMEM41B",
+      "TMEM43",
+      "TMEM97",
+      "TMPO",
+      "TMTC2",
+      "TMTC3",
+      "TMX2",
+      "TNPO1",
+      "TNPO2",
+      "TNPO3",
+      "TPCN1",
+      "TRIM32",
+      "TRIM59",
+      "TROVE2",
+      "TRRAP",
+      "TTI1",
+      "TTI2",
+      "TUBA1B",
+      "TUBA1C",
+      "TUBA4A",
+      "TUBB",
+      "TUBB2A",
+      "TUBB3",
+      "TUBB4A",
+      "TUBB4B",
+      "TUBB6",
+      "TUBB8",
+      "TUBGCP2",
+      "TUBGCP3",
+      "TUFM",
+      "TXN",
+      "U2AF2",
+      "UBAC2",
+      "UBAP1",
+      "UBB",
+      "UBE2G2",
+      "UBE3C",
+      "UFL1",
+      "UGDH",
+      "UMPS",
+      "UNC45A",
+      "UNC93B1",
+      "UQCRC2",
+      "USP11",
+      "USP26",
+      "USP9X",
+      "UTP20",
+      "UXS1",
+      "VAC14",
+      "VAMP3",
+      "VAPA",
+      "VDAC1",
+      "VDAC2",
+      "VDAC3",
+      "VMP1",
+      "VPS13C",
+      "VRK2",
+      "VSIR",
+      "WRB",
+      "WWC1",
+      "XPO1",
+      "XPO5",
+      "XPO7",
+      "XPOT",
+      "YIF1A",
+      "YIPF5",
+      "YIPF6",
+      "YWHAQ",
+      "ZCWPW1",
+      "ZDHHC13",
+      "ZDHHC5",
+      "ZNF783",
+      "ZW10"
+    ],
+    "domain_scope": "custom",
+    "sources": [
+      "GO:BP",
+      "GO:MF",
+      "GO:CC",
+      "REAC"
+    ],
+    "user_threshold": 0.05,
+    "significance_threshold_method": "g_SCS",
+    "all_results": false,
+    "no_evidences": true,
+    "ordered": false
+  },
+  "retrieved_at": "2026-12-11T08:16:52.894622+00:00",
+  "data": {
+    "result": [
+      {
+        "description": "\"A membrane that is one of the two lipid bilayers of an organelle envelope or the outermost membrane of single membrane bound organelle.\" [GOC:dos, GOC:mah]",
+        "effective_domain_size": 721,
+        "goshv": 35686,
+        "intersection_size": 190,
+        "name": "organelle membrane",
+        "native": "GO:0031090",
+        "p_value": 0.030402391386864583,
+        "parents": [
+          "GO:0016020",
+          "GO:0043227"
+        ],
+        "precision": 0.6529209621993127,
+        "query": "query_1",
+        "query_size": 291,
+        "recall": 0.4859335038363171,
+        "significant": true,
+        "source": "GO:CC",
+        "term_size": 391,
+        "source_order": 1017,
+        "group_id": 1
+      }
+    ],
+    "meta": {
+      "query_metadata": {
+        "queries": {
+          "query_1": [
+            "ABCB6",
+            "ABCC1",
+            "ABCC2",
+            "ABCC3",
+            "ABCC4",
+            "ABCD3",
+            "ABHD12",
+            "ABHD16A",
+            "ACBD5",
+            "ACSL3",
+            "AFDN",
+            "AGTRAP",
+            "ALDH3A2",
+            "ALDH3B1",
+            "ALG6",
+            "ANKRD28",
+            "ANXA1",
+            "ARAF",
+            "ARF3",
+            "ARFGAP1",
+            "ARFGEF1",
+            "ARFGEF2",
+            "ARFIP2",
+            "ARL6IP5",
+            "ATM",
+            "ATP13A1",
+            "ATP1B1",
+            "ATP5F1A",
+            "ATP5F1B",
+            "ATP5MF",
+            "ATP6V0A1",
+            "ATP6V1H",
+            "ATR",
+            "AUP1",
+            "BASP1",
+            "BAX",
+            "BCAM",
+            "BRI3BP",
+            "BZW2",
+            "C12orf57",
+            "C16orf58",
+            "CA12",
+            "CAND1",
+            "CAV1",
+            "CD44",
+            "CD63",
+            "CERS2",
+            "CFAP47",
+            "CHCHD2",
+            "CISD2",
+            "CKAP5",
+            "CLASP2",
+            "CLCC1",
+            "CLDN2",
+            "CLN3",
+            "CLPTM1",
+            "CLPTM1L",
+            "CNEP1R1",
+            "COG1",
+            "COG2",
+            "COG3",
+            "COG4",
+            "COG5",
+            "COG6",
+            "COG7",
+            "COG8",
+            "CPT1A",
+            "CSE1L",
+            "CTDNEP1",
+            "CUL4B",
+            "CYB5B",
+            "CYP24A1",
+            "CYP2S1",
+            "CYP4F2",
+            "CYSTM1",
+            "DAD1",
+            "DERL2",
+            "DHCR24",
+            "DHCR7",
+            "DHRS3",
+            "DNAAF5",
+            "DOCK5",
+            "DPY19L1",
+            "DUSP23",
+            "DYNC1LI2",
+            "EGFR",
+            "EIF5",
+            "ENDOD1",
+            "EPHX1",
+            "EPRS",
+            "ERGIC1",
+            "ERGIC2",
+            "ERLIN2",
+            "ERMP1",
+            "EXOC8",
+            "FADS2",
+            "FAF2",
+            "FAM8A1",
+            "FAR1",
+            "FLOT1",
+            "FLVCR1",
+            "GALC",
+            "GALNT1",
+            "GAPDH",
+            "GBF1",
+            "GCN1",
+            "GCNT3",
+            "GGCX",
+            "GOLGA7",
+            "GPAA1",
+            "GPD2",
+            "GPR89A",
+            "HEATR5A",
+            "HKDC1",
+            "HM13",
+            "IARS",
+            "IMMT",
+            "INCA1",
+            "INF2",
+            "IPO4",
+            "IPO7",
+            "ITGB1",
+            "ITGB4",
+            "KCTD9",
+            "KIAA0368",
+            "KPNB1",
+            "LETM1",
+            "LMAN1",
+            "LMF1",
+            "LMF2",
+            "LNPK",
+            "LOC102724334",
+            "LOC102724985",
+            "LPCAT4",
+            "LPGAT1",
+            "LRPPRC",
+            "MAP4K4",
+            "MAVS",
+            "MBOAT7",
+            "MGST2",
+            "MISP",
+            "MLST8",
+            "MMGT1",
+            "MON2",
+            "MPDU1",
+            "MROH1",
+            "MTDH",
+            "MTOR",
+            "MYADM",
+            "MYOF",
+            "MYOG",
+            "NCEH1",
+            "NDUFS1",
+            "NME2",
+            "NOMO2",
+            "ORMDL3",
+            "PEX11B",
+            "PFKP",
+            "PHB",
+            "PHB2",
+            "PIGG",
+            "PIGK",
+            "PIGS",
+            "PIGT",
+            "PLIN3",
+            "PON3",
+            "POP1",
+            "POR",
+            "PPP6R1",
+            "PRAF2",
+            "PRKDC",
+            "PTDSS1",
+            "PTGES",
+            "PTRH2",
+            "PVR",
+            "RAB1B",
+            "RAB30",
+            "RABEP2",
+            "RAC2",
+            "RADIL",
+            "RAF1",
+            "RALGAPA2",
+            "RAP1GDS1",
+            "RAP2C",
+            "RAPGEF6",
+            "RASGEF1A",
+            "RDH10",
+            "REEP5",
+            "REEP6",
+            "RGL1",
+            "RGL3",
+            "RHBDD3",
+            "RHOF",
+            "RHOG",
+            "RIN1",
+            "RNF213",
+            "RNH1",
+            "RPN1",
+            "RRBP1",
+            "RRP12",
+            "RTN4",
+            "S100A10",
+            "S100A7A",
+            "SCAMP4",
+            "SCARB1",
+            "SCCPDH",
+            "SCD",
+            "SEC62",
+            "SELENOT",
+            "SGPL1",
+            "SLC12A2",
+            "SLC12A7",
+            "SLC16A1",
+            "SLC16A4",
+            "SLC1A4",
+            "SLC22A3",
+            "SLC25A31",
+            "SLC27A2",
+            "SLC27A4",
+            "SLC2A1",
+            "SLC30A1",
+            "SLC30A5",
+            "SLC30A6",
+            "SLC35B2",
+            "SLC35E1",
+            "SLC38A2",
+            "SLC39A7",
+            "SLC3A2",
+            "SLC46A1",
+            "SLC7A11",
+            "SLC7A2",
+            "SOAT1",
+            "SPCS2",
+            "SPINT2",
+            "SQOR",
+            "ST18",
+            "STAT3",
+            "STEAP2",
+            "STIM1",
+            "STOM",
+            "STOML2",
+            "STRA6",
+            "STT3A",
+            "SURF4",
+            "SYMPK",
+            "SYTL4",
+            "TAP1",
+            "TAP2",
+            "TARBP1",
+            "TBC1D5",
+            "TBRG4",
+            "TCEANC2",
+            "TFB2M",
+            "TFRC",
+            "THADA",
+            "THEM6",
+            "TKFC",
+            "TM9SF3",
+            "TM9SF4",
+            "TMED10",
+            "TMEM184C",
+            "TMEM214",
+            "TMEM41A",
+            "TMEM41B",
+            "TMEM43",
+            "TMTC2",
+            "TMTC3",
+            "TMX2",
+            "TNPO1",
+            "TNPO3",
+            "TRIM32",
+            "TRIM59",
+            "TROVE2",
+            "TTI2",
+            "UBAP1",
+            "UBB",
+            "UBE2G2",
+            "UBE3C",
+            "UFL1",
+            "UGDH",
+            "UNC93B1",
+            "USP26",
+            "UTP20",
+            "VAC14",
+            "VAMP3",
+            "VDAC1",
+            "VDAC2",
+            "VMP1",
+            "VPS13C",
+            "VRK2",
+            "VSIR",
+            "XPO1",
+            "XPO5",
+            "XPO7",
+            "YIF1A",
+            "YIPF5",
+            "ZCWPW1",
+            "ZDHHC13",
+            "ZNF783",
+            "ZW10"
+          ]
+        },
+        "organism": "hsapiens",
+        "all_results": false,
+        "ordered": false,
+        "no_iea": false,
+        "sources": [
+          "GO:MF",
+          "GO:CC",
+          "GO:BP",
+          "REAC"
+        ],
+        "combined": false,
+        "aresolve": {},
+        "numeric_ns": "ENTREZGENE_ACC",
+        "domain_scope": "custom",
+        "measure_underrepresentation": false,
+        "significance_threshold_method": "g_SCS",
+        "user_threshold": 0.05,
+        "no_evidences": true,
+        "highlight": null
+      },
+      "result_metadata": {
+        "GO:MF": {
+          "domain_size": 20208,
+          "number_of_terms": 10123,
+          "threshold": 1e-06
+        },
+        "GO:CC": {
+          "domain_size": 22155,
+          "number_of_terms": 4069,
+          "threshold": 1e-06
+        },
+        "GO:BP": {
+          "domain_size": 20972,
+          "number_of_terms": 24546,
+          "threshold": 1e-06
+        },
+        "REAC": {
+          "domain_size": 11056,
+          "number_of_terms": 2849,
+          "threshold": 1e-06
+        }
+      },
+      "genes_metadata": {
+        "failed": [
+          "C16orf58",
+          "EPRS",
+          "IARS",
+          "KIAA0368",
+          "LOC102724985",
+          "TROVE2"
+        ],
+        "ambiguous": {
+          "CLN3": [
+            {
+              "gene_id": "ENSG00000261832",
+              "description": "novel protein",
+              "number_of_go_annotations": 18
+            },
+            {
+              "gene_id": "ENSG00000188603",
+              "description": "CLN3 lysosomal/endosomal transmembrane protein, battenin [Source:HGNC Symbol;Acc:HGNC:2074]",
+              "number_of_go_annotations": 407
+            }
+          ],
+          "GPR89A": [
+            {
+              "gene_id": "ENSG00000188092",
+              "description": "G protein-coupled receptor 89B [Source:HGNC Symbol;Acc:HGNC:13840]",
+              "number_of_go_annotations": 83
+            },
+            {
+              "gene_id": "ENSG00000117262",
+              "description": "G protein-coupled receptor 89A [Source:HGNC Symbol;Acc:HGNC:31984]",
+              "number_of_go_annotations": 112
+            }
+          ],
+          "LOC102724334": [
+            {
+              "gene_id": "ENSG00000274559",
+              "description": "novel histone H2B family protein",
+              "number_of_go_annotations": 0
+            },
+            {
+              "gene_id": "ENSG00000234289",
+              "description": "H2B clustered histone 12 like [Source:HGNC Symbol;Acc:HGNC:4762]",
+              "number_of_go_annotations": 70
+            }
+          ]
+        },
+        "duplicates": [],
+        "query": {
+          "query_1": {
+            "mapping": {
+              "ABCB6": [
+                "ENSG00000115657"
+              ],
+              "ABCC1": [
+                "ENSG00000103222"
+              ],
+              "ABCC2": [
+                "ENSG00000023839"
+              ],
+              "ABCC3": [
+                "ENSG00000108846"
+              ],
+              "ABCC4": [
+                "ENSG00000125257"
+              ],
+              "ABCD3": [
+                "ENSG00000117528"
+              ],
+              "ABHD12": [
+                "ENSG00000100997"
+              ],
+              "ABHD16A": [
+                "ENSG00000204427"
+              ],
+              "ACBD5": [
+                "ENSG00000107897"
+              ],
+              "ACSL3": [
+                "ENSG00000123983"
+              ],
+              "AFDN": [
+                "ENSG00000130396"
+              ],
+              "AGTRAP": [
+                "ENSG00000177674"
+              ],
+              "ALDH3A2": [
+                "ENSG00000072210"
+              ],
+              "ALDH3B1": [
+                "ENSG00000006534"
+              ],
+              "ALG6": [
+                "ENSG00000088035"
+              ],
+              "ANKRD28": [
+                "ENSG00000206560"
+              ],
+              "ANXA1": [
+                "ENSG00000135046"
+              ],
+              "ARAF": [
+                "ENSG00000078061"
+              ],
+              "ARF3": [
+                "ENSG00000134287"
+              ],
+              "ARFGAP1": [
+                "ENSG00000101199"
+              ],
+              "ARFGEF1": [
+                "ENSG00000066777"
+              ],
+              "ARFGEF2": [
+                "ENSG00000124198"
+              ],
+              "ARFIP2": [
+                "ENSG00000132254"
+              ],
+              "ARL6IP5": [
+                "ENSG00000144746"
+              ],
+              "ATM": [
+                "ENSG00000149311"
+              ],
+              "ATP13A1": [
+                "ENSG00000105726"
+              ],
+              "ATP1B1": [
+                "ENSG00000143153"
+              ],
+              "ATP5F1A": [
+                "ENSG00000152234"
+              ],
+              "ATP5F1B": [
+                "ENSG00000110955"
+              ],
+              "ATP5MF": [
+                "ENSG00000241468"
+              ],
+              "ATP6V0A1": [
+                "ENSG00000033627"
+              ],
+              "ATP6V1H": [
+                "ENSG00000047249"
+              ],
+              "ATR": [
+                "ENSG00000175054"
+              ],
+              "AUP1": [
+                "ENSG00000115307"
+              ],
+              "BASP1": [
+                "ENSG00000176788"
+              ],
+              "BAX": [
+                "ENSG00000087088"
+              ],
+              "BCAM": [
+                "ENSG00000187244"
+              ],
+              "BRI3BP": [
+                "ENSG00000184992"
+              ],
+              "BZW2": [
+                "ENSG00000136261"
+              ],
+              "C12orf57": [
+                "ENSG00000111678"
+              ],
+              "CA12": [
+                "ENSG00000074410"
+              ],
+              "CAND1": [
+                "ENSG00000111530"
+              ],
+              "CAV1": [
+                "ENSG00000105974"
+              ],
+              "CD44": [
+                "ENSG00000026508"
+              ],
+              "CD63": [
+                "ENSG00000135404"
+              ],
+              "CERS2": [
+                "ENSG00000143418"
+              ],
+              "CFAP47": [
+                "ENSG00000165164"
+              ],
+              "CHCHD2": [
+                "ENSG00000106153"
+              ],
+              "CISD2": [
+                "ENSG00000145354"
+              ],
+              "CKAP5": [
+                "ENSG00000175216"
+              ],
+              "CLASP2": [
+                "ENSG00000163539"
+              ],
+              "CLCC1": [
+                "ENSG00000121940"
+              ],
+              "CLDN2": [
+                "ENSG00000165376"
+              ],
+              "CLPTM1": [
+                "ENSG00000104853"
+              ],
+              "CLPTM1L": [
+                "ENSG00000049656"
+              ],
+              "CNEP1R1": [
+                "ENSG00000205423"
+              ],
+              "COG1": [
+                "ENSG00000166685"
+              ],
+              "COG2": [
+                "ENSG00000135775"
+              ],
+              "COG3": [
+                "ENSG00000136152"
+              ],
+              "COG4": [
+                "ENSG00000103051"
+              ],
+              "COG5": [
+                "ENSG00000164597"
+              ],
+              "COG6": [
+                "ENSG00000133103"
+              ],
+              "COG7": [
+                "ENSG00000168434"
+              ],
+              "COG8": [
+                "ENSG00000213380"
+              ],
+              "CPT1A": [
+                "ENSG00000110090"
+              ],
+              "CSE1L": [
+                "ENSG00000124207"
+              ],
+              "CTDNEP1": [
+                "ENSG00000175826"
+              ],
+              "CUL4B": [
+                "ENSG00000158290"
+              ],
+              "CYB5B": [
+                "ENSG00000103018"
+              ],
+              "CYP24A1": [
+                "ENSG00000019186"
+              ],
+              "CYP2S1": [
+                "ENSG00000167600"
+              ],
+              "CYP4F2": [
+                "ENSG00000186115"
+              ],
+              "CYSTM1": [
+                "ENSG00000120306"
+              ],
+              "DAD1": [
+                "ENSG00000129562"
+              ],
+              "DERL2": [
+                "ENSG00000072849"
+              ],
+              "DHCR24": [
+                "ENSG00000116133"
+              ],
+              "DHCR7": [
+                "ENSG00000172893"
+              ],
+              "DHRS3": [
+                "ENSG00000162496"
+              ],
+              "DNAAF5": [
+                "ENSG00000164818"
+              ],
+              "DOCK5": [
+                "ENSG00000147459"
+              ],
+              "DPY19L1": [
+                "ENSG00000173852"
+              ],
+              "DUSP23": [
+                "ENSG00000158716"
+              ],
+              "DYNC1LI2": [
+                "ENSG00000135720"
+              ],
+              "EGFR": [
+                "ENSG00000146648"
+              ],
+              "EIF5": [
+                "ENSG00000100664"
+              ],
+              "ENDOD1": [
+                "ENSG00000149218"
+              ],
+              "EPHX1": [
+                "ENSG00000143819"
+              ],
+              "ERGIC1": [
+                "ENSG00000113719"
+              ],
+              "ERGIC2": [
+                "ENSG00000087502"
+              ],
+              "ERLIN2": [
+                "ENSG00000147475"
+              ],
+              "ERMP1": [
+                "ENSG00000099219"
+              ],
+              "EXOC8": [
+                "ENSG00000116903"
+              ],
+              "FADS2": [
+                "ENSG00000134824"
+              ],
+              "FAF2": [
+                "ENSG00000113194"
+              ],
+              "FAM8A1": [
+                "ENSG00000137414"
+              ],
+              "FAR1": [
+                "ENSG00000197601"
+              ],
+              "FLOT1": [
+                "ENSG00000137312"
+              ],
+              "FLVCR1": [
+                "ENSG00000162769"
+              ],
+              "GALC": [
+                "ENSG00000054983"
+              ],
+              "GALNT1": [
+                "ENSG00000141429"
+              ],
+              "GAPDH": [
+                "ENSG00000111640"
+              ],
+              "GBF1": [
+                "ENSG00000107862"
+              ],
+              "GCN1": [
+                "ENSG00000089154"
+              ],
+              "GCNT3": [
+                "ENSG00000140297"
+              ],
+              "GGCX": [
+                "ENSG00000115486"
+              ],
+              "GOLGA7": [
+                "ENSG00000147533"
+              ],
+              "GPAA1": [
+                "ENSG00000197858"
+              ],
+              "GPD2": [
+                "ENSG00000115159"
+              ],
+              "HEATR5A": [
+                "ENSG00000129493"
+              ],
+              "HKDC1": [
+                "ENSG00000156510"
+              ],
+              "HM13": [
+                "ENSG00000101294"
+              ],
+              "IMMT": [
+                "ENSG00000132305"
+              ],
+              "INCA1": [
+                "ENSG00000196388"
+              ],
+              "INF2": [
+                "ENSG00000203485"
+              ],
+              "IPO4": [
+                "ENSG00000196497"
+              ],
+              "IPO7": [
+                "ENSG00000205339"
+              ],
+              "ITGB1": [
+                "ENSG00000150093"
+              ],
+              "ITGB4": [
+                "ENSG00000132470"
+              ],
+              "KCTD9": [
+                "ENSG00000104756"
+              ],
+              "KPNB1": [
+                "ENSG00000108424"
+              ],
+              "LETM1": [
+                "ENSG00000168924"
+              ],
+              "LMAN1": [
+                "ENSG00000074695"
+              ],
+              "LMF1": [
+                "ENSG00000103227"
+              ],
+              "LMF2": [
+                "ENSG00000100258"
+              ],
+              "LNPK": [
+                "ENSG00000144320"
+              ],
+              "LPCAT4": [
+                "ENSG00000176454"
+              ],
+              "LPGAT1": [
+                "ENSG00000123684"
+              ],
+              "LRPPRC": [
+                "ENSG00000138095"
+              ],
+              "MAP4K4": [
+                "ENSG00000071054"
+              ],
+              "MAVS": [
+                "ENSG00000088888"
+              ],
+              "MBOAT7": [
+                "ENSG00000125505"
+              ],
+              "MGST2": [
+                "ENSG00000085871"
+              ],
+              "MISP": [
+                "ENSG00000099812"
+              ],
+              "MLST8": [
+                "ENSG00000167965"
+              ],
+              "MMGT1": [
+                "ENSG00000169446"
+              ],
+              "MON2": [
+                "ENSG00000061987"
+              ],
+              "MPDU1": [
+                "ENSG00000129255"
+              ],
+              "MROH1": [
+                "ENSG00000179832"
+              ],
+              "MTDH": [
+                "ENSG00000147649"
+              ],
+              "MTOR": [
+                "ENSG00000198793"
+              ],
+              "MYADM": [
+                "ENSG00000179820"
+              ],
+              "MYOF": [
+                "ENSG00000138119"
+              ],
+              "MYOG": [
+                "ENSG00000122180"
+              ],
+              "NCEH1": [
+                "ENSG00000144959"
+              ],
+              "NDUFS1": [
+                "ENSG00000023228"
+              ],
+              "NME2": [
+                "ENSG00000243678"
+              ],
+              "NOMO2": [
+                "ENSG00000185164"
+              ],
+              "ORMDL3": [
+                "ENSG00000172057"
+              ],
+              "PEX11B": [
+                "ENSG00000131779"
+              ],
+              "PFKP": [
+                "ENSG00000067057"
+              ],
+              "PHB": [
+                "ENSG00000167085"
+              ],
+              "PHB2": [
+                "ENSG00000215021"
+              ],
+              "PIGG": [
+                "ENSG00000174227"
+              ],
+              "PIGK": [
+                "ENSG00000142892"
+              ],
+              "PIGS": [
+                "ENSG00000087111"
+              ],
+              "PIGT": [
+                "ENSG00000124155"
+              ],
+              "PLIN3": [
+                "ENSG00000105355"
+              ],
+              "PON3": [
+                "ENSG00000105852"
+              ],
+              "POP1": [
+                "ENSG00000104356"
+              ],
+              "POR": [
+                "ENSG00000127948"
+              ],
+              "PPP6R1": [
+                "ENSG00000105063"
+              ],
+              "PRAF2": [
+                "ENSG00000243279"
+              ],
+              "PRKDC": [
+                "ENSG00000253729"
+              ],
+              "PTDSS1": [
+                "ENSG00000156471"
+              ],
+              "PTGES": [
+                "ENSG00000148344"
+              ],
+              "PTRH2": [
+                "ENSG00000141378"
+              ],
+              "PVR": [
+                "ENSG00000073008"
+              ],
+              "RAB1B": [
+                "ENSG00000174903"
+              ],
+              "RAB30": [
+                "ENSG00000137502"
+              ],
+              "RABEP2": [
+                "ENSG00000177548"
+              ],
+              "RAC2": [
+                "ENSG00000128340"
+              ],
+              "RADIL": [
+                "ENSG00000157927"
+              ],
+              "RAF1": [
+                "ENSG00000132155"
+              ],
+              "RALGAPA2": [
+                "ENSG00000188559"
+              ],
+              "RAP1GDS1": [
+                "ENSG00000138698"
+              ],
+              "RAP2C": [
+                "ENSG00000123728"
+              ],
+              "RAPGEF6": [
+                "ENSG00000158987"
+              ],
+              "RASGEF1A": [
+                "ENSG00000198915"
+              ],
+              "RDH10": [
+                "ENSG00000121039"
+              ],
+              "REEP5": [
+                "ENSG00000129625"
+              ],
+              "REEP6": [
+                "ENSG00000115255"
+              ],
+              "RGL1": [
+                "ENSG00000143344"
+              ],
+              "RGL3": [
+                "ENSG00000205517"
+              ],
+              "RHBDD3": [
+                "ENSG00000100263"
+              ],
+              "RHOF": [
+                "ENSG00000139725"
+              ],
+              "RHOG": [
+                "ENSG00000177105"
+              ],
+              "RIN1": [
+                "ENSG00000174791"
+              ],
+              "RNF213": [
+                "ENSG00000173821"
+              ],
+              "RNH1": [
+                "ENSG00000023191"
+              ],
+              "RPN1": [
+                "ENSG00000163902"
+              ],
+              "RRBP1": [
+                "ENSG00000125844"
+              ],
+              "RRP12": [
+                "ENSG00000052749"
+              ],
+              "RTN4": [
+                "ENSG00000115310"
+              ],
+              "S100A10": [
+                "ENSG00000197747"
+              ],
+              "S100A7A": [
+                "ENSG00000184330"
+              ],
+              "SCAMP4": [
+                "ENSG00000227500"
+              ],
+              "SCARB1": [
+                "ENSG00000073060"
+              ],
+              "SCCPDH": [
+                "ENSG00000143653"
+              ],
+              "SCD": [
+                "ENSG00000099194"
+              ],
+              "SEC62": [
+                "ENSG00000008952"
+              ],
+              "SELENOT": [
+                "ENSG00000198843"
+              ],
+              "SGPL1": [
+                "ENSG00000166224"
+              ],
+              "SLC12A2": [
+                "ENSG00000064651"
+              ],
+              "SLC12A7": [
+                "ENSG00000113504"
+              ],
+              "SLC16A1": [
+                "ENSG00000155380"
+              ],
+              "SLC16A4": [
+                "ENSG00000168679"
+              ],
+              "SLC1A4": [
+                "ENSG00000115902"
+              ],
+              "SLC22A3": [
+                "ENSG00000146477"
+              ],
+              "SLC25A31": [
+                "ENSG00000151475"
+              ],
+              "SLC27A2": [
+                "ENSG00000140284"
+              ],
+              "SLC27A4": [
+                "ENSG00000167114"
+              ],
+              "SLC2A1": [
+                "ENSG00000117394"
+              ],
+              "SLC30A1": [
+                "ENSG00000170385"
+              ],
+              "SLC30A5": [
+                "ENSG00000145740"
+              ],
+              "SLC30A6": [
+                "ENSG00000152683"
+              ],
+              "SLC35B2": [
+                "ENSG00000157593"
+              ],
+              "SLC35E1": [
+                "ENSG00000127526"
+              ],
+              "SLC38A2": [
+                "ENSG00000134294"
+              ],
+              "SLC39A7": [
+                "ENSG00000112473"
+              ],
+              "SLC3A2": [
+                "ENSG00000168003"
+              ],
+              "SLC46A1": [
+                "ENSG00000076351"
+              ],
+              "SLC7A11": [
+                "ENSG00000151012"
+              ],
+              "SLC7A2": [
+                "ENSG00000003989"
+              ],
+              "SOAT1": [
+                "ENSG00000057252"
+              ],
+              "SPCS2": [
+                "ENSG00000118363"
+              ],
+              "SPINT2": [
+                "ENSG00000167642"
+              ],
+              "SQOR": [
+                "ENSG00000137767"
+              ],
+              "ST18": [
+                "ENSG00000147488"
+              ],
+              "STAT3": [
+                "ENSG00000168610"
+              ],
+              "STEAP2": [
+                "ENSG00000157214"
+              ],
+              "STIM1": [
+                "ENSG00000167323"
+              ],
+              "STOM": [
+                "ENSG00000148175"
+              ],
+              "STOML2": [
+                "ENSG00000165283"
+              ],
+              "STRA6": [
+                "ENSG00000137868"
+              ],
+              "STT3A": [
+                "ENSG00000134910"
+              ],
+              "SURF4": [
+                "ENSG00000148248"
+              ],
+              "SYMPK": [
+                "ENSG00000125755"
+              ],
+              "SYTL4": [
+                "ENSG00000102362"
+              ],
+              "TAP1": [
+                "ENSG00000168394"
+              ],
+              "TAP2": [
+                "ENSG00000204267"
+              ],
+              "TARBP1": [
+                "ENSG00000059588"
+              ],
+              "TBC1D5": [
+                "ENSG00000131374"
+              ],
+              "TBRG4": [
+                "ENSG00000136270"
+              ],
+              "TCEANC2": [
+                "ENSG00000116205"
+              ],
+              "TFB2M": [
+                "ENSG00000162851"
+              ],
+              "TFRC": [
+                "ENSG00000072274"
+              ],
+              "THADA": [
+                "ENSG00000115970"
+              ],
+              "THEM6": [
+                "ENSG00000130193"
+              ],
+              "TKFC": [
+                "ENSG00000149476"
+              ],
+              "TM9SF3": [
+                "ENSG00000077147"
+              ],
+              "TM9SF4": [
+                "ENSG00000101337"
+              ],
+              "TMED10": [
+                "ENSG00000170348"
+              ],
+              "TMEM184C": [
+                "ENSG00000164168"
+              ],
+              "TMEM214": [
+                "ENSG00000119777"
+              ],
+              "TMEM41A": [
+                "ENSG00000163900"
+              ],
+              "TMEM41B": [
+                "ENSG00000166471"
+              ],
+              "TMEM43": [
+                "ENSG00000170876"
+              ],
+              "TMTC2": [
+                "ENSG00000179104"
+              ],
+              "TMTC3": [
+                "ENSG00000139324"
+              ],
+              "TMX2": [
+                "ENSG00000213593"
+              ],
+              "TNPO1": [
+                "ENSG00000083312"
+              ],
+              "TNPO3": [
+                "ENSG00000064419"
+              ],
+              "TRIM32": [
+                "ENSG00000119401"
+              ],
+              "TRIM59": [
+                "ENSG00000213186"
+              ],
+              "TTI2": [
+                "ENSG00000129696"
+              ],
+              "UBAP1": [
+                "ENSG00000165006"
+              ],
+              "UBB": [
+                "ENSG00000170315"
+              ],
+              "UBE2G2": [
+                "ENSG00000184787"
+              ],
+              "UBE3C": [
+                "ENSG00000009335"
+              ],
+              "UFL1": [
+                "ENSG00000014123"
+              ],
+              "UGDH": [
+                "ENSG00000109814"
+              ],
+              "UNC93B1": [
+                "ENSG00000110057"
+              ],
+              "USP26": [
+                "ENSG00000134588"
+              ],
+              "UTP20": [
+                "ENSG00000120800"
+              ],
+              "VAC14": [
+                "ENSG00000103043"
+              ],
+              "VAMP3": [
+                "ENSG00000049245"
+              ],
+              "VDAC1": [
+                "ENSG00000213585"
+              ],
+              "VDAC2": [
+                "ENSG00000165637"
+              ],
+              "VMP1": [
+                "ENSG00000062716"
+              ],
+              "VPS13C": [
+                "ENSG00000129003"
+              ],
+              "VRK2": [
+                "ENSG00000028116"
+              ],
+              "VSIR": [
+                "ENSG00000107738"
+              ],
+              "XPO1": [
+                "ENSG00000082898"
+              ],
+              "XPO5": [
+                "ENSG00000124571"
+              ],
+              "XPO7": [
+                "ENSG00000130227"
+              ],
+              "YIF1A": [
+                "ENSG00000174851"
+              ],
+              "YIPF5": [
+                "ENSG00000145817"
+              ],
+              "ZCWPW1": [
+                "ENSG00000078487"
+              ],
+              "ZDHHC13": [
+                "ENSG00000177054"
+              ],
+              "ZNF783": [
+                "ENSG00000204946"
+              ],
+              "ZW10": [
+                "ENSG00000086827"
+              ]
+            },
+            "ensgs": [
+              "ENSG00000115657",
+              "ENSG00000103222",
+              "ENSG00000023839",
+              "ENSG00000108846",
+              "ENSG00000125257",
+              "ENSG00000117528",
+              "ENSG00000100997",
+              "ENSG00000204427",
+              "ENSG00000107897",
+              "ENSG00000123983",
+              "ENSG00000130396",
+              "ENSG00000177674",
+              "ENSG00000072210",
+              "ENSG00000006534",
+              "ENSG00000088035",
+              "ENSG00000206560",
+              "ENSG00000135046",
+              "ENSG00000078061",
+              "ENSG00000134287",
+              "ENSG00000101199",
+              "ENSG00000066777",
+              "ENSG00000124198",
+              "ENSG00000132254",
+              "ENSG00000144746",
+              "ENSG00000149311",
+              "ENSG00000105726",
+              "ENSG00000143153",
+              "ENSG00000152234",
+              "ENSG00000110955",
+              "ENSG00000241468",
+              "ENSG00000033627",
+              "ENSG00000047249",
+              "ENSG00000175054",
+              "ENSG00000115307",
+              "ENSG00000176788",
+              "ENSG00000087088",
+              "ENSG00000187244",
+              "ENSG00000184992",
+              "ENSG00000136261",
+              "ENSG00000111678",
+              "ENSG00000074410",
+              "ENSG00000111530",
+              "ENSG00000105974",
+              "ENSG00000026508",
+              "ENSG00000135404",
+              "ENSG00000143418",
+              "ENSG00000165164",
+              "ENSG00000106153",
+              "ENSG00000145354",
+              "ENSG00000175216",
+              "ENSG00000163539",
+              "ENSG00000121940",
+              "ENSG00000165376",
+              "ENSG00000104853",
+              "ENSG00000049656",
+              "ENSG00000205423",
+              "ENSG00000166685",
+              "ENSG00000135775",
+              "ENSG00000136152",
+              "ENSG00000103051",
+              "ENSG00000164597",
+              "ENSG00000133103",
+              "ENSG00000168434",
+              "ENSG00000213380",
+              "ENSG00000110090",
+              "ENSG00000124207",
+              "ENSG00000175826",
+              "ENSG00000158290",
+              "ENSG00000103018",
+              "ENSG00000019186",
+              "ENSG00000167600",
+              "ENSG00000186115",
+              "ENSG00000120306",
+              "ENSG00000129562",
+              "ENSG00000072849",
+              "ENSG00000116133",
+              "ENSG00000172893",
+              "ENSG00000162496",
+              "ENSG00000164818",
+              "ENSG00000147459",
+              "ENSG00000173852",
+              "ENSG00000158716",
+              "ENSG00000135720",
+              "ENSG00000146648",
+              "ENSG00000100664",
+              "ENSG00000149218",
+              "ENSG00000143819",
+              "ENSG00000113719",
+              "ENSG00000087502",
+              "ENSG00000147475",
+              "ENSG00000099219",
+              "ENSG00000116903",
+              "ENSG00000134824",
+              "ENSG00000113194",
+              "ENSG00000137414",
+              "ENSG00000197601",
+              "ENSG00000137312",
+              "ENSG00000162769",
+              "ENSG00000054983",
+              "ENSG00000141429",
+              "ENSG00000111640",
+              "ENSG00000107862",
+              "ENSG00000089154",
+              "ENSG00000140297",
+              "ENSG00000115486",
+              "ENSG00000147533",
+              "ENSG00000197858",
+              "ENSG00000115159",
+              "ENSG00000129493",
+              "ENSG00000156510",
+              "ENSG00000101294",
+              "ENSG00000132305",
+              "ENSG00000196388",
+              "ENSG00000203485",
+              "ENSG00000196497",
+              "ENSG00000205339",
+              "ENSG00000150093",
+              "ENSG00000132470",
+              "ENSG00000104756",
+              "ENSG00000108424",
+              "ENSG00000168924",
+              "ENSG00000074695",
+              "ENSG00000103227",
+              "ENSG00000100258",
+              "ENSG00000144320",
+              "ENSG00000176454",
+              "ENSG00000123684",
+              "ENSG00000138095",
+              "ENSG00000071054",
+              "ENSG00000088888",
+              "ENSG00000125505",
+              "ENSG00000085871",
+              "ENSG00000099812",
+              "ENSG00000167965",
+              "ENSG00000169446",
+              "ENSG00000061987",
+              "ENSG00000129255",
+              "ENSG00000179832",
+              "ENSG00000147649",
+              "ENSG00000198793",
+              "ENSG00000179820",
+              "ENSG00000138119",
+              "ENSG00000122180",
+              "ENSG00000144959",
+              "ENSG00000023228",
+              "ENSG00000243678",
+              "ENSG00000185164",
+              "ENSG00000172057",
+              "ENSG00000131779",
+              "ENSG00000067057",
+              "ENSG00000167085",
+              "ENSG00000215021",
+              "ENSG00000174227",
+              "ENSG00000142892",
+              "ENSG00000087111",
+              "ENSG00000124155",
+              "ENSG00000105355",
+              "ENSG00000105852",
+              "ENSG00000104356",
+              "ENSG00000127948",
+              "ENSG00000105063",
+              "ENSG00000243279",
+              "ENSG00000253729",
+              "ENSG00000156471",
+              "ENSG00000148344",
+              "ENSG00000141378",
+              "ENSG00000073008",
+              "ENSG00000174903",
+              "ENSG00000137502",
+              "ENSG00000177548",
+              "ENSG00000128340",
+              "ENSG00000157927",
+              "ENSG00000132155",
+              "ENSG00000188559",
+              "ENSG00000138698",
+              "ENSG00000123728",
+              "ENSG00000158987",
+              "ENSG00000198915",
+              "ENSG00000121039",
+              "ENSG00000129625",
+              "ENSG00000115255",
+              "ENSG00000143344",
+              "ENSG00000205517",
+              "ENSG00000100263",
+              "ENSG00000139725",
+              "ENSG00000177105",
+              "ENSG00000174791",
+              "ENSG00000173821",
+              "ENSG00000023191",
+              "ENSG00000163902",
+              "ENSG00000125844",
+              "ENSG00000052749",
+              "ENSG00000115310",
+              "ENSG00000197747",
+              "ENSG00000184330",
+              "ENSG00000227500",
+              "ENSG00000073060",
+              "ENSG00000143653",
+              "ENSG00000099194",
+              "ENSG00000008952",
+              "ENSG00000198843",
+              "ENSG00000166224",
+              "ENSG00000064651",
+              "ENSG00000113504",
+              "ENSG00000155380",
+              "ENSG00000168679",
+              "ENSG00000115902",
+              "ENSG00000146477",
+              "ENSG00000151475",
+              "ENSG00000140284",
+              "ENSG00000167114",
+              "ENSG00000117394",
+              "ENSG00000170385",
+              "ENSG00000145740",
+              "ENSG00000152683",
+              "ENSG00000157593",
+              "ENSG00000127526",
+              "ENSG00000134294",
+              "ENSG00000112473",
+              "ENSG00000168003",
+              "ENSG00000076351",
+              "ENSG00000151012",
+              "ENSG00000003989",
+              "ENSG00000057252",
+              "ENSG00000118363",
+              "ENSG00000167642",
+              "ENSG00000137767",
+              "ENSG00000147488",
+              "ENSG00000168610",
+              "ENSG00000157214",
+              "ENSG00000167323",
+              "ENSG00000148175",
+              "ENSG00000165283",
+              "ENSG00000137868",
+              "ENSG00000134910",
+              "ENSG00000148248",
+              "ENSG00000125755",
+              "ENSG00000102362",
+              "ENSG00000168394",
+              "ENSG00000204267",
+              "ENSG00000059588",
+              "ENSG00000131374",
+              "ENSG00000136270",
+              "ENSG00000116205",
+              "ENSG00000162851",
+              "ENSG00000072274",
+              "ENSG00000115970",
+              "ENSG00000130193",
+              "ENSG00000149476",
+              "ENSG00000077147",
+              "ENSG00000101337",
+              "ENSG00000170348",
+              "ENSG00000164168",
+              "ENSG00000119777",
+              "ENSG00000163900",
+              "ENSG00000166471",
+              "ENSG00000170876",
+              "ENSG00000179104",
+              "ENSG00000139324",
+              "ENSG00000213593",
+              "ENSG00000083312",
+              "ENSG00000064419",
+              "ENSG00000119401",
+              "ENSG00000213186",
+              "ENSG00000129696",
+              "ENSG00000165006",
+              "ENSG00000170315",
+              "ENSG00000184787",
+              "ENSG00000009335",
+              "ENSG00000014123",
+              "ENSG00000109814",
+              "ENSG00000110057",
+              "ENSG00000134588",
+              "ENSG00000120800",
+              "ENSG00000103043",
+              "ENSG00000049245",
+              "ENSG00000213585",
+              "ENSG00000165637",
+              "ENSG00000062716",
+              "ENSG00000129003",
+              "ENSG00000028116",
+              "ENSG00000107738",
+              "ENSG00000082898",
+              "ENSG00000124571",
+              "ENSG00000130227",
+              "ENSG00000174851",
+              "ENSG00000145817",
+              "ENSG00000078487",
+              "ENSG00000177054",
+              "ENSG00000204946",
+              "ENSG00000086827"
+            ]
+          }
+        }
+      },
+      "timestamp": "2026-12-11T08:16:56.518494+00:00",
+      "version": "e114_eg62_p19_9dc92ac8"
+    }
+  }
+}
