@@ -1,0 +1,1813 @@
+PXD accession or keyword Log in Register
+ PXD015485
+Files of PXD015485 — Protein-Protein Interactions Maps of the KRAS Pathway in HEK293 and A549 cells
+1,766 files · 239 GB · EXPERIMENTAL DESIGN (1), OTHER (589), PEAK (588), RAW (294), RESULT (294)
+This service is part of the ELIXIR infrastructure
+PRIDE database is an ELIXIR Core Data Resource Learn more ›
+Services
+Data resources and tools
+Data submission
+Support and feedback
+Licensing
+Research
+Publications
+Research groups
+Postdocs and PhDs
+Training
+Live training
+On-demand training
+Support for trainers
+Industry
+Members Area
+Contact Industry team
+About EMBL-EBI
+Contact us
+Events
+Jobs
+News
+People and groups
+Intranet >
+EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, UK. +44 (0)1223 49 44 44
+Copyright © EMBL 2026 | EMBL-EBI is part of the European Molecular Biology Laboratory | Terms of use
+Holiday notice: PRIDE will not be accepting new submissions after 18-December-2026. Responses to support emails and helpdesk tickets will be
+delayed until the beginning of January 2027. Browsing public and private datasets won't be affected.
+Collapse
+Home Archive Proteins USI Tools Help About
+1,766 shown Copy URLs Export TSV FTP folder Globus
+140919_NMooney_Jackson_Rap1B_GDP_1.raw  RAW 545 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_1.raw_20190722_Byonic(1).pride.mgf.gz  PEAK 31.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_1.raw_20190722_Byonic(1).pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_1.raw_20190722_Byonic1.mgf  PEAK 36.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_1.raw_20190722_Byonic1.mzid.gz  RESULT 32.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_1.raw_20190722_Byonic1.xlsx  OTHER 393 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw  RAW 603 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw_20190722_Byonic.mgf  PEAK 29.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw_20190722_Byonic.mzid.gz  RESULT 33.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw_20190722_Byonic.pride.mgf.gz  PEAK 24.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_2.raw_20190722_Byonic.xlsx  OTHER 366 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw  RAW 605 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw_20190722_Byonic.mgf  PEAK 42.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw_20190722_Byonic.mzid.gz  RESULT 40.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw_20190722_Byonic.pride.mgf.gz  PEAK 36.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_3.raw_20190722_Byonic.xlsx  OTHER 511 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw  RAW 572 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw_20190722_Byonic.mgf  PEAK 40.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw_20190722_Byonic.mzid.gz  RESULT 43.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw_20190722_Byonic.pride.mgf.gz  PEAK 34.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_4.raw_20190722_Byonic.xlsx  OTHER 452 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw  RAW 593 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw_20190722_Byonic.mgf  PEAK 36.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw_20190722_Byonic.mzid.gz  RESULT 41.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw_20190722_Byonic.pride.mgf.gz  PEAK 31.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_5.raw_20190722_Byonic.xlsx  OTHER 360 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw  RAW 514 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw_20190722_Byonic.mgf  PEAK 32.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw_20190722_Byonic.mzid.gz  RESULT 36.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw_20190722_Byonic.pride.mgf.gz  PEAK 27.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_6.raw_20190722_Byonic.xlsx  OTHER 360 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw  RAW 526 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw_20190722_Byonic.mgf  PEAK 22.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw_20190722_Byonic.mzid.gz  RESULT 26.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw_20190722_Byonic.pride.mgf.gz  PEAK 19.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw_20190722_Byonic.pride.mztab.gz  OTHER 1001 KB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_7.raw_20190722_Byonic.xlsx  OTHER 242 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw  RAW 497 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw_20190722_Byonic.mgf  PEAK 29.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw_20190722_Byonic.mzid.gz  RESULT 29.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw_20190722_Byonic.pride.mgf.gz  PEAK 24.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw_20190722_Byonic.pride.mztab.gz  OTHER 884 KB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GDP_8.raw_20190722_Byonic.xlsx  OTHER 230 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw  RAW 478 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw_20190722_Byonic.mgf  PEAK 36.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw_20190722_Byonic.mzid.gz  RESULT 36.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw_20190722_Byonic.pride.mgf.gz  PEAK 31.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_1.raw_20190722_Byonic.xlsx  OTHER 357 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw  RAW 495 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw_20190722_Byonic.mgf  PEAK 30.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw_20190722_Byonic.mzid.gz  RESULT 39.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw_20190722_Byonic.pride.mgf.gz  PEAK 26.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_2.raw_20190722_Byonic.xlsx  OTHER 388 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw  RAW 438 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw_20190722_Byonic.mgf  PEAK 45.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw_20190722_Byonic.mzid.gz  RESULT 46.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw_20190722_Byonic.pride.mgf.gz  PEAK 38.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_3.raw_20190722_Byonic.xlsx  OTHER 489 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw  RAW 463 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw_20190722_Byonic.mgf  PEAK 43.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw_20190722_Byonic.mzid.gz  RESULT 51.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw_20190722_Byonic.pride.mgf.gz  PEAK 37.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_4.raw_20190722_Byonic.xlsx  OTHER 442 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw  RAW 440 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw_20190722_Byonic.mgf  PEAK 43.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw_20190722_Byonic.mzid.gz  RESULT 51.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw_20190722_Byonic.pride.mgf.gz  PEAK 37.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_5.raw_20190722_Byonic.xlsx  OTHER 356 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw  RAW 489 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw_20190722_Byonic.mgf  PEAK 22.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw_20190722_Byonic.mzid.gz  RESULT 34.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw_20190722_Byonic.pride.mgf.gz  PEAK 19.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_6.raw_20190722_Byonic.xlsx  OTHER 291 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw  RAW 477 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw_20190722_Byonic.mgf  PEAK 36.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw_20190722_Byonic.mzid.gz  RESULT 38.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw_20190722_Byonic.pride.mgf.gz  PEAK 31.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_7.raw_20190722_Byonic.xlsx  OTHER 330 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw  RAW 488 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw_20190722_Byonic.mgf  PEAK 34.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw_20190722_Byonic.mzid.gz  RESULT 31.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw_20190722_Byonic.pride.mgf.gz  PEAK 29.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw_20190722_Byonic.pride.mztab.gz  OTHER 911 KB  FTP Aspera
+140919_NMooney_Jackson_Rap1B_GTP_8.raw_20190722_Byonic.xlsx  OTHER 267 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw  RAW 487 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw_20190722_Byonic.mgf  PEAK 37.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw_20190722_Byonic.mzid.gz  RESULT 38.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw_20190722_Byonic.pride.mgf.gz  PEAK 31.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_1.raw_20190722_Byonic.xlsx  OTHER 500 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw  RAW 575 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw_20190722_Byonic.mgf  PEAK 39.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw_20190722_Byonic.mzid.gz  RESULT 50.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw_20190722_Byonic.pride.mgf.gz  PEAK 34.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_2.raw_20190722_Byonic.xlsx  OTHER 538 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw  RAW 459 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw_20190722_Byonic.mgf  PEAK 44.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw_20190722_Byonic.mzid.gz  RESULT 44.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw_20190722_Byonic.pride.mgf.gz  PEAK 38.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw_20190722_Byonic.pride.mztab.gz  OTHER 4.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_3.raw_20190722_Byonic.xlsx  OTHER 701 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw  RAW 443 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw_20190722_Byonic.mgf  PEAK 46.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw_20190722_Byonic.mzid.gz  RESULT 45.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw_20190722_Byonic.pride.mgf.gz  PEAK 39.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw_20190722_Byonic.pride.mztab.gz  OTHER 3.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_4.raw_20190722_Byonic.xlsx  OTHER 600 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw  RAW 448 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw_20190722_Byonic.mgf  PEAK 42.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw_20190722_Byonic.mzid.gz  RESULT 47.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw_20190722_Byonic.pride.mgf.gz  PEAK 36.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_5.raw_20190722_Byonic.xlsx  OTHER 414 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw  RAW 485 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw_20190722_Byonic.mgf  PEAK 41.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw_20190722_Byonic.mzid.gz  RESULT 43.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw_20190722_Byonic.pride.mgf.gz  PEAK 35.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_6.raw_20190722_Byonic.xlsx  OTHER 415 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw  RAW 532 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw_20190722_Byonic.mgf  PEAK 28.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw_20190722_Byonic.mzid.gz  RESULT 31.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw_20190722_Byonic.pride.mgf.gz  PEAK 24.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_7.raw_20190722_Byonic.xlsx  OTHER 314 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw  RAW 507 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw_20190722_Byonic.mgf  PEAK 29.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw_20190722_Byonic.mzid.gz  RESULT 29.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw_20190722_Byonic.pride.mgf.gz  PEAK 25.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw_20190722_Byonic.pride.mztab.gz  OTHER 763 KB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GDP_8.raw_20190722_Byonic.xlsx  OTHER 231 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw  RAW 474 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw_20190722_Byonic.mgf  PEAK 38.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw_20190722_Byonic.mzid.gz  RESULT 37.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw_20190722_Byonic.pride.mgf.gz  PEAK 32.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_1.raw_20190722_Byonic.xlsx  OTHER 406 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw  RAW 486 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw_20190722_Byonic.mgf  PEAK 23.4 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw_20190722_Byonic.mzid.gz  RESULT 32.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw_20190722_Byonic.pride.mgf.gz  PEAK 20.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_2.raw_20190722_Byonic.xlsx  OTHER 398 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw  RAW 461 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw_20190722_Byonic.mgf  PEAK 48.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw_20190722_Byonic.mzid.gz  RESULT 51.1 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw_20190722_Byonic.pride.mgf.gz  PEAK 41.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw_20190722_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_3.raw_20190722_Byonic.xlsx  OTHER 771 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw  RAW 439 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw_20190722_Byonic.mgf  PEAK 50.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw_20190722_Byonic.mzid.gz  RESULT 52.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw_20190722_Byonic.pride.mgf.gz  PEAK 43.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw_20190722_Byonic.pride.mztab.gz  OTHER 5.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_4.raw_20190722_Byonic.xlsx  OTHER 755 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw  RAW 438 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw_20190722_Byonic.mgf  PEAK 42.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw_20190722_Byonic.mzid.gz  RESULT 46.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw_20190722_Byonic.pride.mgf.gz  PEAK 36.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_5.raw_20190722_Byonic.xlsx  OTHER 433 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw  RAW 452 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw_20190722_Byonic.mgf  PEAK 49.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw_20190722_Byonic.mzid.gz  RESULT 50.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw_20190722_Byonic.pride.mgf.gz  PEAK 42.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_6.raw_20190722_Byonic.xlsx  OTHER 515 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw  RAW 497 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw_20190722_Byonic.mgf  PEAK 31.5 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw_20190722_Byonic.mzid.gz  RESULT 33.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw_20190722_Byonic.pride.mgf.gz  PEAK 26.9 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_7.raw_20190722_Byonic.xlsx  OTHER 295 KB  View  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw  RAW 506 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw_20190722_Byonic.mgf  PEAK 31.2 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw_20190722_Byonic.mzid.gz  RESULT 31.7 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw_20190722_Byonic.pride.mgf.gz  PEAK 26.6 MB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw_20190722_Byonic.pride.mztab.gz  OTHER 777 KB  FTP Aspera
+140919_NMooney_Jackson_Rap2B_GTP_8.raw_20190722_Byonic.xlsx  OTHER 258 KB  View  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw  RAW 370 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw_20190816_Byonic.mgf  PEAK 14.1 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw_20190816_Byonic.mzid.gz  RESULT 9.0 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 11.2 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 689 KB  FTP Aspera
+150529_NMooney_Jackson_Blank_03.raw_20190816_Byonic.xlsx  OTHER 189 KB  View  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw  RAW 375 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw_20190816_Byonic.mgf  PEAK 12.7 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw_20190816_Byonic.mzid.gz  RESULT 8.3 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 10.1 MB  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 671 KB  FTP Aspera
+150529_NMooney_Jackson_Blank_06.raw_20190816_Byonic.xlsx  OTHER 173 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw  RAW 633 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw_20190722_Byonic.mgf  PEAK 63.6 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw_20190722_Byonic.mzid.gz  RESULT 39.1 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw_20190722_Byonic.pride.mgf.gz  PEAK 50.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_01.raw_20190722_Byonic.xlsx  OTHER 293 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw  RAW 786 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw_20190722_Byonic.mgf  PEAK 249 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw_20190722_Byonic.mzid.gz  RESULT 119 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw_20190722_Byonic.pride.mgf.gz  PEAK 203 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_02.raw_20190722_Byonic.xlsx  OTHER 436 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw  RAW 708 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw_20190722_Byonic.mgf  PEAK 125 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw_20190722_Byonic.mzid.gz  RESULT 58.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw_20190722_Byonic.pride.mgf.gz  PEAK 99.8 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw_20190722_Byonic.pride.mztab.gz  OTHER 4.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_03.raw_20190722_Byonic.xlsx  OTHER 672 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw  RAW 750 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw_20190722_Byonic.mgf  PEAK 147 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw_20190722_Byonic.mzid.gz  RESULT 70.6 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw_20190722_Byonic.pride.mgf.gz  PEAK 118 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw_20190722_Byonic.pride.mztab.gz  OTHER 5.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_04.raw_20190722_Byonic.xlsx  OTHER 793 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw  RAW 703 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw_20190722_Byonic.mgf  PEAK 111 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw_20190722_Byonic.mzid.gz  RESULT 77.9 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw_20190722_Byonic.pride.mgf.gz  PEAK 89.1 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw_20190722_Byonic.pride.mztab.gz  OTHER 4.6 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_05.raw_20190722_Byonic.xlsx  OTHER 765 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw  RAW 787 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw_20190722_Byonic.mgf  PEAK 284 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw_20190722_Byonic.mzid.gz  RESULT 114 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw_20190722_Byonic.pride.mgf.gz  PEAK 232 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_06.raw_20190722_Byonic.xlsx  OTHER 513 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw  RAW 855 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw_20190722_Byonic.mgf  PEAK 258 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw_20190722_Byonic.mzid.gz  RESULT 98.8 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw_20190722_Byonic.pride.mgf.gz  PEAK 211 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_07.raw_20190722_Byonic.xlsx  OTHER 352 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw  RAW 612 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw_20190722_Byonic.mgf  PEAK 67.9 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw_20190722_Byonic.mzid.gz  RESULT 35.6 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw_20190722_Byonic.pride.mgf.gz  PEAK 53.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_G12D_08.raw_20190722_Byonic.xlsx  OTHER 292 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw  RAW 598 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw_20190722_Byonic.mgf  PEAK 53.0 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw_20190722_Byonic.mzid.gz  RESULT 36.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw_20190722_Byonic.pride.mgf.gz  PEAK 42.0 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw_20190722_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_01.raw_20190722_Byonic.xlsx  OTHER 330 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw  RAW 706 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw_20190722_Byonic.mgf  PEAK 110 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw_20190722_Byonic.mzid.gz  RESULT 46.3 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw_20190722_Byonic.pride.mgf.gz  PEAK 88.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw_20190722_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_02.raw_20190722_Byonic.xlsx  OTHER 479 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw  RAW 760 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw_20190722_Byonic.mgf  PEAK 159 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw_20190722_Byonic.mzid.gz  RESULT 71.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw_20190722_Byonic.pride.mgf.gz  PEAK 128 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw_20190722_Byonic.pride.mztab.gz  OTHER 5.3 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_03.raw_20190722_Byonic.xlsx  OTHER 798 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw  RAW 744 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw_20190723_Byonic.mgf  PEAK 165 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw_20190723_Byonic.mzid.gz  RESULT 75.8 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw_20190723_Byonic.pride.mgf.gz  PEAK 133 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw_20190723_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_04.raw_20190723_Byonic.xlsx  OTHER 757 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw  RAW 770 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw_20190723_Byonic.mgf  PEAK 181 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw_20190723_Byonic.mzid.gz  RESULT 88.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw_20190723_Byonic.pride.mgf.gz  PEAK 147 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw_20190723_Byonic.pride.mztab.gz  OTHER 6.3 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_05.raw_20190723_Byonic.xlsx  OTHER 934 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw  RAW 691 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw_20190723_Byonic.mgf  PEAK 168 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw_20190723_Byonic.mzid.gz  RESULT 106 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw_20190723_Byonic.pride.mgf.gz  PEAK 137 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw_20190723_Byonic.pride.mztab.gz  OTHER 3.5 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_06.raw_20190723_Byonic.xlsx  OTHER 650 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw  RAW 721 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw_20190723_Byonic.mgf  PEAK 192 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw_20190723_Byonic.mzid.gz  RESULT 70.0 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw_20190723_Byonic.pride.mgf.gz  PEAK 155 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.4 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_07.raw_20190723_Byonic.xlsx  OTHER 505 KB  View  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw  RAW 632 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw_20190723_Byonic.mgf  PEAK 47.1 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw_20190723_Byonic.mzid.gz  RESULT 29.4 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw_20190723_Byonic.pride.mgf.gz  PEAK 37.3 MB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw_20190723_Byonic.pride.mztab.gz  OTHER 958 KB  FTP Aspera
+150529_NMooney_Jackson_Ras_S17W_08.raw_20190723_Byonic.xlsx  OTHER 267 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw  RAW 617 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw_20190816_Byonic.mgf  PEAK 82.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw_20190816_Byonic.mzid.gz  RESULT 36.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 66.7 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 997 KB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_01.raw_20190816_Byonic.xlsx  OTHER 269 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw  RAW 632 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw_20190816_Byonic.mgf  PEAK 96.5 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw_20190816_Byonic.mzid.gz  RESULT 40.7 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw_20190816_Byonic.pride.mgf.gz  PEAK 77.7 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_02.raw_20190816_Byonic.xlsx  OTHER 294 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw  RAW 616 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw_20190816_Byonic.mgf  PEAK 111 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw_20190816_Byonic.mzid.gz  RESULT 47.8 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 89.3 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.1 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_03.raw_20190816_Byonic.xlsx  OTHER 398 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw  RAW 652 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw_20190816_Byonic.mgf  PEAK 123 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw_20190816_Byonic.mzid.gz  RESULT 51.5 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw_20190816_Byonic.pride.mgf.gz  PEAK 99.1 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_04.raw_20190816_Byonic.xlsx  OTHER 482 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw  RAW 670 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw_20190816_Byonic.mgf  PEAK 160 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw_20190816_Byonic.mzid.gz  RESULT 66.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw_20190816_Byonic.pride.mgf.gz  PEAK 130 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_05.raw_20190816_Byonic.xlsx  OTHER 513 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw  RAW 590 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw_20190816_Byonic.mgf  PEAK 88.3 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw_20190816_Byonic.mzid.gz  RESULT 35.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 70.8 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_06.raw_20190816_Byonic.xlsx  OTHER 280 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw  RAW 581 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw_20190816_Byonic.mgf  PEAK 74.8 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw_20190816_Byonic.mzid.gz  RESULT 25.8 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw_20190816_Byonic.pride.mgf.gz  PEAK 60.2 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw_20190816_Byonic.pride.mztab.gz  OTHER 727 KB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_07.raw_20190816_Byonic.xlsx  OTHER 192 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw  RAW 637 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw_20190816_Byonic.mgf  PEAK 142 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw_20190816_Byonic.mzid.gz  RESULT 47.6 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw_20190816_Byonic.pride.mgf.gz  PEAK 115 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw_20190816_Byonic.pride.mztab.gz  OTHER 919 KB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_Q72L_08.raw_20190816_Byonic.xlsx  OTHER 249 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw  RAW 591 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw_20190816_Byonic.mgf  PEAK 78.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw_20190816_Byonic.mzid.gz  RESULT 59.6 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 62.5 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 7.3 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_01.raw_20190816_Byonic.xlsx  OTHER 1.1 MB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw  RAW 504 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw_20190816_Byonic.mgf  PEAK 42.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw_20190816_Byonic.mzid.gz  RESULT 22.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw_20190816_Byonic.pride.mgf.gz  PEAK 34.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw_20190816_Byonic.pride.mztab.gz  OTHER 926 KB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_02.raw_20190816_Byonic.xlsx  OTHER 264 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw  RAW 671 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw_20190816_Byonic.mgf  PEAK 133 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw_20190816_Byonic.mzid.gz  RESULT 44.2 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 108 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_03.raw_20190816_Byonic.xlsx  OTHER 383 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw  RAW 669 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw_20190816_Byonic.mgf  PEAK 145 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw_20190816_Byonic.mzid.gz  RESULT 52.7 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw_20190816_Byonic.pride.mgf.gz  PEAK 118 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_04.raw_20190816_Byonic.xlsx  OTHER 426 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw  RAW 689 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw_20190816_Byonic.mgf  PEAK 152 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw_20190816_Byonic.mzid.gz  RESULT 59.0 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw_20190816_Byonic.pride.mgf.gz  PEAK 124 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.1 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_05.raw_20190816_Byonic.xlsx  OTHER 433 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw  RAW 689 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw_20190816_Byonic.mgf  PEAK 144 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw_20190816_Byonic.mzid.gz  RESULT 48.9 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 117 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_06.raw_20190816_Byonic.xlsx  OTHER 365 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw  RAW 675 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw_20190816_Byonic.mgf  PEAK 155 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw_20190816_Byonic.mzid.gz  RESULT 58.5 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw_20190816_Byonic.pride.mgf.gz  PEAK 126 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_07.raw_20190816_Byonic.xlsx  OTHER 337 KB  View  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw  RAW 652 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw_20190816_Byonic.mgf  PEAK 167 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw_20190816_Byonic.mzid.gz  RESULT 52.2 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw_20190816_Byonic.pride.mgf.gz  PEAK 136 MB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw_20190816_Byonic.pride.mztab.gz  OTHER 910 KB  FTP Aspera
+150625_NMooney_Jackson_Ra1A_S28N_08.raw_20190816_Byonic.xlsx  OTHER 260 KB  View  FTP Aspera
+150820_Blank_RalB_A72L_18.raw  RAW 243 MB  FTP Aspera
+150820_Blank_RalB_A72L_18.raw_20190816_Byonic.mgf  PEAK 3.8 MB  FTP Aspera
+150820_Blank_RalB_A72L_18.raw_20190816_Byonic.mzid.gz  RESULT 4.4 MB  FTP Aspera
+150820_Blank_RalB_A72L_18.raw_20190816_Byonic.pride.mgf.gz  PEAK 3.0 MB  FTP Aspera
+150820_Blank_RalB_A72L_18.raw_20190816_Byonic.pride.mztab.gz  OTHER 476 KB  FTP Aspera
+150820_Blank_RalB_A72L_18.raw_20190816_Byonic.xlsx  OTHER 129 KB  View  FTP Aspera
+150820_Blank_S25N_06.raw  RAW 187 MB  FTP Aspera
+150820_Blank_S25N_06.raw_20190816_Byonic.mgf  PEAK 6.7 MB  FTP Aspera
+150820_Blank_S25N_06.raw_20190816_Byonic.mzid.gz  RESULT 9.2 MB  FTP Aspera
+150820_Blank_S25N_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 5.5 MB  FTP Aspera
+150820_Blank_S25N_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+150820_Blank_S25N_06.raw_20190816_Byonic.xlsx  OTHER 228 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw  RAW 646 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw_20190723_Byonic.mgf  PEAK 49.7 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw_20190723_Byonic.mzid.gz  RESULT 25.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw_20190723_Byonic.pride.mgf.gz  PEAK 40.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw_20190723_Byonic.pride.mztab.gz  OTHER 1017 KB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_01.raw_20190723_Byonic.xlsx  OTHER 227 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw  RAW 729 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw_20190723_Byonic.mgf  PEAK 69.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw_20190723_Byonic.mzid.gz  RESULT 38.2 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw_20190723_Byonic.pride.mgf.gz  PEAK 56.0 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw_20190723_Byonic.pride.mztab.gz  OTHER 991 KB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_02.raw_20190723_Byonic.xlsx  OTHER 290 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw  RAW 757 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw_20190723_Byonic.mgf  PEAK 65.7 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw_20190723_Byonic.mzid.gz  RESULT 33.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw_20190723_Byonic.pride.mgf.gz  PEAK 53.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_03.raw_20190723_Byonic.xlsx  OTHER 268 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw  RAW 775 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw_20190723_Byonic.mgf  PEAK 92.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw_20190723_Byonic.mzid.gz  RESULT 50.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw_20190723_Byonic.pride.mgf.gz  PEAK 75.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_04.raw_20190723_Byonic.xlsx  OTHER 341 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw  RAW 743 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw_20190723_Byonic.mgf  PEAK 76.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw_20190723_Byonic.mzid.gz  RESULT 45.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw_20190723_Byonic.pride.mgf.gz  PEAK 61.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_05.raw_20190723_Byonic.xlsx  OTHER 377 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw  RAW 731 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw_20190723_Byonic.mgf  PEAK 65.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw_20190723_Byonic.mzid.gz  RESULT 37.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw_20190723_Byonic.pride.mgf.gz  PEAK 53.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_06.raw_20190723_Byonic.xlsx  OTHER 297 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw  RAW 659 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw_20190723_Byonic.mgf  PEAK 59.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw_20190723_Byonic.mzid.gz  RESULT 31.2 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw_20190723_Byonic.pride.mgf.gz  PEAK 48.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_07.raw_20190723_Byonic.xlsx  OTHER 330 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw  RAW 654 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw_20190723_Byonic.mgf  PEAK 63.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw_20190723_Byonic.mzid.gz  RESULT 30.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw_20190723_Byonic.pride.mgf.gz  PEAK 50.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw_20190723_Byonic.pride.mztab.gz  OTHER 784 KB  FTP Aspera
+150820_NMoonie_Jackson_NM_RalB_A72L_08.raw_20190723_Byonic.xlsx  OTHER 230 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw  RAW 609 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw_20190723_Byonic.mgf  PEAK 52.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw_20190723_Byonic.mzid.gz  RESULT 30.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw_20190723_Byonic.pride.mgf.gz  PEAK 41.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_01.raw_20190723_Byonic.xlsx  OTHER 345 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw  RAW 620 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw_20190723_Byonic.mgf  PEAK 54.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw_20190723_Byonic.mzid.gz  RESULT 33.2 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw_20190723_Byonic.pride.mgf.gz  PEAK 44.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_02.raw_20190723_Byonic.xlsx  OTHER 346 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw  RAW 619 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw_20190723_Byonic.mgf  PEAK 52.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw_20190723_Byonic.mzid.gz  RESULT 36.1 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw_20190723_Byonic.pride.mgf.gz  PEAK 41.8 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_03.raw_20190723_Byonic.xlsx  OTHER 315 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw  RAW 627 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw_20190723_Byonic.mgf  PEAK 57.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw_20190723_Byonic.mzid.gz  RESULT 39.0 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw_20190723_Byonic.pride.mgf.gz  PEAK 46.2 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_04.raw_20190723_Byonic.xlsx  OTHER 360 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw  RAW 630 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw_20190723_Byonic.mgf  PEAK 64.8 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw_20190723_Byonic.mzid.gz  RESULT 41.4 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw_20190723_Byonic.pride.mgf.gz  PEAK 52.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_05.raw_20190723_Byonic.xlsx  OTHER 338 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw  RAW 628 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw_20190723_Byonic.mgf  PEAK 69.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw_20190723_Byonic.mzid.gz  RESULT 43.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw_20190723_Byonic.pride.mgf.gz  PEAK 56.3 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_06.raw_20190723_Byonic.xlsx  OTHER 390 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw  RAW 640 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw_20190723_Byonic.mgf  PEAK 77.9 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw_20190723_Byonic.mzid.gz  RESULT 42.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw_20190723_Byonic.pride.mgf.gz  PEAK 62.7 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_07.raw_20190723_Byonic.xlsx  OTHER 327 KB  View  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw  RAW 634 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw_20190723_Byonic.mgf  PEAK 47.2 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw_20190723_Byonic.mzid.gz  RESULT 25.0 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw_20190723_Byonic.pride.mgf.gz  PEAK 37.5 MB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw_20190723_Byonic.pride.mztab.gz  OTHER 722 KB  FTP Aspera
+150820_NMoonie_Jackson_NM_Ralb_S25N_08.raw_20190723_Byonic.xlsx  OTHER 244 KB  View  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw  RAW 366 MB  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw_20190816_Byonic.mgf  PEAK 2.4 MB  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw_20190816_Byonic.mzid.gz  RESULT 3.2 MB  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw_20190816_Byonic.pride.mgf.gz  PEAK 2.0 MB  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw_20190816_Byonic.pride.mztab.gz  OTHER 318 KB  FTP Aspera
+151005_Blank_Pre_RalA_GTP.raw_20190816_Byonic.xlsx  OTHER 120 KB  View  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw  RAW 397 MB  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw_20190816_Byonic.mgf  PEAK 2.8 MB  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw_20190816_Byonic.mzid.gz  RESULT 3.4 MB  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw_20190816_Byonic.pride.mgf.gz  PEAK 2.4 MB  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw_20190816_Byonic.pride.mztab.gz  OTHER 430 KB  FTP Aspera
+151005_Blank_Pre_RalB_GDP.raw_20190816_Byonic.xlsx  OTHER 124 KB  View  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw  RAW 402 MB  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw_20190816_Byonic.mgf  PEAK 2.4 MB  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw_20190816_Byonic.mzid.gz  RESULT 1.9 MB  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw_20190816_Byonic.pride.mgf.gz  PEAK 2.0 MB  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw_20190816_Byonic.pride.mztab.gz  OTHER 303 KB  FTP Aspera
+151005_Blank_Pre_RalB_GTP.raw_20190816_Byonic.xlsx  OTHER 118 KB  View  FTP Aspera
+151005_Blank_PreRalA_GDP.raw  RAW 424 MB  FTP Aspera
+151005_Blank_PreRalA_GDP.raw_20190816_Byonic.mgf  PEAK 2.2 MB  FTP Aspera
+151005_Blank_PreRalA_GDP.raw_20190816_Byonic.mzid.gz  RESULT 1.6 MB  FTP Aspera
+151005_Blank_PreRalA_GDP.raw_20190816_Byonic.pride.mgf.gz  PEAK 1.9 MB  FTP Aspera
+151005_Blank_PreRalA_GDP.raw_20190816_Byonic.pride.mztab.gz  OTHER 371 KB  FTP Aspera
+151005_Blank_PreRalA_GDP.raw_20190816_Byonic.xlsx  OTHER 131 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw  RAW 703 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw_20190816_Byonic.mgf  PEAK 86.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw_20190816_Byonic.mzid.gz  RESULT 67.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 71.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_01.raw_20190816_Byonic.xlsx  OTHER 527 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw  RAW 700 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw_20190816_Byonic.mgf  PEAK 62.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw_20190816_Byonic.mzid.gz  RESULT 54.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw_20190816_Byonic.pride.mgf.gz  PEAK 51.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_02.raw_20190816_Byonic.xlsx  OTHER 387 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw  RAW 691 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw_20190816_Byonic.mgf  PEAK 71.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw_20190816_Byonic.mzid.gz  RESULT 59.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 59.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_03.raw_20190816_Byonic.xlsx  OTHER 490 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw  RAW 774 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw_20190816_Byonic.mgf  PEAK 201 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw_20190816_Byonic.mzid.gz  RESULT 120 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw_20190816_Byonic.pride.mgf.gz  PEAK 167 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw_20190816_Byonic.pride.mztab.gz  OTHER 4.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_04.raw_20190816_Byonic.xlsx  OTHER 825 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw  RAW 705 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw_20190816_Byonic.mgf  PEAK 109 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw_20190816_Byonic.mzid.gz  RESULT 79.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw_20190816_Byonic.pride.mgf.gz  PEAK 89.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_05.raw_20190816_Byonic.xlsx  OTHER 576 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw  RAW 715 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw_20190816_Byonic.mgf  PEAK 108 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw_20190816_Byonic.mzid.gz  RESULT 78.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw_20190816_Byonic.pride.mgf.gz  PEAK 89.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw_20190816_Byonic.pride.mztab.gz  OTHER 3.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_07.raw_20190816_Byonic.xlsx  OTHER 601 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw  RAW 786 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw_20190816_Byonic.mgf  PEAK 158 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw_20190816_Byonic.mzid.gz  RESULT 89.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw_20190816_Byonic.pride.mgf.gz  PEAK 131 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4134_A549_RalA_GTP_08.raw_20190816_Byonic.xlsx  OTHER 384 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw  RAW 726 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw_20190816_Byonic.mgf  PEAK 91.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw_20190816_Byonic.mzid.gz  RESULT 66.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 75.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_01.raw_20190816_Byonic.xlsx  OTHER 374 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw  RAW 722 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw_20190816_Byonic.mgf  PEAK 123 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw_20190816_Byonic.mzid.gz  RESULT 85.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw_20190816_Byonic.pride.mgf.gz  PEAK 102 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw_20190816_Byonic.pride.mztab.gz  OTHER 5.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_02.raw_20190816_Byonic.xlsx  OTHER 877 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw  RAW 720 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw_20190816_Byonic.mgf  PEAK 78.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw_20190816_Byonic.mzid.gz  RESULT 57.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 64.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 3.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_03.raw_20190816_Byonic.xlsx  OTHER 508 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw  RAW 721 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw_20190816_Byonic.mgf  PEAK 105 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw_20190816_Byonic.mzid.gz  RESULT 74.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw_20190816_Byonic.pride.mgf.gz  PEAK 86.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw_20190816_Byonic.pride.mztab.gz  OTHER 4.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_04.raw_20190816_Byonic.xlsx  OTHER 667 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw  RAW 709 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw_20190816_Byonic.mgf  PEAK 81.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw_20190816_Byonic.mzid.gz  RESULT 62.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw_20190816_Byonic.pride.mgf.gz  PEAK 67.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw_20190816_Byonic.pride.mztab.gz  OTHER 3.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_05.raw_20190816_Byonic.xlsx  OTHER 565 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw  RAW 710 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw_20190816_Byonic.mgf  PEAK 103 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw_20190816_Byonic.mzid.gz  RESULT 72.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 84.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_06.raw_20190816_Byonic.xlsx  OTHER 528 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw  RAW 748 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw_20190816_Byonic.mgf  PEAK 151 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw_20190816_Byonic.mzid.gz  RESULT 86.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw_20190816_Byonic.pride.mgf.gz  PEAK 125 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_07.raw_20190816_Byonic.xlsx  OTHER 507 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw  RAW 765 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw_20190816_Byonic.mgf  PEAK 160 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw_20190816_Byonic.mzid.gz  RESULT 82.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw_20190816_Byonic.pride.mgf.gz  PEAK 134 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw_20190816_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4135_A549_RalA_GDP_08.raw_20190816_Byonic.xlsx  OTHER 368 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw  RAW 694 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw_20190816_Byonic.mgf  PEAK 56.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw_20190816_Byonic.mzid.gz  RESULT 44.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 46.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_01.raw_20190816_Byonic.xlsx  OTHER 415 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw  RAW 692 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw_20190816_Byonic.mgf  PEAK 63.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw_20190816_Byonic.mzid.gz  RESULT 46.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw_20190816_Byonic.pride.mgf.gz  PEAK 52.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_02.raw_20190816_Byonic.xlsx  OTHER 424 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw  RAW 704 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw_20190816_Byonic.mgf  PEAK 84.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw_20190816_Byonic.mzid.gz  RESULT 61.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw_20190816_Byonic.pride.mgf.gz  PEAK 69.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw_20190816_Byonic.pride.mztab.gz  OTHER 3.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_03.raw_20190816_Byonic.xlsx  OTHER 621 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw  RAW 698 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw_20190816_Byonic.mgf  PEAK 82.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw_20190816_Byonic.mzid.gz  RESULT 62.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw_20190816_Byonic.pride.mgf.gz  PEAK 68.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw_20190816_Byonic.pride.mztab.gz  OTHER 4.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_04.raw_20190816_Byonic.xlsx  OTHER 690 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw  RAW 691 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw_20190816_Byonic.mgf  PEAK 97.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw_20190816_Byonic.mzid.gz  RESULT 71.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw_20190816_Byonic.pride.mgf.gz  PEAK 80.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw_20190816_Byonic.pride.mztab.gz  OTHER 4.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_05.raw_20190816_Byonic.xlsx  OTHER 616 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw  RAW 682 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw_20190816_Byonic.mgf  PEAK 85.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw_20190816_Byonic.mzid.gz  RESULT 61.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw_20190816_Byonic.pride.mgf.gz  PEAK 71.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_06.raw_20190816_Byonic.xlsx  OTHER 489 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw  RAW 711 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw_20190816_Byonic.mgf  PEAK 92.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw_20190816_Byonic.mzid.gz  RESULT 66.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw_20190816_Byonic.pride.mgf.gz  PEAK 77.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_07.raw_20190816_Byonic.xlsx  OTHER 463 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw  RAW 702 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw_20190816_Byonic.mgf  PEAK 60.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw_20190816_Byonic.mzid.gz  RESULT 43.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw_20190816_Byonic.pride.mgf.gz  PEAK 50.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw_20190816_Byonic.pride.mztab.gz  OTHER 954 KB  FTP Aspera
+151005_NMoonie_Jackson_4136_A549_RalB_GTP_08.raw_20190816_Byonic.xlsx  OTHER 242 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw  RAW 681 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw_20190816_Byonic.mgf  PEAK 73.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw_20190816_Byonic.mzid.gz  RESULT 55.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw_20190816_Byonic.pride.mgf.gz  PEAK 60.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw_20190816_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_01.raw_20190816_Byonic.xlsx  OTHER 463 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw  RAW 719 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw_20190817_Byonic.mgf  PEAK 118 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw_20190817_Byonic.mzid.gz  RESULT 76.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw_20190817_Byonic.pride.mgf.gz  PEAK 97.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_02.raw_20190817_Byonic.xlsx  OTHER 483 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw  RAW 721 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw_20190817_Byonic.mgf  PEAK 99.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw_20190817_Byonic.mzid.gz  RESULT 72.2 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw_20190817_Byonic.pride.mgf.gz  PEAK 82.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw_20190817_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_03.raw_20190817_Byonic.xlsx  OTHER 653 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw  RAW 733 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw_20190817_Byonic.mgf  PEAK 140 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw_20190817_Byonic.mzid.gz  RESULT 89.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw_20190817_Byonic.pride.mgf.gz  PEAK 116 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw_20190817_Byonic.pride.mztab.gz  OTHER 4.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_04.raw_20190817_Byonic.xlsx  OTHER 684 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw  RAW 702 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw_20190817_Byonic.mgf  PEAK 68.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw_20190817_Byonic.mzid.gz  RESULT 52.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw_20190817_Byonic.pride.mgf.gz  PEAK 56.7 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw_20190817_Byonic.pride.mztab.gz  OTHER 3.1 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_05.raw_20190817_Byonic.xlsx  OTHER 527 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw  RAW 700 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw_20190817_Byonic.mgf  PEAK 99.4 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw_20190817_Byonic.mzid.gz  RESULT 71.8 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw_20190817_Byonic.pride.mgf.gz  PEAK 82.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.9 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_06.raw_20190817_Byonic.xlsx  OTHER 550 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw  RAW 730 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw_20190817_Byonic.mgf  PEAK 111 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw_20190817_Byonic.mzid.gz  RESULT 74.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw_20190817_Byonic.pride.mgf.gz  PEAK 92.3 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_07.raw_20190817_Byonic.xlsx  OTHER 540 KB  View  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw  RAW 758 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw_20190817_Byonic.mgf  PEAK 163 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw_20190817_Byonic.mzid.gz  RESULT 85.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw_20190817_Byonic.pride.mgf.gz  PEAK 135 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw_20190817_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+151005_NMoonie_Jackson_4137_A549_RalB_GDP_08.raw_20190817_Byonic.xlsx  OTHER 355 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw  RAW 860 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw_20190723_Byonic.mgf  PEAK 80.6 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw_20190723_Byonic.mzid.gz  RESULT 44.1 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw_20190723_Byonic.pride.mgf.gz  PEAK 66.9 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_01.raw_20190723_Byonic.xlsx  OTHER 370 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw  RAW 817 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw_20190723_Byonic.mgf  PEAK 136 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw_20190723_Byonic.mzid.gz  RESULT 89.0 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw_20190723_Byonic.pride.mgf.gz  PEAK 113 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw_20190723_Byonic.pride.mztab.gz  OTHER 3.2 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_02.raw_20190723_Byonic.xlsx  OTHER 596 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw  RAW 866 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw_20190723_Byonic.mgf  PEAK 308 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw_20190723_Byonic.mzid.gz  RESULT 137 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw_20190723_Byonic.pride.mgf.gz  PEAK 258 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_03.raw_20190723_Byonic.xlsx  OTHER 570 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw  RAW 857 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw_20190723_Byonic.mgf  PEAK 157 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw_20190723_Byonic.mzid.gz  RESULT 102 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw_20190723_Byonic.pride.mgf.gz  PEAK 130 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw_20190723_Byonic.pride.mztab.gz  OTHER 6.2 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_04.raw_20190723_Byonic.xlsx  OTHER 1018 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw  RAW 860 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw_20190723_Byonic.mgf  PEAK 133 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw_20190723_Byonic.mzid.gz  RESULT 87.8 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw_20190723_Byonic.pride.mgf.gz  PEAK 110 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw_20190723_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_05.raw_20190723_Byonic.xlsx  OTHER 888 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw  RAW 837 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw_20190723_Byonic.mgf  PEAK 96.6 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw_20190723_Byonic.mzid.gz  RESULT 62.4 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw_20190723_Byonic.pride.mgf.gz  PEAK 79.9 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.8 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_06.raw_20190723_Byonic.xlsx  OTHER 569 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw  RAW 839 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw_20190723_Byonic.mgf  PEAK 95.8 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw_20190723_Byonic.mzid.gz  RESULT 52.5 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw_20190723_Byonic.pride.mgf.gz  PEAK 79.2 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_07.raw_20190723_Byonic.xlsx  OTHER 386 KB  View  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw  RAW 832 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw_20190723_Byonic.mgf  PEAK 71.3 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw_20190723_Byonic.mzid.gz  RESULT 38.7 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw_20190723_Byonic.pride.mgf.gz  PEAK 59.0 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+151113_NMooney_Jackson_4504_RalGDS_08.raw_20190723_Byonic.xlsx  OTHER 269 KB  View  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw  RAW 615 MB  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw_20190723_Byonic.mgf  PEAK 61.0 MB  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw_20190723_Byonic.mzid.gz  RESULT 23.3 MB  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw_20190723_Byonic.pride.mgf.gz  PEAK 51.0 MB  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw_20190723_Byonic.pride.mztab.gz  OTHER 963 KB  FTP Aspera
+151113_NMooney_Jackson_Blank_Pre_RalGDS.raw_20190723_Byonic.xlsx  OTHER 199 KB  View  FTP Aspera
+160506_Blank_Pre_Radil.raw  RAW 190 MB  FTP Aspera
+160506_Blank_Pre_Radil.raw_20190723_Byonic.mgf  PEAK 5.1 MB  FTP Aspera
+160506_Blank_Pre_Radil.raw_20190723_Byonic.mzid.gz  RESULT 5.3 MB  FTP Aspera
+160506_Blank_Pre_Radil.raw_20190723_Byonic.pride.mgf.gz  PEAK 4.3 MB  FTP Aspera
+160506_Blank_Pre_Radil.raw_20190723_Byonic.pride.mztab.gz  OTHER 482 KB  FTP Aspera
+160506_Blank_Pre_Radil.raw_20190723_Byonic.xlsx  OTHER 147 KB  View  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw  RAW 200 MB  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw_20190723_Byonic.mgf  PEAK 4.8 MB  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw_20190723_Byonic.mzid.gz  RESULT 4.8 MB  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw_20190723_Byonic.pride.mgf.gz  PEAK 4.0 MB  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw_20190723_Byonic.pride.mztab.gz  OTHER 518 KB  FTP Aspera
+160506_Blank_Pre_RAS_GRF2.raw_20190723_Byonic.xlsx  OTHER 152 KB  View  FTP Aspera
+160506_Blank_Pre_RGL2.raw  RAW 205 MB  FTP Aspera
+160506_Blank_Pre_RGL2.raw_20190723_Byonic.mgf  PEAK 4.5 MB  FTP Aspera
+160506_Blank_Pre_RGL2.raw_20190723_Byonic.mzid.gz  RESULT 4.2 MB  FTP Aspera
+160506_Blank_Pre_RGL2.raw_20190723_Byonic.pride.mgf.gz  PEAK 3.7 MB  FTP Aspera
+160506_Blank_Pre_RGL2.raw_20190723_Byonic.pride.mztab.gz  OTHER 484 KB  FTP Aspera
+160506_Blank_Pre_RGL2.raw_20190723_Byonic.xlsx  OTHER 138 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw  RAW 396 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw_20190723_Byonic.mgf  PEAK 59.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw_20190723_Byonic.mzid.gz  RESULT 49.8 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw_20190723_Byonic.pride.mgf.gz  PEAK 49.6 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_01.raw_20190723_Byonic.xlsx  OTHER 448 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw  RAW 397 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw_20190723_Byonic.mgf  PEAK 61.1 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw_20190723_Byonic.mzid.gz  RESULT 54.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw_20190723_Byonic.pride.mgf.gz  PEAK 51.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_02.raw_20190723_Byonic.xlsx  OTHER 458 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw  RAW 413 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw_20190723_Byonic.mgf  PEAK 61.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw_20190723_Byonic.mzid.gz  RESULT 57.6 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw_20190723_Byonic.pride.mgf.gz  PEAK 52.7 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_03.raw_20190723_Byonic.xlsx  OTHER 422 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw  RAW 392 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw_20190723_Byonic.mgf  PEAK 65.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw_20190723_Byonic.mzid.gz  RESULT 57.8 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw_20190723_Byonic.pride.mgf.gz  PEAK 55.5 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw_20190723_Byonic.pride.mztab.gz  OTHER 3.7 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_04.raw_20190723_Byonic.xlsx  OTHER 644 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw  RAW 391 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw_20190723_Byonic.mgf  PEAK 72.3 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw_20190723_Byonic.mzid.gz  RESULT 62.3 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw_20190723_Byonic.pride.mgf.gz  PEAK 61.2 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw_20190723_Byonic.pride.mztab.gz  OTHER 3.8 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_05.raw_20190723_Byonic.xlsx  OTHER 681 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw  RAW 348 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw_20190723_Byonic.mgf  PEAK 69.9 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw_20190723_Byonic.mzid.gz  RESULT 62.1 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw_20190723_Byonic.pride.mgf.gz  PEAK 59.1 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw_20190723_Byonic.pride.mztab.gz  OTHER 4.2 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_06.raw_20190723_Byonic.xlsx  OTHER 685 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw  RAW 386 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw_20190723_Byonic.mgf  PEAK 72.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw_20190723_Byonic.mzid.gz  RESULT 56.9 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw_20190723_Byonic.pride.mgf.gz  PEAK 60.7 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw_20190723_Byonic.pride.mztab.gz  OTHER 3.0 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_07.raw_20190723_Byonic.xlsx  OTHER 561 KB  View  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw  RAW 456 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw_20190723_Byonic.mgf  PEAK 67.6 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw_20190723_Byonic.mzid.gz  RESULT 50.1 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw_20190723_Byonic.pride.mgf.gz  PEAK 56.7 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw_20190723_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+160506_NMooney_Jackson_5188_Radil_08.raw_20190723_Byonic.xlsx  OTHER 310 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw  RAW 358 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw_20190723_Byonic.mgf  PEAK 68.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw_20190723_Byonic.mzid.gz  RESULT 59.0 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw_20190723_Byonic.pride.mgf.gz  PEAK 57.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_01.raw_20190723_Byonic.xlsx  OTHER 508 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw  RAW 393 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw_20190723_Byonic.mgf  PEAK 64.8 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw_20190723_Byonic.mzid.gz  RESULT 58.1 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw_20190723_Byonic.pride.mgf.gz  PEAK 54.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw_20190723_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_02.raw_20190723_Byonic.xlsx  OTHER 462 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw  RAW 430 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw_20190724_Byonic.mgf  PEAK 61.0 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw_20190724_Byonic.mzid.gz  RESULT 57.0 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 51.7 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_03.raw_20190724_Byonic.xlsx  OTHER 394 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw  RAW 387 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw_20190724_Byonic.mgf  PEAK 80.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw_20190724_Byonic.mzid.gz  RESULT 65.0 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 67.7 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.3 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_04.raw_20190724_Byonic.xlsx  OTHER 631 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw  RAW 383 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw_20190724_Byonic.mgf  PEAK 73.7 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw_20190724_Byonic.mzid.gz  RESULT 58.3 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 61.7 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.8 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_05.raw_20190724_Byonic.xlsx  OTHER 646 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw  RAW 366 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw_20190724_Byonic.mgf  PEAK 62.8 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw_20190724_Byonic.mzid.gz  RESULT 55.4 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 52.6 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_06.raw_20190724_Byonic.xlsx  OTHER 529 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw  RAW 428 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw_20190724_Byonic.mgf  PEAK 69.7 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw_20190724_Byonic.mzid.gz  RESULT 53.3 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 58.1 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_07.raw_20190724_Byonic.xlsx  OTHER 333 KB  View  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw  RAW 447 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw_20190724_Byonic.mgf  PEAK 65.2 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw_20190724_Byonic.mzid.gz  RESULT 47.6 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 54.5 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+160506_NMooney_Jackson_5189_RAS_GRF2_08.raw_20190724_Byonic.xlsx  OTHER 278 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw  RAW 408 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw_20190724_Byonic.mgf  PEAK 60.5 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw_20190724_Byonic.mzid.gz  RESULT 48.2 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 50.7 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_01.raw_20190724_Byonic.xlsx  OTHER 412 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw  RAW 381 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw_20190724_Byonic.mgf  PEAK 75.7 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw_20190724_Byonic.mzid.gz  RESULT 64.6 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 65.1 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_02.raw_20190724_Byonic.xlsx  OTHER 509 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw  RAW 319 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw_20190724_Byonic.mgf  PEAK 74.9 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw_20190724_Byonic.mzid.gz  RESULT 66.6 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 65.9 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_03.raw_20190724_Byonic.xlsx  OTHER 452 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw  RAW 367 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw_20190724_Byonic.mgf  PEAK 77.1 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw_20190724_Byonic.mzid.gz  RESULT 69.0 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.4 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.4 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_04.raw_20190724_Byonic.xlsx  OTHER 576 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw  RAW 334 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw_20190724_Byonic.mgf  PEAK 78.8 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw_20190724_Byonic.mzid.gz  RESULT 63.7 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.6 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.5 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_05.raw_20190724_Byonic.xlsx  OTHER 895 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw  RAW 349 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw_20190724_Byonic.mgf  PEAK 79.3 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw_20190724_Byonic.mzid.gz  RESULT 63.1 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 67.0 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.7 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_06.raw_20190724_Byonic.xlsx  OTHER 668 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw  RAW 382 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw_20190724_Byonic.mgf  PEAK 76.7 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw_20190724_Byonic.mzid.gz  RESULT 58.8 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 64.1 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_07.raw_20190724_Byonic.xlsx  OTHER 331 KB  View  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw  RAW 383 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw_20190724_Byonic.mgf  PEAK 81.9 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw_20190724_Byonic.mzid.gz  RESULT 53.9 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 68.4 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+160506_NMooney_Jackson_5190_RGL2_08.raw_20190724_Byonic.xlsx  OTHER 327 KB  View  FTP Aspera
+160621_Blank_Pre_RGL1.raw  RAW 209 MB  FTP Aspera
+160621_Blank_Pre_RGL1.raw_20190724_Byonic.mgf  PEAK 15.0 MB  FTP Aspera
+160621_Blank_Pre_RGL1.raw_20190724_Byonic.mzid.gz  RESULT 13.3 MB  FTP Aspera
+160621_Blank_Pre_RGL1.raw_20190724_Byonic.pride.mgf.gz  PEAK 12.5 MB  FTP Aspera
+160621_Blank_Pre_RGL1.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+160621_Blank_Pre_RGL1.raw_20190724_Byonic.xlsx  OTHER 173 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw  RAW 440 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw_20190724_Byonic.mgf  PEAK 102 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw_20190724_Byonic.mzid.gz  RESULT 61.1 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 86.1 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.0 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_01.raw_20190724_Byonic.xlsx  OTHER 583 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw  RAW 353 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw_20190724_Byonic.mgf  PEAK 103 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw_20190724_Byonic.mzid.gz  RESULT 66.1 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 87.1 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.3 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_02.raw_20190724_Byonic.xlsx  OTHER 815 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw  RAW 387 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw_20190724_Byonic.mgf  PEAK 105 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw_20190724_Byonic.mzid.gz  RESULT 76.7 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 92.2 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.9 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_03.raw_20190724_Byonic.xlsx  OTHER 574 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw  RAW 431 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw_20190724_Byonic.mgf  PEAK 107 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw_20190724_Byonic.mzid.gz  RESULT 69.7 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 91.5 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.0 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_04.raw_20190724_Byonic.xlsx  OTHER 1.0 MB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw  RAW 380 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw_20190724_Byonic.mgf  PEAK 104 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw_20190724_Byonic.mzid.gz  RESULT 68.4 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 87.9 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.4 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_05.raw_20190724_Byonic.xlsx  OTHER 959 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw  RAW 364 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw_20190724_Byonic.mgf  PEAK 102 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw_20190724_Byonic.mzid.gz  RESULT 74.3 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 87.1 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_06.raw_20190724_Byonic.xlsx  OTHER 710 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw  RAW 345 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw_20190724_Byonic.mgf  PEAK 103 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw_20190724_Byonic.mzid.gz  RESULT 67.9 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 87.5 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 6.0 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_07.raw_20190724_Byonic.xlsx  OTHER 823 KB  View  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw  RAW 382 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw_20190724_Byonic.mgf  PEAK 73.8 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw_20190724_Byonic.mzid.gz  RESULT 52.3 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 61.7 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+160621_NMooney_Jackson_5481_RGL1_08.raw_20190724_Byonic.xlsx  OTHER 367 KB  View  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw  RAW 193 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw_20190817_Byonic.mgf  PEAK 9.9 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw_20190817_Byonic.mzid.gz  RESULT 10.8 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw_20190817_Byonic.pride.mgf.gz  PEAK 8.3 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw_20190817_Byonic.pride.mztab.gz  OTHER 968 KB  FTP Aspera
+160624_Blank_Pre_NRAS_GDP.raw_20190817_Byonic.xlsx  OTHER 154 KB  View  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw  RAW 202 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw_20190817_Byonic.mgf  PEAK 9.1 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw_20190817_Byonic.mzid.gz  RESULT 7.8 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw_20190817_Byonic.pride.mgf.gz  PEAK 7.6 MB  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw_20190817_Byonic.pride.mztab.gz  OTHER 1010 KB  FTP Aspera
+160624_Blank_Pre_NRAS_GtP.raw_20190817_Byonic.xlsx  OTHER 198 KB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw  RAW 367 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw_20190724_Byonic.mgf  PEAK 82.0 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw_20190724_Byonic.mzid.gz  RESULT 53.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 68.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_01.raw_20190724_Byonic.xlsx  OTHER 813 KB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw  RAW 345 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw_20190724_Byonic.mgf  PEAK 77.9 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw_20190724_Byonic.mzid.gz  RESULT 51.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 65.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 9.3 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_02.raw_20190724_Byonic.xlsx  OTHER 1.2 MB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw  RAW 351 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw_20190724_Byonic.mgf  PEAK 98.7 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw_20190724_Byonic.mzid.gz  RESULT 63.0 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 83.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 12.3 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_03.raw_20190724_Byonic.xlsx  OTHER 1.4 MB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw  RAW 351 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw_20190724_Byonic.mgf  PEAK 105 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw_20190724_Byonic.mzid.gz  RESULT 66.2 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 90.2 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 10.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_04.raw_20190724_Byonic.xlsx  OTHER 1.4 MB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw  RAW 351 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw_20190724_Byonic.mgf  PEAK 99.0 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw_20190724_Byonic.mzid.gz  RESULT 64.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 84.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 8.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_05.raw_20190724_Byonic.xlsx  OTHER 1.1 MB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw  RAW 351 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw_20190724_Byonic.mgf  PEAK 96.6 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw_20190724_Byonic.mzid.gz  RESULT 67.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 82.8 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_06.raw_20190724_Byonic.xlsx  OTHER 674 KB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw  RAW 388 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw_20190724_Byonic.mgf  PEAK 97.0 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw_20190724_Byonic.mzid.gz  RESULT 59.7 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 81.3 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_07.raw_20190724_Byonic.xlsx  OTHER 900 KB  View  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw  RAW 383 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw_20190724_Byonic.mgf  PEAK 67.1 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw_20190724_Byonic.mzid.gz  RESULT 48.3 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 55.8 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.9 MB  FTP Aspera
+160624_NMooney_Jackson_5571_NRASGTP_08.raw_20190724_Byonic.xlsx  OTHER 375 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw  RAW 408 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw_20190724_Byonic.mgf  PEAK 76.2 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw_20190724_Byonic.mzid.gz  RESULT 54.6 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 63.7 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.6 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_01.raw_20190724_Byonic.xlsx  OTHER 661 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw  RAW 331 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw_20190724_Byonic.mgf  PEAK 71.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw_20190724_Byonic.mzid.gz  RESULT 48.6 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 59.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 6.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_02.raw_20190724_Byonic.xlsx  OTHER 838 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw  RAW 335 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw_20190724_Byonic.mgf  PEAK 79.6 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw_20190724_Byonic.mzid.gz  RESULT 55.1 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.3 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 9.8 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_03.raw_20190724_Byonic.xlsx  OTHER 1.1 MB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw  RAW 325 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw_20190724_Byonic.mgf  PEAK 86.9 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw_20190724_Byonic.mzid.gz  RESULT 57.1 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 73.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 9.7 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_04.raw_20190724_Byonic.xlsx  OTHER 1.2 MB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw  RAW 306 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw_20190724_Byonic.mgf  PEAK 86.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw_20190724_Byonic.mzid.gz  RESULT 59.5 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 72.2 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.9 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_05.raw_20190724_Byonic.xlsx  OTHER 960 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw  RAW 328 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw_20190724_Byonic.mgf  PEAK 84.1 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw_20190724_Byonic.mzid.gz  RESULT 59.2 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 70.6 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.5 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_06.raw_20190724_Byonic.xlsx  OTHER 614 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw  RAW 295 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw_20190724_Byonic.mgf  PEAK 95.4 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw_20190724_Byonic.mzid.gz  RESULT 61.3 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 80.0 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.3 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_07.raw_20190724_Byonic.xlsx  OTHER 797 KB  View  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw  RAW 374 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw_20190724_Byonic.mgf  PEAK 79.1 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw_20190724_Byonic.mzid.gz  RESULT 53.7 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.1 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+160624_NMooney_Jackson_5572_NRASGDP_08.raw_20190724_Byonic.xlsx  OTHER 423 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw  RAW 381 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw_20190724_Byonic.mgf  PEAK 57.2 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw_20190724_Byonic.mzid.gz  RESULT 43.4 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 47.7 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.2 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_01.raw_20190724_Byonic.xlsx  OTHER 498 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw  RAW 423 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw_20190724_Byonic.mgf  PEAK 63.5 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw_20190724_Byonic.mzid.gz  RESULT 47.5 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 52.9 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.5 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_02.raw_20190724_Byonic.xlsx  OTHER 697 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw  RAW 409 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw_20190724_Byonic.mgf  PEAK 67.6 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw_20190724_Byonic.mzid.gz  RESULT 49.8 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 56.4 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 8.0 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_03.raw_20190724_Byonic.xlsx  OTHER 973 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw  RAW 414 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw_20190724_Byonic.mgf  PEAK 80.7 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw_20190724_Byonic.mzid.gz  RESULT 54.4 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 67.9 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.1 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_04.raw_20190724_Byonic.xlsx  OTHER 937 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw  RAW 448 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw_20190724_Byonic.mgf  PEAK 67.0 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw_20190724_Byonic.mzid.gz  RESULT 51.6 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 56.0 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.8 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_05.raw_20190724_Byonic.xlsx  OTHER 764 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw  RAW 438 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw_20190724_Byonic.mgf  PEAK 76.6 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw_20190724_Byonic.mzid.gz  RESULT 58.1 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 64.7 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.9 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_06.raw_20190724_Byonic.xlsx  OTHER 459 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw  RAW 420 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw_20190724_Byonic.mgf  PEAK 68.4 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw_20190724_Byonic.mzid.gz  RESULT 47.5 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 56.9 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.6 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_07.raw_20190724_Byonic.xlsx  OTHER 532 KB  View  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw  RAW 411 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw_20190724_Byonic.mgf  PEAK 64.2 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw_20190724_Byonic.mzid.gz  RESULT 43.0 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 53.4 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.8 MB  FTP Aspera
+160628_NMooney_Jackson_5601_HRASGTP_08.raw_20190724_Byonic.xlsx  OTHER 361 KB  View  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw  RAW 212 MB  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw_20190724_Byonic.mgf  PEAK 11.8 MB  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw_20190724_Byonic.mzid.gz  RESULT 13.2 MB  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw_20190724_Byonic.pride.mgf.gz  PEAK 9.7 MB  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw_20190724_Byonic.pride.mztab.gz  OTHER 545 KB  FTP Aspera
+160703_Blank_Pre_HRAS_GDP.raw_20190724_Byonic.xlsx  OTHER 141 KB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw  RAW 428 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw_20190724_Byonic.mgf  PEAK 75.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw_20190724_Byonic.mzid.gz  RESULT 52.1 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 62.9 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_01.raw_20190724_Byonic.xlsx  OTHER 607 KB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw  RAW 439 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw_20190724_Byonic.mgf  PEAK 79.1 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw_20190724_Byonic.mzid.gz  RESULT 52.1 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.1 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.4 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_02.raw_20190724_Byonic.xlsx  OTHER 1.0 MB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw  RAW 423 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw_20190724_Byonic.mgf  PEAK 84.4 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw_20190724_Byonic.mzid.gz  RESULT 56.0 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 70.5 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 10.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_03.raw_20190724_Byonic.xlsx  OTHER 1.2 MB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw  RAW 414 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw_20190724_Byonic.mgf  PEAK 98.3 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw_20190724_Byonic.mzid.gz  RESULT 61.9 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 83.5 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 9.8 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_04.raw_20190724_Byonic.xlsx  OTHER 1.3 MB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw  RAW 481 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw_20190724_Byonic.mgf  PEAK 89.4 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw_20190724_Byonic.mzid.gz  RESULT 57.9 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 76.0 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.3 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_05.raw_20190724_Byonic.xlsx  OTHER 757 KB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw  RAW 484 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw_20190724_Byonic.mgf  PEAK 92.8 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw_20190724_Byonic.mzid.gz  RESULT 64.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 80.0 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 3.7 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_06.raw_20190724_Byonic.xlsx  OTHER 503 KB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw  RAW 397 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw_20190724_Byonic.mgf  PEAK 79.6 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw_20190724_Byonic.mzid.gz  RESULT 49.9 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 66.6 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 4.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_07.raw_20190724_Byonic.xlsx  OTHER 719 KB  View  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw  RAW 456 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw_20190724_Byonic.mgf  PEAK 63.2 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw_20190724_Byonic.mzid.gz  RESULT 41.1 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 52.8 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+160703_NMooney_Jackson_5602_HRAS_GDP_08.raw_20190724_Byonic.xlsx  OTHER 313 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw  RAW 991 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw_20190724_Byonic.mgf  PEAK 149 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw_20190724_Byonic.mzid.gz  RESULT 82.7 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 123 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_01.raw_20190724_Byonic.xlsx  OTHER 451 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw  RAW 998 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw_20190724_Byonic.mgf  PEAK 194 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw_20190724_Byonic.mzid.gz  RESULT 100 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 160 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.0 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_02.raw_20190724_Byonic.xlsx  OTHER 717 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw  RAW 940 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw_20190724_Byonic.mgf  PEAK 166 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw_20190724_Byonic.mzid.gz  RESULT 97.0 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 137 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 6.6 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_03.raw_20190724_Byonic.xlsx  OTHER 892 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw  RAW 986 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw_20190724_Byonic.mgf  PEAK 267 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw_20190724_Byonic.mzid.gz  RESULT 117 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw_20190724_Byonic.pride.mgf.gz  PEAK 222 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw_20190724_Byonic.pride.mztab.gz  OTHER 7.0 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_04.raw_20190724_Byonic.xlsx  OTHER 1.0 MB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw  RAW 872 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw_20190724_Byonic.mgf  PEAK 189 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw_20190724_Byonic.mzid.gz  RESULT 97.2 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw_20190724_Byonic.pride.mgf.gz  PEAK 156 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.3 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_05.raw_20190724_Byonic.xlsx  OTHER 715 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw  RAW 868 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw_20190724_Byonic.mgf  PEAK 272 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw_20190724_Byonic.mzid.gz  RESULT 109 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw_20190724_Byonic.pride.mgf.gz  PEAK 227 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.8 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_06.raw_20190724_Byonic.xlsx  OTHER 506 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw  RAW 1009 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw_20190724_Byonic.mgf  PEAK 207 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw_20190724_Byonic.mzid.gz  RESULT 89.8 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw_20190724_Byonic.pride.mgf.gz  PEAK 171 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.5 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_07.raw_20190724_Byonic.xlsx  OTHER 454 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw  RAW 1022 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw_20190724_Byonic.mgf  PEAK 172 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw_20190724_Byonic.mzid.gz  RESULT 83.1 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw_20190724_Byonic.pride.mgf.gz  PEAK 142 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw_20190724_Byonic.pride.mztab.gz  OTHER 1.0 MB  FTP Aspera
+161013_NMooney_Jackson_6044_NM_2AT_08.raw_20190724_Byonic.xlsx  OTHER 214 KB  View  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw  RAW 504 MB  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw_20190724_Byonic.mgf  PEAK 31.9 MB  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw_20190724_Byonic.mzid.gz  RESULT 18.3 MB  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw_20190724_Byonic.pride.mgf.gz  PEAK 26.6 MB  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw_20190724_Byonic.pride.mztab.gz  OTHER 538 KB  FTP Aspera
+161013_NMooney_Jackson_6044_pre_2AT_NM.raw_20190724_Byonic.xlsx  OTHER 147 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw  RAW 1.0 GB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw_20190724_Byonic.mgf  PEAK 186 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw_20190724_Byonic.mzid.gz  RESULT 85.5 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw_20190724_Byonic.pride.mgf.gz  PEAK 153 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw_20190724_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_01.raw_20190724_Byonic.xlsx  OTHER 423 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw  RAW 960 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw_20190724_Byonic.mgf  PEAK 189 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw_20190724_Byonic.mzid.gz  RESULT 101 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw_20190724_Byonic.pride.mgf.gz  PEAK 156 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw_20190724_Byonic.pride.mztab.gz  OTHER 5.5 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_02.raw_20190724_Byonic.xlsx  OTHER 834 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw  RAW 1001 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw_20190724_Byonic.mgf  PEAK 236 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw_20190724_Byonic.mzid.gz  RESULT 112 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw_20190724_Byonic.pride.mgf.gz  PEAK 195 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw_20190724_Byonic.pride.mztab.gz  OTHER 6.2 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_03.raw_20190724_Byonic.xlsx  OTHER 908 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw  RAW 996 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw_20190725_Byonic.mgf  PEAK 283 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw_20190725_Byonic.mzid.gz  RESULT 128 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 235 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 6.2 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_04.raw_20190725_Byonic.xlsx  OTHER 1018 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw  RAW 933 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw_20190725_Byonic.mgf  PEAK 228 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw_20190725_Byonic.mzid.gz  RESULT 112 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 189 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 6.5 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_05.raw_20190725_Byonic.xlsx  OTHER 1013 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw  RAW 875 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw_20190725_Byonic.mgf  PEAK 179 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw_20190725_Byonic.mzid.gz  RESULT 94.0 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 148 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 3.9 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_06.raw_20190725_Byonic.xlsx  OTHER 691 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw  RAW 1005 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw_20190725_Byonic.mgf  PEAK 236 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw_20190725_Byonic.mzid.gz  RESULT 102 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 196 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 3.0 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_07.raw_20190725_Byonic.xlsx  OTHER 552 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw  RAW 1002 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw_20190725_Byonic.mgf  PEAK 204 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw_20190725_Byonic.mzid.gz  RESULT 83.6 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 169 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+161013_NMooney_Jackson_6045_NM_2AD_08.raw_20190725_Byonic.xlsx  OTHER 319 KB  View  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw  RAW 513 MB  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw_20190725_Byonic.mgf  PEAK 29.2 MB  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw_20190725_Byonic.mzid.gz  RESULT 14.3 MB  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw_20190725_Byonic.pride.mgf.gz  PEAK 24.4 MB  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw_20190725_Byonic.pride.mztab.gz  OTHER 527 KB  FTP Aspera
+161013_NMooney_Jackson_6045_pre_2AD_NM.raw_20190725_Byonic.xlsx  OTHER 139 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw  RAW 717 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw_20190725_Byonic.mgf  PEAK 49.3 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw_20190725_Byonic.mzid.gz  RESULT 27.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw_20190725_Byonic.pride.mgf.gz  PEAK 40.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_01.raw_20190725_Byonic.xlsx  OTHER 292 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw  RAW 733 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw_20190725_Byonic.mgf  PEAK 48.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw_20190725_Byonic.mzid.gz  RESULT 26.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw_20190725_Byonic.pride.mgf.gz  PEAK 39.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_02.raw_20190725_Byonic.xlsx  OTHER 273 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw  RAW 708 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw_20190725_Byonic.mgf  PEAK 46.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw_20190725_Byonic.mzid.gz  RESULT 28.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw_20190725_Byonic.pride.mgf.gz  PEAK 38.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_03.raw_20190725_Byonic.xlsx  OTHER 297 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw  RAW 679 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw_20190725_Byonic.mgf  PEAK 41.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw_20190725_Byonic.mzid.gz  RESULT 26.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 34.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_04.raw_20190725_Byonic.xlsx  OTHER 293 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw  RAW 667 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw_20190725_Byonic.mgf  PEAK 35.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw_20190725_Byonic.mzid.gz  RESULT 22.3 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 29.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_05.raw_20190725_Byonic.xlsx  OTHER 254 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw  RAW 745 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw_20190725_Byonic.mgf  PEAK 66.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw_20190725_Byonic.mzid.gz  RESULT 43.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 54.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_06.raw_20190725_Byonic.xlsx  OTHER 268 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw  RAW 706 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw_20190725_Byonic.mgf  PEAK 38.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw_20190725_Byonic.mzid.gz  RESULT 21.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 31.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 921 KB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_07.raw_20190725_Byonic.xlsx  OTHER 225 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw  RAW 706 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw_20190725_Byonic.mgf  PEAK 45.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw_20190725_Byonic.mzid.gz  RESULT 21.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 37.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 793 KB  FTP Aspera
+161116_NMoonie_Jackson_6180_KT_08.raw_20190725_Byonic.xlsx  OTHER 199 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw  RAW 712 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw_20190725_Byonic.mgf  PEAK 32.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw_20190725_Byonic.mzid.gz  RESULT 15.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw_20190725_Byonic.pride.mgf.gz  PEAK 27.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw_20190725_Byonic.pride.mztab.gz  OTHER 685 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_01.raw_20190725_Byonic.xlsx  OTHER 197 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw  RAW 671 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw_20190725_Byonic.mgf  PEAK 33.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw_20190725_Byonic.mzid.gz  RESULT 20.5 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw_20190725_Byonic.pride.mgf.gz  PEAK 27.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw_20190725_Byonic.pride.mztab.gz  OTHER 804 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_02.raw_20190725_Byonic.xlsx  OTHER 223 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw  RAW 671 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw_20190725_Byonic.mgf  PEAK 38.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw_20190725_Byonic.mzid.gz  RESULT 24.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw_20190725_Byonic.pride.mgf.gz  PEAK 32.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw_20190725_Byonic.pride.mztab.gz  OTHER 920 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_03.raw_20190725_Byonic.xlsx  OTHER 245 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw  RAW 646 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw_20190725_Byonic.mgf  PEAK 29.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw_20190725_Byonic.mzid.gz  RESULT 17.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 24.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_04.raw_20190725_Byonic.xlsx  OTHER 274 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw  RAW 686 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw_20190725_Byonic.mgf  PEAK 41.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw_20190725_Byonic.mzid.gz  RESULT 28.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 34.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 1018 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_05.raw_20190725_Byonic.xlsx  OTHER 240 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw  RAW 663 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw_20190725_Byonic.mgf  PEAK 29.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw_20190725_Byonic.mzid.gz  RESULT 18.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 24.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 712 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_06.raw_20190725_Byonic.xlsx  OTHER 197 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw  RAW 690 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw_20190725_Byonic.mgf  PEAK 44.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw_20190725_Byonic.mzid.gz  RESULT 25.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 36.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 932 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_07.raw_20190725_Byonic.xlsx  OTHER 252 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw  RAW 741 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw_20190725_Byonic.mgf  PEAK 60.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw_20190725_Byonic.mzid.gz  RESULT 31.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 50.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 910 KB  FTP Aspera
+161116_NMoonie_Jackson_6182_KD_08.raw_20190725_Byonic.xlsx  OTHER 257 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw  RAW 732 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw_20190725_Byonic.mgf  PEAK 41.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw_20190725_Byonic.mzid.gz  RESULT 21.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw_20190725_Byonic.pride.mgf.gz  PEAK 34.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw_20190725_Byonic.pride.mztab.gz  OTHER 753 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_01.raw_20190725_Byonic.xlsx  OTHER 226 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw  RAW 709 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw_20190725_Byonic.mgf  PEAK 34.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw_20190725_Byonic.mzid.gz  RESULT 17.3 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw_20190725_Byonic.pride.mgf.gz  PEAK 28.7 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw_20190725_Byonic.pride.mztab.gz  OTHER 747 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_02.raw_20190725_Byonic.xlsx  OTHER 223 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw  RAW 707 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw_20190725_Byonic.mgf  PEAK 39.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw_20190725_Byonic.mzid.gz  RESULT 23.6 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw_20190725_Byonic.pride.mgf.gz  PEAK 32.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_03.raw_20190725_Byonic.xlsx  OTHER 254 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw  RAW 706 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw_20190725_Byonic.mgf  PEAK 33.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw_20190725_Byonic.mzid.gz  RESULT 16.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 28.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_04.raw_20190725_Byonic.xlsx  OTHER 240 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw  RAW 646 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw_20190725_Byonic.mgf  PEAK 26.0 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw_20190725_Byonic.mzid.gz  RESULT 15.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 21.5 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 794 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_05.raw_20190725_Byonic.xlsx  OTHER 220 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw  RAW 660 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw_20190725_Byonic.mgf  PEAK 36.4 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw_20190725_Byonic.mzid.gz  RESULT 25.2 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 30.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 974 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_06.raw_20190725_Byonic.xlsx  OTHER 234 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw  RAW 755 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw_20190725_Byonic.mgf  PEAK 64.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw_20190725_Byonic.mzid.gz  RESULT 31.1 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 52.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 864 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_07.raw_20190725_Byonic.xlsx  OTHER 241 KB  View  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw  RAW 735 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw_20190725_Byonic.mgf  PEAK 53.9 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw_20190725_Byonic.mzid.gz  RESULT 25.8 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 44.5 MB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 602 KB  FTP Aspera
+161116_NMoonie_Jackson_6183_1BT_08.raw_20190725_Byonic.xlsx  OTHER 212 KB  View  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw  RAW 219 MB  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw_20190817_Byonic.mgf  PEAK 1.3 MB  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw_20190817_Byonic.mzid.gz  RESULT 1.2 MB  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw_20190817_Byonic.pride.mgf.gz  PEAK 1.1 MB  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw_20190817_Byonic.pride.mztab.gz  OTHER 258 KB  FTP Aspera
+161116_NMoonie_Jackson_pre_blank_6327_RalGDS.raw_20190817_Byonic.xlsx  OTHER 115 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw  RAW 789 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw_20190725_Byonic.mgf  PEAK 76.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw_20190725_Byonic.mzid.gz  RESULT 46.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw_20190725_Byonic.pride.mgf.gz  PEAK 63.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_01.raw_20190725_Byonic.xlsx  OTHER 461 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw  RAW 684 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw_20190725_Byonic.mgf  PEAK 33.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw_20190725_Byonic.mzid.gz  RESULT 22.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw_20190725_Byonic.pride.mgf.gz  PEAK 27.4 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_02.raw_20190725_Byonic.xlsx  OTHER 276 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw  RAW 706 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw_20190725_Byonic.mgf  PEAK 36.2 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw_20190725_Byonic.mzid.gz  RESULT 19.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw_20190725_Byonic.pride.mgf.gz  PEAK 29.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw_20190725_Byonic.pride.mztab.gz  OTHER 969 KB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_03.raw_20190725_Byonic.xlsx  OTHER 237 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw  RAW 687 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw_20190725_Byonic.mgf  PEAK 31.8 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw_20190725_Byonic.mzid.gz  RESULT 24.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 26.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_04.raw_20190725_Byonic.xlsx  OTHER 313 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw  RAW 687 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw_20190725_Byonic.mgf  PEAK 37.6 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw_20190725_Byonic.mzid.gz  RESULT 28.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 31.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_05.raw_20190725_Byonic.xlsx  OTHER 288 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw  RAW 730 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw_20190725_Byonic.mgf  PEAK 44.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw_20190725_Byonic.mzid.gz  RESULT 30.8 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 36.6 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_06.raw_20190725_Byonic.xlsx  OTHER 264 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw  RAW 703 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw_20190725_Byonic.mgf  PEAK 47.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw_20190725_Byonic.mzid.gz  RESULT 24.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 38.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_07.raw_20190725_Byonic.xlsx  OTHER 263 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw  RAW 703 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw_20190725_Byonic.mgf  PEAK 46.0 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw_20190725_Byonic.mzid.gz  RESULT 22.8 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 38.0 MB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 667 KB  FTP Aspera
+161118_NMoonie_Jackson_6184_1BD_08.raw_20190725_Byonic.xlsx  OTHER 207 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw  RAW 775 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw_20190725_Byonic.mgf  PEAK 33.2 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw_20190725_Byonic.mzid.gz  RESULT 20.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw_20190725_Byonic.pride.mgf.gz  PEAK 27.6 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_01.raw_20190725_Byonic.xlsx  OTHER 244 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw  RAW 714 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw_20190725_Byonic.mgf  PEAK 36.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw_20190725_Byonic.mzid.gz  RESULT 26.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw_20190725_Byonic.pride.mgf.gz  PEAK 30.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_02.raw_20190725_Byonic.xlsx  OTHER 296 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw  RAW 954 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw_20190725_Byonic.mgf  PEAK 179 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw_20190725_Byonic.mzid.gz  RESULT 97.7 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw_20190725_Byonic.pride.mgf.gz  PEAK 150 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_03.raw_20190725_Byonic.xlsx  OTHER 448 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw  RAW 780 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw_20190725_Byonic.mgf  PEAK 49.2 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw_20190725_Byonic.mzid.gz  RESULT 34.4 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw_20190725_Byonic.pride.mgf.gz  PEAK 40.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw_20190725_Byonic.pride.mztab.gz  OTHER 2.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_04.raw_20190725_Byonic.xlsx  OTHER 442 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw  RAW 731 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw_20190725_Byonic.mgf  PEAK 76.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw_20190725_Byonic.mzid.gz  RESULT 48.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw_20190725_Byonic.pride.mgf.gz  PEAK 63.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw_20190725_Byonic.pride.mztab.gz  OTHER 2.9 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_05.raw_20190725_Byonic.xlsx  OTHER 535 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw  RAW 740 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw_20190725_Byonic.mgf  PEAK 57.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw_20190725_Byonic.mzid.gz  RESULT 36.0 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw_20190725_Byonic.pride.mgf.gz  PEAK 47.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw_20190725_Byonic.pride.mztab.gz  OTHER 1.6 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_06.raw_20190725_Byonic.xlsx  OTHER 324 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw  RAW 735 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw_20190725_Byonic.mgf  PEAK 43.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw_20190725_Byonic.mzid.gz  RESULT 22.5 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw_20190725_Byonic.pride.mgf.gz  PEAK 36.0 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw_20190725_Byonic.pride.mztab.gz  OTHER 957 KB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_07.raw_20190725_Byonic.xlsx  OTHER 234 KB  View  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw  RAW 792 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw_20190725_Byonic.mgf  PEAK 57.1 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw_20190725_Byonic.mzid.gz  RESULT 27.3 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw_20190725_Byonic.pride.mgf.gz  PEAK 47.4 MB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw_20190725_Byonic.pride.mztab.gz  OTHER 802 KB  FTP Aspera
+161118_NMoonie_Jackson_6327_RalGDS_08.raw_20190725_Byonic.xlsx  OTHER 223 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw  RAW 846 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw_20190817_Byonic.mgf  PEAK 183 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw_20190817_Byonic.mzid.gz  RESULT 79.3 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw_20190817_Byonic.pride.mgf.gz  PEAK 146 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.2 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_01.raw_20190817_Byonic.xlsx  OTHER 405 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw  RAW 815 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw_20190817_Byonic.mgf  PEAK 167 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw_20190817_Byonic.mzid.gz  RESULT 75.5 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw_20190817_Byonic.pride.mgf.gz  PEAK 133 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.9 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_02.raw_20190817_Byonic.xlsx  OTHER 481 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw  RAW 883 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw_20190817_Byonic.mgf  PEAK 206 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw_20190817_Byonic.mzid.gz  RESULT 93.0 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw_20190817_Byonic.pride.mgf.gz  PEAK 165 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw_20190817_Byonic.pride.mztab.gz  OTHER 6.6 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_03.raw_20190817_Byonic.xlsx  OTHER 878 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw  RAW 949 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw_20190817_Byonic.mgf  PEAK 282 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw_20190817_Byonic.mzid.gz  RESULT 111 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw_20190817_Byonic.pride.mgf.gz  PEAK 228 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw_20190817_Byonic.pride.mztab.gz  OTHER 7.0 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_04.raw_20190817_Byonic.xlsx  OTHER 1.0 MB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw  RAW 870 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw_20190817_Byonic.mgf  PEAK 205 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw_20190817_Byonic.mzid.gz  RESULT 91.5 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw_20190817_Byonic.pride.mgf.gz  PEAK 164 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw_20190817_Byonic.pride.mztab.gz  OTHER 5.9 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_05.raw_20190817_Byonic.xlsx  OTHER 689 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw  RAW 889 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw_20190817_Byonic.mgf  PEAK 241 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw_20190817_Byonic.mzid.gz  RESULT 99.5 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw_20190817_Byonic.pride.mgf.gz  PEAK 194 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw_20190817_Byonic.pride.mztab.gz  OTHER 7.9 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_06.raw_20190817_Byonic.xlsx  OTHER 543 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw  RAW 804 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw_20190817_Byonic.mgf  PEAK 145 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw_20190817_Byonic.mzid.gz  RESULT 62.8 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw_20190817_Byonic.pride.mgf.gz  PEAK 115 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw_20190817_Byonic.pride.mztab.gz  OTHER 4.9 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_07.raw_20190817_Byonic.xlsx  OTHER 339 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw  RAW 841 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw_20190817_Byonic.mgf  PEAK 216 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw_20190817_Byonic.mzid.gz  RESULT 72.9 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw_20190817_Byonic.pride.mgf.gz  PEAK 174 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.0 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_08.raw_20190817_Byonic.xlsx  OTHER 252 KB  View  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw  RAW 247 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw_20190817_Byonic.mgf  PEAK 63.6 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw_20190817_Byonic.mzid.gz  RESULT 43.3 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw_20190817_Byonic.pride.mgf.gz  PEAK 51.6 MB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw_20190817_Byonic.pride.mztab.gz  OTHER 448 KB  FTP Aspera
+170222_NMooney_6595_Rap1AGTP_PreBlank.raw_20190817_Byonic.xlsx  OTHER 144 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw  RAW 837 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw_20190817_Byonic.mgf  PEAK 185 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw_20190817_Byonic.mzid.gz  RESULT 77.9 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw_20190817_Byonic.pride.mgf.gz  PEAK 148 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw_20190817_Byonic.pride.mztab.gz  OTHER 1.4 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_01.raw_20190817_Byonic.xlsx  OTHER 325 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw  RAW 809 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw_20190817_Byonic.mgf  PEAK 161 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw_20190817_Byonic.mzid.gz  RESULT 70.9 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw_20190817_Byonic.pride.mgf.gz  PEAK 129 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw_20190817_Byonic.pride.mztab.gz  OTHER 1.7 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_02.raw_20190817_Byonic.xlsx  OTHER 310 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw  RAW 822 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw_20190817_Byonic.mgf  PEAK 168 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw_20190817_Byonic.mzid.gz  RESULT 76.6 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw_20190817_Byonic.pride.mgf.gz  PEAK 135 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw_20190817_Byonic.pride.mztab.gz  OTHER 3.3 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_03.raw_20190817_Byonic.xlsx  OTHER 479 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw  RAW 823 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw_20190817_Byonic.mgf  PEAK 195 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw_20190817_Byonic.mzid.gz  RESULT 85.6 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw_20190817_Byonic.pride.mgf.gz  PEAK 157 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw_20190817_Byonic.pride.mztab.gz  OTHER 4.5 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_04.raw_20190817_Byonic.xlsx  OTHER 680 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw  RAW 808 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw_20190817_Byonic.mgf  PEAK 158 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw_20190817_Byonic.mzid.gz  RESULT 70.5 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw_20190817_Byonic.pride.mgf.gz  PEAK 126 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw_20190817_Byonic.pride.mztab.gz  OTHER 3.7 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_05.raw_20190817_Byonic.xlsx  OTHER 474 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw  RAW 847 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw_20190817_Byonic.mgf  PEAK 205 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw_20190817_Byonic.mzid.gz  RESULT 87.2 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw_20190817_Byonic.pride.mgf.gz  PEAK 165 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw_20190817_Byonic.pride.mztab.gz  OTHER 4.8 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_06.raw_20190817_Byonic.xlsx  OTHER 509 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw  RAW 800 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw_20190817_Byonic.mgf  PEAK 152 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw_20190817_Byonic.mzid.gz  RESULT 64.6 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw_20190817_Byonic.pride.mgf.gz  PEAK 121 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw_20190817_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_07.raw_20190817_Byonic.xlsx  OTHER 322 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw  RAW 852 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw_20190817_Byonic.mgf  PEAK 231 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw_20190817_Byonic.mzid.gz  RESULT 67.3 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw_20190817_Byonic.pride.mgf.gz  PEAK 186 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw_20190817_Byonic.pride.mztab.gz  OTHER 1.2 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_08.raw_20190817_Byonic.xlsx  OTHER 224 KB  View  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw  RAW 265 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw_20190817_Byonic.mgf  PEAK 74.1 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw_20190817_Byonic.mzid.gz  RESULT 47.6 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw_20190817_Byonic.pride.mgf.gz  PEAK 60.4 MB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw_20190817_Byonic.pride.mztab.gz  OTHER 509 KB  FTP Aspera
+170222_NMooney_6596_Rap1AGDP_PreBlank.raw_20190817_Byonic.xlsx  OTHER 157 KB  View  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw  RAW 227 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw_20190725_Byonic.mgf  PEAK 15.8 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw_20190725_Byonic.mzid.gz  RESULT 14.9 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw_20190725_Byonic.pride.mgf.gz  PEAK 13.1 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw_20190725_Byonic.pride.mztab.gz  OTHER 597 KB  FTP Aspera
+170316_Blank_Pre_NMooney_6641.raw_20190725_Byonic.xlsx  OTHER 126 KB  View  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw  RAW 225 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw_20190725_Byonic.mgf  PEAK 15.8 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw_20190725_Byonic.mzid.gz  RESULT 13.0 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw_20190725_Byonic.pride.mgf.gz  PEAK 13.1 MB  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw_20190725_Byonic.pride.mztab.gz  OTHER 622 KB  FTP Aspera
+170316_Blank_Pre_NMooney_6642.raw_20190725_Byonic.xlsx  OTHER 164 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw  RAW 720 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw_20190725_Byonic.mgf  PEAK 154 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw_20190725_Byonic.mzid.gz  RESULT 90.6 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw_20190725_Byonic.pride.mgf.gz  PEAK 127 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw_20190725_Byonic.pride.mztab.gz  OTHER 3.8 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM1.raw_20190725_Byonic.xlsx  OTHER 726 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw  RAW 655 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw_20190725_Byonic.mgf  PEAK 145 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw_20190725_Byonic.mzid.gz  RESULT 92.2 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw_20190725_Byonic.pride.mgf.gz  PEAK 120 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw_20190725_Byonic.pride.mztab.gz  OTHER 6.6 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM2.raw_20190725_Byonic.xlsx  OTHER 929 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw  RAW 655 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw_20190725_Byonic.mgf  PEAK 165 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw_20190725_Byonic.mzid.gz  RESULT 102 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw_20190725_Byonic.pride.mgf.gz  PEAK 136 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw_20190725_Byonic.pride.mztab.gz  OTHER 9.4 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM3.raw_20190725_Byonic.xlsx  OTHER 1.1 MB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw  RAW 686 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw_20190725_Byonic.mgf  PEAK 157 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw_20190725_Byonic.mzid.gz  RESULT 94.7 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw_20190725_Byonic.pride.mgf.gz  PEAK 129 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw_20190725_Byonic.pride.mztab.gz  OTHER 9.5 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM4.raw_20190725_Byonic.xlsx  OTHER 1.0 MB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw  RAW 649 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw_20190725_Byonic.mgf  PEAK 164 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw_20190725_Byonic.mzid.gz  RESULT 95.8 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw_20190725_Byonic.pride.mgf.gz  PEAK 136 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw_20190725_Byonic.pride.mztab.gz  OTHER 8.4 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM5.raw_20190725_Byonic.xlsx  OTHER 747 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw  RAW 655 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw_20190725_Byonic.mgf  PEAK 152 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw_20190725_Byonic.mzid.gz  RESULT 84.4 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw_20190725_Byonic.pride.mgf.gz  PEAK 127 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw_20190725_Byonic.pride.mztab.gz  OTHER 3.0 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM6.raw_20190725_Byonic.xlsx  OTHER 470 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw  RAW 777 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw_20190725_Byonic.mgf  PEAK 159 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw_20190725_Byonic.mzid.gz  RESULT 83.2 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw_20190725_Byonic.pride.mgf.gz  PEAK 131 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw_20190725_Byonic.pride.mztab.gz  OTHER 4.0 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM7.raw_20190725_Byonic.xlsx  OTHER 567 KB  View  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw  RAW 810 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw_20190725_Byonic.mgf  PEAK 142 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw_20190725_Byonic.mzid.gz  RESULT 76.6 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw_20190725_Byonic.pride.mgf.gz  PEAK 117 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw_20190725_Byonic.pride.mztab.gz  OTHER 2.6 MB  FTP Aspera
+170316_NMooney_Jackson_6641_2B_G12D_NM8.raw_20190725_Byonic.xlsx  OTHER 359 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw  RAW 782 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw_20190725_Byonic.mgf  PEAK 138 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw_20190725_Byonic.mzid.gz  RESULT 81.6 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw_20190725_Byonic.pride.mgf.gz  PEAK 113 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw_20190725_Byonic.pride.mztab.gz  OTHER 2.8 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM1.raw_20190725_Byonic.xlsx  OTHER 474 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw  RAW 831 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw_20190725_Byonic.mgf  PEAK 131 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw_20190725_Byonic.mzid.gz  RESULT 81.0 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw_20190725_Byonic.pride.mgf.gz  PEAK 108 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw_20190725_Byonic.pride.mztab.gz  OTHER 4.5 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM2.raw_20190725_Byonic.xlsx  OTHER 672 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw  RAW 773 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw_20190725_Byonic.mgf  PEAK 150 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw_20190725_Byonic.mzid.gz  RESULT 92.5 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw_20190725_Byonic.pride.mgf.gz  PEAK 123 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw_20190725_Byonic.pride.mztab.gz  OTHER 8.6 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM3.raw_20190725_Byonic.xlsx  OTHER 912 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw  RAW 704 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw_20190725_Byonic.mgf  PEAK 147 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw_20190725_Byonic.mzid.gz  RESULT 91.0 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw_20190725_Byonic.pride.mgf.gz  PEAK 121 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw_20190725_Byonic.pride.mztab.gz  OTHER 7.6 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM4.raw_20190725_Byonic.xlsx  OTHER 942 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw  RAW 630 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw_20190725_Byonic.mgf  PEAK 143 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw_20190725_Byonic.mzid.gz  RESULT 88.1 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw_20190725_Byonic.pride.mgf.gz  PEAK 118 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw_20190725_Byonic.pride.mztab.gz  OTHER 7.7 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM5.raw_20190725_Byonic.xlsx  OTHER 753 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw  RAW 703 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw_20190725_Byonic.mgf  PEAK 200 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw_20190725_Byonic.mzid.gz  RESULT 115 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw_20190725_Byonic.pride.mgf.gz  PEAK 168 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw_20190725_Byonic.pride.mztab.gz  OTHER 6.3 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM6.raw_20190725_Byonic.xlsx  OTHER 1.1 MB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw  RAW 787 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw_20190725_Byonic.mgf  PEAK 168 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw_20190725_Byonic.mzid.gz  RESULT 89.3 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw_20190725_Byonic.pride.mgf.gz  PEAK 139 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw_20190725_Byonic.pride.mztab.gz  OTHER 4.0 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM7.raw_20190725_Byonic.xlsx  OTHER 762 KB  View  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw  RAW 794 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw_20190725_Byonic.mgf  PEAK 145 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw_20190725_Byonic.mzid.gz  RESULT 77.6 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw_20190725_Byonic.pride.mgf.gz  PEAK 120 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw_20190725_Byonic.pride.mztab.gz  OTHER 2.7 MB  FTP Aspera
+170316_NMooney_Jackson_6642_2B_S17N_NM8.raw_20190725_Byonic.xlsx  OTHER 346 KB  View  FTP Aspera
+all_files.txt  OTHER 133 KB  View  FTP Aspera
+PXD015485_community_annotated.sdrf.tsv  EXPERIMENTAL DESIGN 253 KB  View  FTP Aspera
+Filter by file name All types 
+Name  Type
+
+Size
+
+Download
+
+This website requires cookies, and the limited processing of your personal data in order to function. By using the site you are agreeing to this as
+outlined in our Privacy Notice and Terms of Use.
+I agree, dismiss this banner
+H EMBL-EBI ( Services ) Research t Training i About us Hinxton 1

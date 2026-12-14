@@ -87,18 +87,19 @@ The original design and reference predictions are retained. The second stage add
 | Diagnostic | Main result | Output |
 |---|---|---|
 | Known-partner coverage | 51 mapped human physical partners; 11 GDP / 7 GTP measured after audit, 2 / 2 selected, 1 / 1 complete-model eligible | [Recall](results/biology/a549_known_partner_recall.csv) |
-| Panel-only selection | One observed per state versus conditional permutation means 4.204 / 2.204; no excess under this null | [Permutation](results/biology/a549_only_selection_permutation.csv) |
+| f.2 · Перемешивание готовых отборов | Fixed RAP2B labels, shuffled comparator calls. One observed panel-only selection per state versus means of 4.204 GDP and 2.204 GTP. | [Summary](results/biology/a549_only_selection_permutation.csv) · [Draws](results/biology/a549_only_selection_permutation_draws.csv) |
+| f.2 · Numerical signal permutation | Recomputed q values for all four baits in each draw. Mean panel-only counts were 1.092 GDP and 0.393 GTP. | [Reconstruction](results/biology/a549_kelly_fdr_reconstruction.csv) · [Summary](results/biology/a549_signal_selection_permutation.csv) · [Draws](results/biology/a549_signal_selection_permutation_draws.csv) |
 | Family sharing | GDP 4/5, exact 95% CI 0.284–0.995; GTP 2/3, CI 0.094–0.992 | [Intervals](results/biology/a549_family_sharing_summary.csv) |
 | Background thresholds | Integrated candidate classifications unchanged under the specified panel-only rule at 5%, 10% and 20% | [Sensitivity](results/biology/a549_verdict_threshold_sensitivity.csv) |
 | Conditional median regression | MAE 0.2985 complete and 0.2502 extended; no established advantage over Ridge | [Quantile regression](results/metrics/a549_quantile_regression.csv) |
-| Held-out R² | Ridge 0.6163 complete, 0.5859 extended | [Comparison](results/metrics/a549_model_comparison.csv) |
+| f.6 · Held-out R² | Pooled Ridge R² was 0.6163 complete and 0.5859 extended. Median regression R² in GDP / GTP was 0.5673 / 0.6039 complete and 0.5834 / 0.5728 extended. | [Comparison](results/metrics/a549_model_comparison.csv) · [By state](results/metrics/a549_oof_r2_by_state.csv) · [Predictions](results/models/a549_quantile_regression_predictions.csv) |
 | Individual comparators | RAP2A is strongest; Ridge MAE 0.3008 with state and 0.2955 without state | [Single comparator](results/feature_analysis/a549_single_comparator_metrics.csv) |
 | Planning simulation | First tested size reaching 80% conditional power: 384 genes (~497 rows) for ΔMAE = −0.017; 449 genes/581 rows available | [Power](results/metrics/a549_sample_size_power.csv) |
-| Extreme-point sensitivity | Extended ΔMAE remains negative under tested row/gene deletions of fixed predictions | [Deletion diagnostic](results/metrics/a549_outlier_sensitivity.csv) |
+| f.9 · Extreme errors | Ridge had lower MAE at 3 of 11 cumulative removal steps on complete cases and all 11 on extended data. | [Individual deletions](results/metrics/a549_outlier_sensitivity.csv) · [Cumulative results](results/metrics/a549_cumulative_outlier_sensitivity.csv) · [Plot](results/figures/a549_cumulative_outlier_sensitivity.png) |
 | Coverage | RAP1B missing for 683/728 valid GTP target observations, sole missing comparator in 314 | [Coverage](results/audit/a549_bait_state_coverage.csv) |
 | Scale and exclusions | Training-centered median MAE 0.2905 / 0.2643; strong excluded signals retained in a diagnostic table | [Scale](results/audit/a549_bait_scale_summary.csv), [Top excluded](results/audit/a549_top_excluded.csv) |
 | Paired state contrasts | All 437 paired target genes: mean +0.2127, 70.94% positive; complete paired subset: mean −0.1822, 32.26% positive | [Distribution](results/biology/a549_state_delta_distribution.csv) |
-| Continuous background | Median/background q90 have little pooled linear association with Ridge residuals | [Background](results/biology/a549_background_values_correlations.csv) |
+| f.14 · Continuous background | Three of 16 state categories changed under the 90th percentile rule. Every state passing primary FDR kept its category. | [State decisions](results/biology/a549_continuous_background_verdict_sensitivity.csv) · [Correlations](results/biology/a549_background_values_correlations.csv) |
 | HEK293 model | Separately trained single-comparator Ridge, 80 genes: MAE 0.2380, R² 0.0971 | [Model](results/metrics/hek293_two_bait_model.csv) |
 | Cross-context overlap | Jaccard 0.0228 for full unique-record lists; 0.1500 among jointly assessable genes | [Overlap](results/biology/a549_hek293_selection_overlap.csv) |
 | Empirical background-tail check | 767 GDP and 728 GTP observations; no BH-adjusted q ≤ 0.05; minimum q 0.1987 / 0.0546 | [Empirical summary](results/biology/a549_empirical_background_summary.csv) |
@@ -108,9 +109,33 @@ The original design and reference predictions are retained. The second stage add
   <img src="results/figures/a549_state_delta_distribution.png" alt="Distribution of paired RAP2B nucleotide-state contrasts" width="650">
 </p>
 
-Coverage is limited: non-detection does not establish absence. Permutation tests condition on the published selection counts rather than simulating experimental noise. Power and deletion diagnostics are conditional on fixed OOF predictions. Continuous background analysis is diagnostic, not a fully refitted integrated-verdict system. HEK293 fits are separate, not external transfer validation.
+**Panel-only selection.** The panel covers 98 GDP and 36 GTP genes with four valid FDR values. The first test holds the selection counts fixed. The second shuffles the observed signals within each bait and state, preserves missing cells and recomputes FDR for every draw. On the original data all 5,187 decisions matched at q ≤ 0.05. Neither test models experimental noise.
 
-**Alternative scoring.** SAINTexpress was investigated using PRIDE [PXD015485](https://www.ebi.ac.uk/pride/archive/projects/PXD015485). Byonic spectral counts are available, but a verified mapping of A549 purifications, fractions and appropriate negative controls was not established. The implemented empirical upper-tail test uses Kelly's published background arrays (116 values per tested observation) with plus-one correction and state-wise BH adjustment. Its minimum attainable p is 1/117; exchangeability and formal FDR control under this design are not established. It is not SAINTexpress and is not independent validation. The original published FDR remains the primary criterion.
+| State | Observed RAP2B-only | Simulated count, central 95% | P(count ≥ 1), plus-one | CTNNA1 only | ANXA1 only |
+|---|---|---|---|---|---|
+| GDP | CTNNA1 | 0–3 | 0.689 | 43/1,000 | 10/1,000 |
+| GTP | ANXA1 | 0–2 | 0.335 | Outside panel | 21/1,000 |
+
+Candidate counts refer to the numerical test. These post-hoc frequencies do not estimate the probability that a particular biological interaction is false.
+
+**Prediction stability.** Both checks use fixed out-of-fold predictions. Median regression estimates the conditional median. The deletion check compares Ridge with the row-wise median of available comparator signals. Rank rows once in each dataset by the larger absolute error and drop the first 0–10 rows from both methods. In complete cases Ridge wins at 0, 5 and 6 deletions only. In extended data MAE(Ridge) − MAE(median) stays between −0.01677 and −0.01514.
+
+**State categories.** A signal above its background 90th percentile keeps its starting category. A signal at or below it receives the background-limited label. ANXA1 GDP (−0.3111), CALML3 GDP (−0.3421) and CALML5 GTP (−0.6186) all started below the required level of evidence for selection. CALML3 GTP lacks a measurement. Positive contrasts alone cannot establish an interaction. The gene-level assessment remains available separately.
+
+### SAINTexpress-int sensitivity analysis (f.17)
+
+We ran the [Windows SAINTexpress-int 3.6 executable](https://sourceforge.net/projects/saint-apms/files/) separately for GDP and GTP. The published per-gene log10 NSAF signals and 116 background values were converted to linear NSAF. **This is a nonstandard use of the intensity model.** NSAF is derived from spectral counts. The source provides neither measured MS1 intensities nor verified matched control and replicate identities for this analysis. The background positions represent each gene’s reference distribution. We did not use instrument blanks as controls, duplicate the single Luciferase experiment or infer raw counts.
+
+| State | Full fit, BFDR ≤ 0.05 | Retained rows | Kelly q ≤ 0.05 | SAINT BFDR ≤ 0.05 on retained rows | Both | Refit on retained rows only |
+|---|---:|---:|---:|---:|---:|---:|
+| GDP | 4/799 | 767 | 43 | 3 | 3 | 2 |
+| GTP | 755/755 | 728 | 217 | 728 | 217 | 728 |
+
+In GDP, RAP1GDS1, TNNI1 and RHOA passed after audit. Refitting on retained rows moved RHOA above the cutoff (0.049 to 0.094). CTNNA1 GDP had BFDR 0.464. In GTP **every row passed**, including ANXA1. This cutoff cannot prioritize GTP candidates. Reordering background values independently within genes left the printed scores and BFDR unchanged. This check does not validate the controls. BFDR is reported to three decimal places by the program.
+
+The original Kelly FDR remains primary. A spectral-count SAINTexpress-spc analysis remains unresolved because [PRIDE PXD015485](https://www.ebi.ac.uk/pride/archive/projects/PXD015485) does not establish a verified mapping of purifications, gel fractions and matched negative controls for this comparison. The empirical tail check above uses separate BH-adjusted probabilities and produced no selections in either state.
+
+[State summary](results/biology/a549_saint_int_summary.csv) · [Audited comparisons](results/biology/a549_saint_int_comparison.csv) · [Eight candidates](results/biology/a549_saint_int_candidates.csv) · [Native outputs and input hashes](data/saint_int_3_6.zip)
 
 **Enrichment.** [g:Profiler](https://biit.cs.ut.ee/gprofiler/) was queried using distinct genes selected at q ≤ 0.10 against measured genes with valid signal and FDR in each corresponding population. The custom-background g:SCS analysis found membrane-associated cellular components, particularly organelle and endoplasmic reticulum membranes, but no significant GO biological processes, molecular functions or Reactome pathways. Overlapping terms do not establish pathway activation. Exact requests and complete responses are frozen in the API cache and manifest.
 
@@ -208,7 +233,7 @@ The original reference datasets were obtained on 2026-12-05. Later g:Profiler AP
 
 ## Reproducibility
 
-**Historical verification:** the first validation stage passed clean reproduction on 2026-12-07 with 31 manifest inputs. The second post-hoc stage has saved notebook outputs. A complete clean-directory run is required to verify the expanded version; the [execution log](results/reproduction_log.txt) records the actual verification status. A PASS covering the original 31 inputs alone does not verify stage f.
+**The supplied Codex clean-reproduction log records PASS on 14 December 2026 (native executable and reference comparison).** The [execution log](results/reproduction_log.txt) covers the revised notebook through f.19. The run verified 35 manifest entries, matched 152 CSV tables, 3 JSON files and 2 Markdown files, and regenerated 10 nonempty figures. The comparison does not test pixel equality.
 
 From the project root, using the configured Python environment:
 
@@ -218,11 +243,20 @@ python reproduce.py
 
 On Windows, the equivalent is `.\.venv\Scripts\python.exe reproduce.py`; on Linux/macOS, `.venv/bin/python reproduce.py`.
 
-For the second stage, execute the complete notebook once to populate the three g:Profiler snapshots and register them in the manifest. Retain all original manifest rows, the updated API log and new result tables; remove any superseded SAINT placeholder CSV. The script verifies input sizes and hashes, stages inputs in a fresh directory, blocks uncached GET and POST requests, executes the notebook using frozen API responses, checks output file sets, compares CSVs numerically (`rtol=1e-9`, `atol=1e-15`) and compares JSON/Markdown content. Figures are checked for existence and nonzero size, not pixel equality. The API log's `cached` column is handled separately.
+The manifest covers six original data files, 28 cached API responses including three g:Profiler snapshots, and one archive of native SAINTexpress-int outputs. The script checks file sizes and SHA-256 hashes, stages inputs in a fresh directory, blocks uncached GET and POST requests and runs the notebook. It checks the output file set and required files, compares CSVs numerically (`rtol=1e-9`, `atol=1e-15`) and compares JSON and Markdown content. It verifies API cache usage separately.
+
+**Replay modes for f.17.** By default the notebook rebuilds and checks the 18 SAINT input files against their SHA-256 hashes and reads six saved native result tables. To rerun all six fits, extract [SAINTexpress_v3.6_Win64_binaries.zip](https://sourceforge.net/projects/saint-apms/files/SAINTexpress_v3.6_Win64_binaries.zip/download) on Windows. Set the following variable in the shell that launches the notebook or reproduction script. Adjust the executable path to match the installation.
+
+```powershell
+$env:SAINTEXPRESS_INT = (Resolve-Path .\saint\SAINTexpress-int.exe).Path
+python reproduce.py
+```
+
+The notebook checks executable SHA-256 `14f95d552651a7348ca7eddafd9490b6b4eeabb64156b3aa99d702cee32ebaf9`, runs `SAINTexpress-int.exe -L116 -R1 inter.txt prey.txt bait.txt` in separate temporary directories and compares each complete parsed list.txt table with its archived counterpart. The Codex update package includes a copy at `saint/SAINTexpress-int.exe` and the downloaded distribution in `saint/`. The executable is optional for archived-result replay.
 
 A new output directory can be specified with `python reproduce.py --out reproduced/check-01`. The directory must not already exist. Preserve the reference outputs in `results/` and `data/processed/`. The Random Forest reference uses `rf_n_jobs = 1`. Reproduction verifies agreement under the script's criteria in the tested environment; it does not rebuild the report or presentation.
 
-See the [archived execution log](results/reproduction_log.txt). After the expanded pipeline passes, replace this log with the new clean-run log.
+For a future revision, retain the previous log until a new clean run passes.
 
 ## Repository structure
 
@@ -236,14 +270,13 @@ See the [archived execution log](results/reproduction_log.txt). After the expand
 ├── assistance_log.md         # Author and LLM contributions
 ├── data/                     # Raw and processed data
 ├── results/                  # Metrics, predictions, evidence and figures
-├── report/                   # Research report
-└── presentation/             # Presentation materials
+└── report/                   # Research report
 ```
 
 ### Research documents
 
 - [Research report](report/rap2b_report.pdf), updated to cover both post-hoc stages.
-- [Presentation](presentation/rap2b_presentation.pdf), prepared for the earlier defense; the notebook and current report include the subsequent analyses.
+- The earlier presentation predates the additional analyses. The updated research report includes the state-specific results and sensitivity analyses in Appendix B.
 
 ### Selected outputs
 

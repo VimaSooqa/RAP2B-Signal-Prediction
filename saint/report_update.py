@@ -1,0 +1,35 @@
+from pathlib import Path
+src=Path('report.py').read_text(encoding='utf8')
+src=src.replace('if i==7:', 'if i>=7:').replace('34 frozen inputs','35 frozen inputs').replace('149 CSV tables','152 CSV tables').replace('SAINTexpress was not run.', 'Appendix C reports the separate SAINTexpress-int analysis.')
+src=src.replace("head(143,", """replace(4,'SAINTexpress was investigated',438.5,'The empirical upper-tail test counts background values at least as large as the observed signal. Add one to the count and divide by 117, then adjust by Benjamini–Hochberg within each state. Exchangeability is unverified. A separate SAINTexpress-int analysis used linear NSAF as an intensity proxy (Appendix C). The BFDR threshold selected every GTP observation, so it cannot prioritize candidates in that state.',6)
+replace(4,'Table 8. Empirical',287.5,'Table 8. Empirical tail test. The minimum attainable p is 1/117. The BH adjustment here is separate from the SAINTexpress BFDR in Appendix C.',2)
+head(143,""")
+src=src.replace('w.write(out)',"""begin()
+c.setStrokeColor(HexColor('#C2CDD6'))
+c.line(43,806,552,806)
+label(43,814,'RAP2B signal prediction',8,'S',muted)
+label(552,814,'AI in Omics',8,'S',muted,True)
+label(552,28,'8',8,'S',muted,True)
+label(49,771,'Appendix C. SAINTexpress-int sensitivity analysis',16,'B',navy)
+head(742,'C1. Inputs and interpretation')
+par(723,'We ran SAINTexpress-int 3.6 for Windows separately for GDP and GTP. The published table provides one summarized RAP2B measurement per prey and state. We transformed each log10 NSAF value back to linear NSAF for both the target and its 116 background values. The intensity model normally uses MS1 intensities. NSAF is a spectral-count-derived proxy, so these results are exploratory.',6)
+par(644,'Each background position represents one entry in a gene’s reference distribution. Matched A549 control identities could not be verified [1, 5]. We neither counted gel slices as biological replicates nor used instrument blanks as controls. The data did not support a matched spectral-count analysis with SAINTexpress-spc.',5)
+head(573,'C2. How many records passed at the 0.05 threshold?')
+table(556,[57,88,92,82,76,102],[['State','Full INT fit','After audit','Kelly only','Both','INT only'],['GDP','4 / 799','3 / 767','40','3','0'],['GTP','755 / 755','728 / 728','0','217','511']])
+par(484,'Table C1. Full and retained INT calls use the BFDR from the full state fit. The last three columns compare Kelly q and reported BFDR on the same retained observations. In GDP, 724 rows passed neither threshold.',2,8.4,11)
+par(448,'In GDP, RAP1GDS1, TNNI1 and RHOA passed after audit. A separate fit restricted to retained observations moved RHOA from BFDR 0.049 to 0.094. In GTP, all retained rows passed in both fits. Even the largest printed GTP BFDR in the full fit was 0.002. This cutoff offers no discrimination for ANXA1 or any other GTP candidate.',5)
+head(375,'C3. Candidate results from the full state fits')
+rows=[['Gene','GDP score','GDP BFDR','GTP score','GTP BFDR']]
+with open('project/results/biology/a549_saint_int_candidates.csv',encoding='utf-8') as file:
+    records={(r['gene'],r['state']):r for r in csv.DictReader(file)}
+for gene in dict.fromkeys(k[0] for k in records):
+    vals=[records[gene,s][k] for s in ['GDP','GTP'] for k in ['SaintScore','BFDR']]
+    rows.append([gene]+[format(float(v),'.3f') if v else '—' for v in vals])
+table(358,[103,95,101,96,102],rows)
+par(172,'Table C2. Score denotes SaintScore. The executable prints three decimal places. A printed 0.000 reflects rounding. CALML3 GTP was unavailable. No candidate was promoted on this evidence.',2,8.4,11)
+par(136,'We ran the native executable with -L116 -R1. Independently reordering background entries within each prey left the printed scores and BFDR unchanged. This check addresses column order only. We retain the original Kelly FDR as the primary criterion.',4)
+label(49,73,'Software and data: SAINTexpress 3.6 (SourceForge, saint-apms), Kelly et al. [1], Supplementary Table 2.',8.1,'S',muted)
+label(49,59,'Notebook section f.17 contains all input transformations and comparisons for the six runs.',8.1,'S',muted)
+end(8)
+w.write(out)""")
+Path('report_saint.py').write_text(src,encoding='utf8')

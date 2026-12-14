@@ -1,0 +1,7 @@
+row_type,gene,state,universe_genes,observed_only,null_mean_only,null_q025,null_q975,p_count_ge_observed,p_count_le_observed,permutations,seed,assessable_in_panel,observed_candidate_only,candidate_only_frequency,candidate_target_selected_frequency,candidate_only_given_target_selected
+State summary,,GDP,98,1,1.092,0.0,3.0,0.6893106893106893,0.6973026973026973,1000,2027,,,,,
+Candidate,CTNNA1,GDP,98,1,1.092,0.0,3.0,0.6893106893106893,0.6973026973026973,1000,2027,True,True,0.043,0.092,0.4673913043478261
+Candidate,ANXA1,GDP,98,1,1.092,0.0,3.0,0.6893106893106893,0.6973026973026973,1000,2027,True,False,0.01,0.014,0.7142857142857143
+State summary,,GTP,36,1,0.393,0.0,2.0,0.33466533466533466,0.9460539460539461,1000,2027,,,,,
+Candidate,CTNNA1,GTP,36,1,0.393,0.0,2.0,0.33466533466533466,0.9460539460539461,1000,2027,False,,,,
+Candidate,ANXA1,GTP,36,1,0.393,0.0,2.0,0.33466533466533466,0.9460539460539461,1000,2027,True,True,0.021,0.024,0.875

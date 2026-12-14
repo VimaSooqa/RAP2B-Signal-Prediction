@@ -1,0 +1,3495 @@
+SUPPLEMENTARY METHODS
+ 
+Plasmids
+ 
+The following plasmids were obtained from Harvard PlasmID database: pENTR RalGDS
+ 
+(HsCD00432064), pENTR RGL1 (HsCD00379137), pDONR221-RIN1 (HsCD00045692),
+ 
+pENTR201-RAP1B (HsCD00082137), pENTR201-RAP1A (HsCD00295731) ,
+ 
+pENTR221-RAP1B (HsCD00043785),  and pENTR221 RAP1A (HsCD00296265).  The
+ 
+following others were obtained from the National Cancer Institute Ras Initiative : pENTR255
+ 
+Hs.ARAF (R207-E27), pENTR255 Hs.BRAF (R702-E23), pENTR255 Hs.RAF1 (R702-E25),
+ 
+pENTR255 Hs.KRAS4b (R750-E01), and  pENTR255 Hs.KRAS4b G12D (R750-E05). The
+ 
+following plasmids were purchased from Genecopoeia : pDONR-RASGRF2 (GC-T8450),
+ 
+pDONR-RGL2 (GC-T1877-B), pDONR-RADIL (GC-Z3297), pDONR-RASIP1 (GC-Z1591). The
+ 
+following were purchased from Invitrogen: pENTR221 HRas (IOH39420), and pENTR 221
+ 
+NRAS (IOH1768).  Cassettes from the above donor vectors were cloned into destination
+ 
+cassettes by the Gateway method as described
+​
+(1)
+​
+.
+ 
+RADIL-RA Subcloning and Mutagenesis
+ 
+The RADIL RA domain was amplified from pCS2/6xMYC-RADIL using the primers
+ 
+5’-GGGGACAAGTTTGTACAAAAAAGCAGGCTTAATGGACCCCGCCGAGCTCTCC-3’ and
+ 
+5’-GGGGACCACTTTGTACAAGAAAGCTGGGTATTACTTCGCGCGACTCCGCTG-3’. The
+ 
+R99L mutation was introduced by quickchange PCR with the primers
+ 
+5’-CCAGGGCGTACAGCTCCAGCGCC-3’ and 5’-GGCGCTGGAGCTGTACGCCCTGG-3’.
+ 
+Culture Method
+ 
+Human embryonic kidney HEK293-FlpIn cells were cultured in DMEM supplemented with 10%
+ 
+FBS, 2mM L-glutamine, 100 IU/mL of penicillin and 100μg/mL streptomycin, hereafter referred
+ 
+to as “complete DMEM”. cells and cultured in complete DMEM. All lung cancer cell lines were
+ 
+also obtained from ATCC and cultured in RPMI supplemented with 10% FBS, 2mM L-glutamine,
+ 
+100 IU/mL of penicillin and 100μg/mL streptomycin, hereafter referred to as “complete RPMI”.
+ 
+Expression of LAP constructs in HEK293 cells was induced by doxycycline (1μg/mL treatment)
+ 
+for 24 hrs. prior to harvest for AP/MS experiments. A549 cells containing a doxycycline-inducible
+ 
+shKRAS construct, and all lung cancer cells containing Cas9 expression constructs were
+ 
+cultured in 2μg/mL puromycin. NL20 cells were cultured in Ham's F12 medium (Gibco,
+ 
+#11765054) supplemented 2.7 g/L glucose (Sigma, #G8270), 1%
+ 
+penicillin–streptomycin-glutamine, 1x MEM Non-Essential Amino Acids (Gibco, #11140050), 1x
+ 
+ITSE (InVitria, #777ITS032), 10 ng/ml EGF (Humanzyme, #HZ-7012), 500 ng/ml hydrocortisone
+ 
+(Sigma, #H0888) and 4% FBS. BEAS-2B cells were grown in BEGM™ medium (Lonza,
+ 
+CC-2540B) on plates coated with 0.01 mg/mL fibronectin (Corning, #354008), 0.03 mg/mL
+ 
+bovine collagen type I (PureCol, #5005) and 0.01 mg/mL bovine serum albumin (Sigma,
+ 
+#A7030). For LAP lines, mycoplasma screening was conducted with MycoAlert (VWR) ; for
+ 
+CRISPR lines, by CellCheck (IDEXX).
+ 
+ 
+Affinity Purification / Mass Spectrometry
+ 
+ 
+Cells
+were
+cultured
+as
+previously
+described
+​
+(2)
+​
+,
+harvested,
+and
+lysed.
+Bait
+and
+prey
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+proteins
+were
+isolated
+from
+the
+lysate
+by
+tandem-affinity
+purification.
+The
+final
+eluate
+was
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+fractionated
+by
+SDS-PAGE,
+and
+proteins
+were
+extracted
+from
+gel
+slices.
+These
+proteins
+were
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+then
+prepared
+for
+LC-MS/MS
+as
+described
+​
+(2)
+and
+analyzed
+on
+an
+Orbitrap
+Fusion
+mass
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+spectrometer
+(Thermo
+Fisher).
+MS/MS
+data
+was
+compared
+to
+an
+NCBI
+Genbank
+FASTA
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+database
+containing
+all
+human
+proteomic
+isoforms
+as
+well
+as
+the
+tandem
+affinity
+bait
+construct
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+sequence
+and
+common
+contaminant
+proteins.
+Spectral
+counts
+were
+assumed
+to
+have
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+undergone
+fully
+specific
+proteolysis,
+allowing
+up
+to
+two
+missed
+cleavages
+per
+peptide.
+All
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+peptide data was filtered and presented at a 1% false discovery rate.
+ 
+ 
+AP/MS
+data
+was
+quantified
+as
+described
+​
+(3)
+​
+.
+Briefly,
+for
+individual
+genes
+whose
+products
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+were
+identified
+in
+each
+AP/MS
+sample,
+we
+assigned
+a
+normalized
+spectral
+abundance
+factor
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(NSAF)
+to
+each
+gene
+​
+(4)
+​
+.
+Using
+a
+panel
+of
+116
+other
+AP/MS
+experiments,
+we
+inferred
+expected
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+lognormal
+background
+“null”
+distributions
+for
+NSAFs
+of
+each
+gene
+using
+the
+median
+and
+scaled
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+median
+absolute
+deviation
+for
+location
+and
+scale
+parameters,
+respectively.
+Each
+experiment
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+was
+screened
+for
+correlation
+against
+each
+previous
+experiment,
+and
+highly
+correlated
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+experiments
+(Pearson’s
+r>0.7)
+were
+removed
+from
+consideration
+prior
+to
+the
+inference
+of
+each
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+gene-wise
+null
+distribution.
+For
+each
+gene-wise
+signal
+in
+an
+experimental
+dataset,
+we
+compare
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+the
+signal
+of
+products
+of
+that
+gene
+to
+its
+background
+distribution,
+and
+it
+is
+from
+this
+comparison
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+that
+​
+z
+​
+-scores
+and
+​
+p
+​
+-values
+are
+reported.
+We
+also
+conducted
+an
+experiment
+using
+renilla
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+luciferase
+as
+a
+bait
+protein,
+since
+most
+negative
+control
+experiments
+were
+not
+conducted
+in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A549
+cells.
+This
+score
+allowed
+us
+to
+identify
+proteins
+more
+highly
+expressed
+in
+A549
+cells
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+relative
+to
+orthogonal
+controls.
+For
+all
+network
+diagrams
+(such
+as
+those
+in
+​
+NDex
+​
+,
+and
+in
+Figures
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+S1
+and
+S2),
+proteins
+enriched
+in
+the
+luciferase
+experiment
+(FDR<0.1)
+were
+removed
+from
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+consideration. Data from the luciferase experiment is included in Supplementary Table 2.
+ 
+ 
+RIN1 Knockout Generation
+ 
+Clonal 
+​
+RIN1
+​
+-/-
+​
+ cells were generated as follows. Two different sgRNAs oligo duplexes
+ 
+were cloned by ligating of annealed oligo pairs
+ 
+5’-TTGGCGTCTCCTTGGAGGGCTGTTTAAGAGC-3’ and
+ 
+5’-TTAGCTCTTAAACAGCCCTCCAAGGAGACGCCAACAAG-3’ (sgRIN1-1) or
+ 
+5’-TTGGAGCCTTGATGTTGAGGGGTTTAAGAGC-3’ and
+ 
+5’-TTAGCTCTTAAACCCCTCAACATCAAGGCTCCAACAAG-3’ (sgRIN1-3). Meanwhile
+ 
+pMCB306 was digested with restriction enzymes BstXI and BlpI (New England Biosciences) per
+ 
+the manufacturer’s protocol. The linearized pMCB306 was ligated with each oligonucleotide
+ 
+duplex with T4 DNA ligase (New England Biosciences) per the manufacturer’s protocol and
+ 
+transfected into HEK293T cells (ATCC) using FuGENE6 (Fisher Scientific) alongside
+ 
+pCMV-dR8.2-dvpr and pCMV-VSV-G (Addgene). These cells were incubated at 37C for 24
+ 
+hours, when the media was replaced. After 24 further hours, the supernatant containing
+ 
+assembled lentiviral particles was incubated with H23-Cas9 cells (see above). Two days after
+ 
+infection, this medium was replaced with culture medium plus 1µg/mL blasticidin (Fisher)
+ 
+scientific, then sorted on a Sony SH800 sorter into a 96-well plate (Corning) such that only one
+ 
+cell was present in each well. After expansion of these cells, a sample of each clonal population
+ 
+was harvested. Genomic DNA was purified using a DNAEasy Kit (Qiagen), and PCR-amplified
+ 
+with primers 5’-GTGGGAGGGAGAGGGATGG-3’ and 5’-CTGGAGGTCTCTGTGGACAC-3’
+ 
+using Platinum Pfx DNA polymerase (Invitrogen) following the manufacturer’s protocol the cut
+ 
+sites of both guide RNAs are sufficiently close to each other that they could be both amplified
+ 
+and sequenced with the same primer pairs. The PCR products were then Sanger-sequenced by
+ 
+Sequetech (Mountain View, CA) using the primers 5’-AGGTCCTGAGCTGCCTGAG-3’ and
+ 
+5’-TTGAAGCTTCTCTTGAATTTCTCC-3’. Sequences were analyzed by the ICE tool from
+ 
+Synthego (Menlo Park, CA). As plotted in Figure S3A, clone 1 is derived from sgRIN1-1 and
+ 
+clones 2 and 3 are derived from sgRIN1-3.
+ 
+ 
+Macropinocytosis Assay
+ 
+Macropinocytosis
+was
+quantified
+as
+described
+​
+(5)
+​
+.
+H23
+cells
+were
+plated
+at
+10
+​
+4
+cells/well
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+in
+a
+96-well
+optical
+dish
+(Eppendorf).
+24
+hours
+after
+replating,
+media
+was
+changed
+to
+complete
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RPMI
++
+10μM
+ARS853
+(MedChemExpress)
+or
+equivalent
+volume
+DMSO
+(Sigma-Aldrich)
+and
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+incubated
+at
+37C.
+24
+hours
+later,
+media
+was
+replaced
+with
+serum-free
+RPMI
++
+10μM
+ARS853
+or
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+equivalent
+volume
+DMSO
+and
+incubated
+for
+3
+hours
+at
+37C.
+Media
+was
+then
+replaced
+with
+the
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+previous
+mixture,
+this
+time
+also
+containing
+4μM
+CellTracker
+​
+TM
+Green
+CMFDA
+(Thermo)
+and
+0.1
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+mg/mL
+TMR-Dextran
+(Life
+Technologies).
+Cells
+were
+incubated
+a
+further
+60
+minutes
+at
+37C.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cells
+were
+then
+washed
+5
+times
+with
+PBS
++
+0.5
+mM
+MgCl
+​
+2+
++
+1mM
+CaCl
+​
+2+
+(PBS++)
+then
+fixed
+in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PBS++
+with
+4%
+paraformaldehyde
+for
+10
+minutes
+at
+room
+temperature,
+then
+washed
+twice
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+again in PBS++.
+ 
+A maximum-intensity projection of green (λ
+​
+ex
+​
+=488) and red (λ
+​
+ex
+​
+=561) was calculated from
+ 
+16 focal planes. Macropinocytosis was quantified by measuring the cellular area above an
+ 
+arbitrary but consistent green threshold and the area above an arbitrary consistent red threshold
+ 
+and dividing the red area over the green area, then normalizing each quotient to the mean of the
+ 
+control/vehicle condition. In Figure 2C, bulk statistics are shown for the negative control and all
+ 
+three RIN1 knockout clones combined (n=81,71,74 for each clone).
+ 
+ 
+Scratch-Wound Assay
+ 
+The
+scratch-wound
+assay
+was
+modified
+from
+a
+described
+protocol
+​
+(6)
+​
+.2×10
+​
+5
+H23
+cells
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+were
+reverse-transfected
+with
+30
+picomoles
+siRNA.
+siRNAs
+were
+either
+a
+1:1:1
+mix
+of
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+siRADIL-6,
+-7,
+and
+-8
+or
+siGENOME
+Non-Targeting
+siRNA
+Pool
+#2
+(“siCtrl”)
+(Dharmacon/GE).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+48
+hours
+post-transfection,
+cells
+detached
+using
+EDTA,
+back-diluted
+to
+2.86×10
+​
+5
+cells/mL
+and
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+plated
+in
+a
+96-well
+ImageLock
+plate
+(Essen/Sartorius)
+previously
+coated
+with
+1μg/cm2
+bovine
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+fibronectin
+(Sigma-Aldrich).
+After
+8
+hours,
+a
+scratch
+was
+made
+in
+each
+confluent
+monolayer
+and
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+imaged
+every
+30
+minutes
+for
+60
+hours.
+Images
+were
+segmented
+using
+an
+in-house
+Python
+script
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+using
+the
+scikit-learn
+​
+(7)
+and
+scikit-image
+​
+(8)
+libraries.
+Velocity
+was
+measured
+per
+pixel
+image
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+from
+the
+second
+to
+penultimate
+timepoints.
+Each
+condition
+is
+represented
+by
+5-6
+scratches,
+but
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+> 2×10
+​
+5
+​
+ separate velocity measurements.
+ 
+ 
+Construction of single and combinatorial CRISPR library (CDKO library)
+ 
+For the single knockout CRISPR library that targets 223 genes derived from the PPI data, we
+ 
+first PCR-amplified total 3221 sgRNAs from a pooled oligo chip (Agilent). In this library, we
+ 
+included 1000 control sgRNAs (non-targeting sgRNAs with scrambled sgRNA sequences and
+ 
+“safe” sgRNAs that target non-functional regions of genomes) and 2221 sgRNAs to target 223
+ 
+genes (10 sgRNAs / gene). The PCR amplified sgRNAs were then digested by BstXI/BlpI
+ 
+restriction enzymes and ligated into a MCB320 lentiviral vector which has mU6 promoter to drive
+ 
+expression of sgRNAs and EF1a promoter to drive expression of a puromycin-T2A-mCherry
+ 
+selection marker. For the CRISPR Double Knockout (CDKO) library that targets all possible
+ 
+combinations of the 119 genes selected from the single knockout CRISPR screening, we first
+ 
+PCR-amplified two sets of sgRNAs from a pooled oligo chip (Agilent). Both sets contain identical
+ 
+sgRNAs with different cloning adapters. These sgRNAs include 40 “safe” sgRNAs and 357
+ 
+sgRNAs that target the 119 genes (3 sgRNAs / gene). For these 357 gene-targeting sgRNAs,
+ 
+we chose the best 3 sgRNAs out of 10 total sgRNAs per gene by their phenotypes in the single
+ 
+knockout CRISPR screening. We then digested one sgRNA set with BstXI and BlpI and ligated
+ 
+it into MCB320. We used Gibson assembly to ligate the other set of sgRNAs into the KHH30
+ 
+lentiviral vector, which has a hU6 promoter to drive expression of sgRNAs
+​
+(9)
+​
+. Lastly,
+ 
+hU6-sgRNA-tracrRNA cassettes in the KHH30 library were cut out by XhoI and BamHI and
+ 
+ligated into the MCB320 library, which was also cut with the same restriction enzyme pair. This
+ 
+generated the CDKO library of 157,609 sgRNA pairs. The “GI-directed” sublibrary and “Paralog”
+ 
+sublibrary were constructed in the same way. The sgRNA set for the GI-directed sublibrary
+ 
+contains 6 safe sgRNAs and 60 sgRNAs to target the 20 selected hits. The set for the Paralog
+ 
+sublibrary contains 8 Safe-sgRNAs and 72 sgRNAs to target 24 genes.
+ 
+ 
+CRISPR-Cas9 screens
+ 
+ 
+We transduced the 9 LUAD lines with a lentiviral vector that contains EF1a-driven spCas9 fused
+ 
+to a blasticidin selective marker. Cell lines that constitutively express spCas9 were then selected
+ 
+with blasticidin. For the single knockout CRISPR screen that targets the 223 genes, we infected
+ 
+the Cas9-expressing A549 cell line with the CRISPR library. For the 119×119 CDKO library,
+ 
+A549-Cas9 and H23-Cas9 were used for the screen. The GI-directed sublibrary and Paralog
+ 
+sublibrary were transduced into all 9 LUAD lines. Once cells were transduced with CRISPR
+ 
+libraries, they were grown for 3 days, and selected with puromycin for another 3 days, when
+ 
+cells infected with the library pool became over 90% mCherry positive. Aliquots of the library
+ 
+were saved in liquid nitrogen as T0 samples, while the rest were used for the screen. All the
+ 
+screens were performed at ~1,000x cell number coverage for 21 days. Genomic DNAs from
+ 
+both T0 and Day 21 samples were then isolated and frequencies of sgRNAs were counted in
+ 
+the plasmid library, T0 genomic DNA samples, and Day 21 genomic DNA samples through deep
+ 
+sequencing. All screens were carried out in two experimental replicates and phenotypes of
+ 
+sgRNAs from replicates were normalized and pooled together to calculate final phenotypes and
+ 
+genetic interaction scores.
+ 
+ 
+Deep sequencing of sgRNAs
+ 
+ 
+For each screen, genomic DNA was purified using QIAGEN Blood Maxi Kits from cells at
+ 
+~1,000x coverage. Single or double-sgRNA cassettes were amplified with two rounds of PCRs
+ 
+utilizing Herculase II Fusion Polymerase (Agilent) as previously described 
+​
+(9)
+​
+ Briefly, 10 μg of
+ 
+genomic DNA was used as template in a 100 μL PCR reaction for every ~5000 unique
+ 
+single/double-sgRNAs. Forward primers binding the 3' end of the mU6 promoter and reverse
+ 
+primers that bind to the 3’ end of a typical single or double-sgRNA cassette were used in the
+ 
+first PCR. Illumina P5, P7, and 6-bp index were incorporated into the final PCR amplicons
+ 
+through adapter primers during the second round of PCR. PCR products were then gel-purified
+ 
+and sequenced on a NextSeq 550 (Illumina). Single-sgRNA cassettes were sequenced with
+ 
+single-read sequencing protocol with single index whereas doubles-sgRNA cassettes were
+ 
+sequenced with paired-end sequencing protocol with single index. Sequencing was performed
+ 
+at ~200x read-coverage for the single knockout CRISPR library and the 119 by 119 CDKO
+ 
+library and at ~1000x read-coverage for the GI-directed sublibrary and Paralog sublibrary.
+ 
+ 
+Measurements of phenotypes and genetic interaction scores
+ 
+ 
+Growth phenotypes and genetic interaction scores (GI
+​
+T
+​
+ score) were calculated as previously
+ 
+described 
+​
+(9,10)
+​
+ In short, log
+​
+2
+​
+-fold enrichment of each single- or double-sgRNA between a
+ 
+plasmid library and a Day 21 sample is measured and adjusted by the median log
+​
+2
+​
+-fold
+ 
+enrichment of negative control sgRNAs (non-targeting sgRNAs and Safe-sgRNAs) included in a
+ 
+library. This value is then normalized by the standard deviation of all control sgRNAs included in
+ 
+the library to calculate a phenotype Z score (pZ). This normalization accounts for noise
+ 
+associated with each screen and allows pooling of data from two replicates. In the single
+ 
+CRISPR knockout library, which has 10 sgRNAs per gene, growth phenotypes of genes are
+ 
+calculated as the median phenotype of corresponding 10 sgRNAs in one experimental replicate.
+ 
+In the double knockout library, phenotypes of gene pairs are defined as the median phenotype
+ 
+of all detected double-sgRNAs. In a typical CDKO library, there are 18 double-sgRNAs per gene
+ 
+pair since each gene has three sgRNAs and there are two possible orientations for a given gene
+ 
+pair (3 x 3 x 2 = 18). To calculate phenotypes of genes or gene pairs from two experimental
+ 
+replicates, normalized phenotypes of sgRNAs from two replicates are pooled together for a
+ 
+given gene (20 total pZ scores) or for a given gene pair (36 total pZ scores) and the median
+ 
+phenotype of pooled sgRNAs are used as final phenotypes of a gene or a gene pair. In the
+ 
+single knockout CRISPR screen, we performed Mann-Whitney U (MWU) tests between the
+ 
+distribution of all single sgRNAs targeting a gene and that of all negative control sgRNAs in a
+ 
+library to calculate MWU 
+​
+p
+​
+-value of the gene. False discovery rates (FDRs) of genes are then
+ 
+estimated from these MWU 
+​
+p
+​
+-values using Benjamini-Hochberg procedure. In the double
+ 
+knockout screens, we used GI
+​
+T
+​
+ score as a statistical score of genetic interactions to account for
+ 
+both strength and consistency of genetic interactions among double-sgRNAs targeting a single
+ 
+gene pair. Briefly, we first calculated an expected phenotype of a double-sgRNA by summing
+ 
+single phenotypes of two sgRNAs in the pair. We subtracted this expected phenotype from
+ 
+observed phenotype of the double-sgRNA to calculate genetic interaction of the double-sgRNA.
+ 
+The sign of genetic interaction is re-defined in this step as follows. If the observed growth
+ 
+phenotype is more toxic than the expected phenotype, a negative sign is assigned to the
+ 
+genetic interaction. If the observed phenotype is less toxic than the expected, then a positive
+ 
+sign is assigned. To calculate genetic interaction of a given gene pair, the median genetic
+ 
+interactions of corresponding double-sgRNAs is calculated and that of non-interacting
+ 
+double-sgRNAs (any double-sgRNAs that contain at least one Safe-sgRNA) is subtracted from
+ 
+the value. This adjusted value is then normalized by the noise levels associated with the
+ 
+double-sgRNAs targeting the gene pair and the non-interacting double-sgRNAs to calculate the
+ 
+GI
+​
+T
+​
+ score of the gene pair.
+ 
+ 
+Network Diagrams
+ 
+Network diagrams were rendered in Cytoscape 
+​
+(11)
+​
+. Interactive network diagrams are available
+ 
+at NDEx, 
+​
+https://doi.org/10.18119/N90S3V
+​
+.
+ 
+ 
+ 
+Cancer Genomics Analyses
+ 
+Cell
+lines
+in
+DepMap
+19Q2
+release
+​
+(12)
+were
+stratified
+into
+​
+KRAS
+​
+-dependent
+and
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+independent
+cohorts
+by
+their
+knockout
+effect
+using
+a
+two-class
+Gaussian
+mixture
+model
+from
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+scikit-learn
+​
+(7)
+​
+.
+Other
+genes
+(for
+example,
+those
+in
+Figure
+3A,
+and
+​
+RAP1GDS1
+​
+)
+were
+then
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+tested for effects conditional on 
+​
+KRAS
+​
+ response by Student’s  
+​
+t
+​
+ test.
+ 
+Lung
+adenocarcinoma
+​
+(13)
+CNA
+data
+was
+accessed
+from
+cbioportal.org
+​
+(14)
+​
+.
+Genes
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+with
+log-fold
+change
+>2
+and
+RNA
+expression
+​
+z
+​
+-scores
+>
+2
+were
+considered
+functionally
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+amplified,
+and
+genes
+with
+log-fold
+changes
+<
+-1
+and
+RNA
+expression
+​
+z
+​
+-scores
+<
+-0.5
+were
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+considered
+functionally
+deleted.
+Genes
+were
+analyzed
+for
+unusual
+frequencies
+of
+amplification
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+or deletion by chi-square test with FDR<0.5 after correction by the Benjamini-Hochberg method.
+ 
+ 
+ 
+ 
+DESCRIPTIONS OF SUPPLEMENTARY TABLES
+ 
+Supplementary Table 1
+ 
+Related to Figure 1
+ 
+Primers
+for
+quickchange
+mutagenesis
+of
+the
+indicated
+bait
+proteins
+used
+in
+AP/MS
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+experiments.
+ 
+Supplementary Table 2
+ 
+Related to Figure 1
+ 
+This
+table
+lists
+genes
+whose
+protein
+products
+were
+identified
+by
+AP/MS
+experiments
+in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HEK293
+cells
+or
+A549
+cells
+on
+the
+indicated
+sheets.
+The
+columns
+are
+as
+follows.
+Bait:
+bait
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+protein
+(gene-wise);
+Prey,
+prey
+protein
+(gene-wise);
+Background
+Values
+:
+NSAFs
+for
+other
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+experiments,
+used
+to
+infer
+the
+background
+distributions
+as
+described
+above;
+Qualifier:
+mutation
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+state
+of
+bait
+protein;
+FDR:
+false
+discovery
+rate;
+NSAF
+:
+the
+log
+​
+10
+transform
+of
+the
+Normalized
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Spectral Abundance Factor (see Methods), with greater numbers indicating stronger signals.
+ 
+ 
+Supplementary Table 3
+ 
+Related to Figure 1
+ 
+This
+spreadsheet
+contains
+6
+tabs,
+with
+each
+tab
+corresponding
+to
+a
+cell
+line
+and
+GO
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+namespace.
+For
+each
+indicated
+bait
+(columns),
+all
+hits
+detected
+with
+FDR≤0.05
+were
+searched
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+for
+enrichment
+for
+the
+indicated
+term
+(row)
+using
+a
+background
+set
+of
+all
+protein-coding
+genes
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+for
+which
+at
+least
+one
+GO
+term
+existed
+by
+Fisher’s
+Exact
+Test.
+The
+values
+of
+the
+table
+are
+the
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FDRs derived from  ​
+p​
+-values by the Benjamini-Hochberg method.
+ 
+ 
+Supplementary Table 4
+ 
+Related to Figure 4
+ 
+Results
+from
+the
+single-target
+sgRNA
+screen
+in
+A549-Cas9
+cells.
+The
+columns
+are
+as
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+follows.
+Symbol
+:
+HUGO
+gene
+symbol
+;
+EnsemblID
+:
+EnsEMBL
+identifier
+;
+GeneID
+:
+Entrez
+Gene
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ID
+;
+GeneInfo
+:
+Name
+of
+protein
+encoded
+by
+the
+gene
+;
+Localization
+:
+GO
+cellular
+localization
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+terms
+;
+Process
+:
+GO
+cellular
+process
+terms
+;
+Function
+:
+GO
+molecular
+function
+terms
+;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+#Element:
+Number
+of
+identified
+sgRNAs
+in
+sequencing
+;
+Phenotype
+(pZ)
+:
+median
+log
+​
+2
+​
+-fold
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+enrichment
+of
+sgRNAS
+targeting
+this
+gene
+over
+the
+course
+of
+the
+experiment
+;
+Tscore
+:
+GI
+​
+T
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+score
+;
+MWU
+​
+p
+​
+-Val
+:
+​
+p
+​
+-value
+of
+gene
+depletion
+or
+enrichment
+by
+Mann-Whitney
+U
+test
+relative
+to
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Safe-sgRNAS ; MWU Adjusted Pval : FDR as determined by the Benjamini-Hochberg method.
+ 
+ 
+Supplementary Table 5
+ 
+Related to Figure 4
+ 
+Results
+from
+the
+first
+pairwise
+sgRNA
+screen
+in
+A549-Cas9
+and
+H23-Cas9
+cells.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Columns
+are
+as
+in
+the
+previous
+table,
+except
+that
+they
+refer
+to
+Gene
+A
+or
+Gene
+B
+as
+indicated,
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+where
+the
+symbol
+for
+GeneA
+comes
+alphabetically
+before
+the
+symbol
+of
+Gene
+B.
+Test
+statistics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+reflect
+comparisons
+with
+inferred
+expected
+phenotypes
+from
+Gene
+A/safe
+or
+Gene
+B/safe
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+sgRNA pairs (see Methods).
+ 
+ 
+Supplementary Table 6
+ 
+Related to Figure 5
+ 
+Results
+from
+the
+“GI-Directed”
+sublibrary
+screen.
+Different
+metrics
+are
+reported
+on
+each
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+of
+the
+three
+tabs
+of
+the
+spreadsheet
+as
+indicated.
+GI-T-Score
+:
+GI
+​
+T
+Score;
+MWU
+Adj
+Pval:
+FDR
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+of
+Mann-Whitney
+U
+Test
+​
+p
+​
+-value
+after
+Benjamini-Hochberg
+correction;
+Double
+KO
+Phenotype
+:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+phenotype
+Z-score
+(pZ)
+of
+double
+knockout
+pair.
+Columns
+correspond
+to
+individual
+replicates
+in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+the indicated cell line.
+ 
+Supplementary Table 7
+ 
+Related to Figure 5
+ 
+Results
+from
+the
+“Paralog”
+sublibrary
+screen.
+Different
+metrics
+are
+reported
+on
+each
+of
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+the
+three
+tabs
+of
+the
+spreadsheet
+as
+indicated.
+GI-T-Score
+:
+GI
+​
+T
+Score;
+MWU
+Adj
+Pval:
+FDR
+of
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mann-Whitney
+U
+Test
+​
+p
+​
+-value
+after
+Benjamini-Hochberg
+correction;
+Double
+KO
+Phenotype
+:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+phenotype
+Z-score
+(pZ)
+of
+double
+knockout
+pair.
+Columns
+correspond
+to
+individual
+replicates
+in
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+the indicated cell line.
+ 
+Supplementary Table 8
+ 
+Related to Figures 4 and 5
+ 
+Table of sgRNA sequences.
+ 
+ 
+ 
+ 
+SUPPLEMENTARY FIGURES
+ 
+Supplementary Figure S1
+ 
+Related to Figure 1
+ 
+A
+​
+ Volcano contour plot of gene-wise protein identification across all AP/MS experiments.
+ 
+Hits (FDR<0.05; see Methods) are plotted as crosses, with hits also identified in BioGRID by
+ 
+low-throughput (LT) methods in green, by any method in orange, and hits not identified in
+ 
+BioGRID in blue. 
+​
+B
+​
+ Network diagram showing curated PPIs from AP/MS experiments conducted
+ 
+in HEK293 cells. Green lines indicate interactions specific to the GTP-locked mutant, while
+ 
+purple lines indicate interactions specific to the GDP-locked mutant for GTP-locked baits. PPIs
+ 
+with no nucleotide bias, or from non-GTPase prey proteins (i.e. RALGDS) are in grey. Dashed
+ 
+lines indicate interactions derived from BioGRID or HuMAP. Mutant and bait proteins are
+ 
+displayed using their source gene name. Corresponding data can be found in Supplementary
+ 
+Table 1 or on 
+​
+NDEX
+​
+.
+ 
+ 
+
+Supplementary Figure S2
+ 
+Related to Figure 1
+ 
+A 
+​
+Network diagram showing curated PPIs from AP/MS experiments conducted in A549
+ 
+cells, plotted as in S1B.  
+​
+B 
+​
+Schematic illustrating a generalizable version of the approach
+ 
+followed by this paper. PPI mapping is conducted to produce a physical interaction map, whose
+ 
+members are then used as targets for genetic interaction mapping. After appropriate follow-up
+ 
+experiments, each procedure can be repeated for previously unexplored parts of the earlier
+ 
+networks. 
+​
+C
+​
+ Bubble plot of prey proteins identified co-precipitating with RAS and RAP GTPases
+ 
+in A549 cells. Dark circles correspond to enrichments with FDR > 0.05 (see Supplementary
+ 
+Methods). 
+​
+D
+​
+ Immunoblots of cell-free co-immunoprecipitations of RAS proteins with their
+ 
+putative effectors. Myc-tagged prey proteins were expressed in wheat germ extract and
+ 
+incubated with purified recombinant GST-tagged prey proteins with the indicated mutation. This
+ 
+data includes that shown in Figure 1E and loading controls.
+ 
+Supplementary Figure S3
+ 
+Related to Figure 2
+ 
+A
+​
+ Alteration plot showing indel frequencies in 3 RIN1 KO clones of H23 cells used for
+ 
+Figure 2B. The population arising from clone 1 has one allele with a 14bp deletion and a 1bp
+ 
+deletion in the second; cells from clone 2 have a 1bp deletion in both alleles, and cells from
+ 
+clone 3 have a 1bp insertion in both alleles. Plot was generated from analysis using the ICE tool
+ 
+from synthego.com. 
+​
+B 
+​
+Sequence alignment of selected proteins containing RAS-association
+ 
+domains. The arginine corresponding to RAF1 R99 is marked with †; that corresponding to
+ 
+RADIL R89 with ×. 
+​
+C
+​
+ Co-immunoprecipitation of indicated myc-tagged constructs with
+ 
+recombinant mutant GST-tagged H, K, and NRAS bait proteins.
+ 
+ 
+ 
+
+Supplementary Figure S4
+ 
+Related to Figure 4
+ 
+A
+​
+Volcano
+plot
+showing
+effects
+of
+gene
+knockouts
+in
+the
+single
+sgRNA
+screen
+in
+A549
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+cells.
+Points
+marked
+in
+red
+correspond
+to
+genes
+chosen
+for
+the
+large
+pairwise
+library;
+those
+with
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+too
+deleterious
+a
+growth
+phenotype
+were
+excluded,
+and
+others
+were
+prioritized
+on
+the
+basis
+of
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+their
+place
+in
+the
+network.
+FDR
+calculated
+by
+Mann-Whitney
+U
+Test
+followed
+by
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Benjamini-Hochberg
+correction.
+​
+B
+Growth
+phenotypes
+were
+highly
+reproducible
+between
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+experimental
+replicates
+(Rep
+1,
+Rep
+2)
+in
+the
+single-sgRNA
+screen
+in
+A549
+cells.
+​
+C
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Double-knockout
+growth
+phenotypes
+measured
+in
+the
+large
+CDKO
+screen
+in
+A549
+cells
+were
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+highly
+reproducible
+between
+experimental
+replicates
+(left
+panel).
+In
+the
+screen,
+double
+knockout
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+phenotypes
+of
+gene
+pairs
+were
+compared
+between
+two
+different
+orientations
+(A&B,
+B&A)
+and
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+showed
+minimal
+positional
+bias
+(middle
+panel).
+Genetic
+interaction
+scores
+were
+highly
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+reproducible
+between
+experimental
+replicates
+(right
+panel).
+Gray
+diagonal
+lines
+indicate
+equal
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+scores;
+dotted
+blue
+lines
+indicate
+best
+fit.
+​
+D
+As
+in
+A549,
+the
+large
+CDKO
+screen
+in
+H23
+also
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+showed
+highly
+reproducible
+growth
+phenotypes
+(left
+panel)
+and
+genetic
+interaction
+scores
+(right
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+panel)
+between
+experimental
+replicates
+and
+also
+showed
+minimal
+positional
+bias
+(middle
+panel)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+for double knockout phenotypes of gene pairs.
+ 
+ 
+
+Supplementary Figure S5
+ 
+Related to Figure 4
+ 
+A
+​
+ Histograms showing the graph distance (in a PPI network) between pairs of
+ 
+genetically interacting genes by interaction frequency (observed interactions/ possible
+ 
+interactions, left), and by total count (observed interactions, right).  The PPI networks were
+ 
+assembled from either the HEK293 data or the A549 data. In the ‘+BioGRID’ histograms, the
+ 
+indicated data was supplemented with public PPI from BioGRID. 
+​
+B
+​
+ Subgraphs of protein-protein
+ 
+(PPI) and genetic (GI) interaction data. Each subgraph contains one genetic interaction
+ 
+observed to be consistent in A549 and H23 cells, and the shortest physical-interaction path that
+ 
+joins both interactors. Paths were determined from in-house PPI data as well as published data
+ 
+from BioGRID. 
+​
+C
+​
+ Network diagram of GIs in H23 and A549 cells from the large library. Only
+ 
+genetic interactions involving at least one MAPK pathway component (pink) are shown. All GIs
+ 
+shown or counted have FDR<0.05 by Mann-Whitney U test and Benjamini-Hochberg correction.
+ 
+
+Supplementary Figure S6
+ 
+Related to Figure 5
+ 
+A
+​
+ Proliferation assay of the indicated cell lines across 4 timepoints post seeding after
+ 
+transfection with the indicated guides targeting 
+​
+KRAS
+​
+. Lines with red labels are
+ 
+KRAS
+​
+-dependent; lines with gray labels are 
+​
+KRAS
+​
+-independent 
+​
+B
+​
+ Oncoprint of selected
+ 
+mutations in the indicated cell lines from the Cancer Cell Line Encyclopedia. The selected cell
+ 
+lines are heterogeneous in terms of non-
+​
+KRAS
+​
+ genetic alterations. 
+​
+C
+​
+ List of KRAS protein
+ 
+mutations in the indicated cell lines. Data from Cancer Cell Line Encyclopedia. 
+​
+D
+​
+ Frequency of
+ 
+genetic interactions (observed interactions /possible interactions) where one and only one
+ 
+partner is a MAPK pathway component (ARAF, BRAF, RAF1, MAP2K2, MAP2K4, MAPK1,
+ 
+MAPK3). Interactions involving these proteins are much more common in 
+​
+KRAS
+​
+-dependent
+ 
+cancers. *** 
+​
+p
+​
+<0.001 by χ
+​
+2 
+​
+test.. 
+​
+E
+​
+ Frequency of genetic interactions identified between
+ 
+paralogous proteins or between nonparalogous proteins across both cohorts of lines. ** 
+​
+p
+​
+<0.01,
+ 
+*** 
+​
+p
+​
+<0.001 by χ
+​
+2 
+​
+test ; n.s. not significant. 
+​
+F 
+​
+Plots of mean GI
+​
+T
+​
+ scores across indicated cohorts
+ 
+of cells. Points are colored by the 
+​
+t
+​
+ statistic of the two-sided Student’s 
+​
+t 
+​
+test of the GI
+​
+T
+​
+ scores
+ 
+between the indicated cohort, with red indicating a lower score for the 
+​
+x
+​
+-axis cohort. Gene pairs
+ 
+with synergistic effects strongly associated with the 
+​
+x
+​
+-axis condition are marked.
+ 
+
+Supplementary Figure S7
+ 
+Related to Figure 5
+ 
+Complete set of all genetic interactions with FDR<0.1 from all lines with data from both
+ 
+the “GI-directed” and “Paralog” libraries. Relative node (gene) locations are maintained in all
+ 
+networks. The node fill color is indicative of the single-gene knockout phenotype in that
+ 
+experiment; the green border indicates unusually frequent lesioning in NSCLC (see Methods).
+ 
+Notes with italicized labels are targets of available drugs.
+ 
+ 
+ 
+
+Supplementary Figure S8
+ 
+Related to Figure 6
+ 
+A
+​
+ Lysates of Cas9-expressing cells infected with the indicated double sgRNA vectors
+ 
+were analyzed by immunoblotting for indicated proteins. 
+​
+B
+​
+ Cas9-expressing KRAS-dependent
+ 
+cells (H23, H2009, A549) and KRAS-independent cell lines (H1437, H1568) were infected with
+ 
+the indicated sgRNA combinations. Cell proliferation was monitored over time using the
+ 
+IncuCyte and quantified with a mask on GFP-expressing cells. 
+​
+C. 
+​
+Quantification of sphere
+ 
+number (left) and size (right) in NL20-Cas9 HBEC cells infected with the indicated sgRNA
+ 
+combinations.
+​
+ 
+​
+ 
+​
+D
+​
+ H23-Cas9 cells infected with the indicated sgRNAs or treated with 100 μM
+ 
+Fasudil (ROCK inhibitor).
+​
+ 
+​
+E
+​
+ Quantification of sphere size in H23-Cas9 (left panel) and
+ 
+H1437-Cas9 (right panel) cells infected with the indicated sgRNAs and/or treated with different
+ 
+concentrations of Fasudil.
+ 
+ 
+ 
+ 
+SUPPLEMENTARY REFERENCES
+ 
+1.
+ 
+Wright KJ, Baye LM, Olivier-Mason A, Mukhopadhyay S, Sang L, Kwong M, et al. An
+ 
+ARL3-UNC119-RP2 GTPase cycle targets myristoylated NPHP3 to the primary cilium.
+ 
+Genes Dev. 2011;25:2347–60.
+ 
+2.
+ 
+Kanie T, Abbott KL, Mooney NA, Plowey ED, Demeter J, Jackson PK. The CEP19-RABL2
+ 
+GTPase Complex Binds IFT-B to Initiate Intraflagellar Transport at the Ciliary Base. Dev
+ 
+Cell. 2017;42:22–36.e12.
+ 
+3.
+ 
+Ding S, Mooney N, Li B, Kelly MR, Feng N, Loktev AV, et al. Comparative Proteomics
+ 
+Reveals Strain-Specific β-TrCP Degradation via Rotavirus NSP1 Hijacking a Host
+ 
+Cullin-3-Rbx1 Complex. PLoS Pathog. 2016;12:e1005929.
+ 
+4.
+ 
+Zybailov B, Mosley AL, Sardiu ME, Coleman MK, Florens L, Washburn MP. Statistical
+ 
+analysis of membrane proteome expression changes in Saccharomyces cerevisiae. J
+ 
+Proteome Res. 2006;5:2339–47.
+ 
+5.
+ 
+Commisso C, Flinn RJ, Bar-Sagi D. Determining the macropinocytic index of cells through a
+ 
+quantitative image-based assay. Nat Protoc. 2014;9:182–92.
+ 
+6.
+ 
+Cory G. Scratch-Wound Assay [Internet]. Methods in Molecular Biology. 2011. page 25–30.
+ 
+Available from: 
+​
+http://dx.doi.org/10.1007/978-1-61779-207-6_2
+ 
+7.
+ 
+Pedregosa F, Varoquaux G, Gramfort A, Michel V, Thirion B, Grisel O, et al. Scikit-learn:
+ 
+Machine Learning in Python. J Mach Learn Res. 2011;12:2825–30.
+ 
+8.
+ 
+van der Walt S, Schönberger JL, Nunez-Iglesias J, Boulogne F, Warner JD, Yager N, et al.
+ 
+scikit-image: image processing in Python. PeerJ. 2014;2:e453.
+ 
+9.
+ 
+Han K, Jeng EE, Hess GT, Morgens DW, Li A, Bassik MC. Synergistic drug combinations
+ 
+for cancer identified in a CRISPR screen for pairwise genetic interactions. Nat Biotechnol.
+ 
+2017;35:463–74.
+ 
+10.
+ 
+Bassik MC, Kampmann M, Lebbink RJ, Wang S, Hein MY, Poser I, et al. A systematic
+ 
+mammalian genetic interaction map reveals pathways underlying ricin susceptibility. Cell.
+ 
+2013;152:909–22.
+ 
+11.
+ 
+Shannon P, Markiel A, Ozier O, Baliga NS, Wang JT, Ramage D, et al. Cytoscape: a
+ 
+software environment for integrated models of biomolecular interaction networks. Genome
+ 
+Res. 2003;13:2498–504.
+ 
+12.
+ 
+Tsherniak A, Vazquez F, Montgomery PG, Weir BA, Kryukov G, Cowley GS, et al. Defining
+ 
+a Cancer Dependency Map. Cell. 2017;170:564–76.e16.
+ 
+13.
+ 
+Hoadley KA, Yau C, Hinoue T, Wolf DM, Lazar AJ, Drill E, et al. Cell-of-Origin Patterns
+ 
+Dominate the Molecular Classification of 10,000 Tumors from 33 Types of Cancer. Cell.
+ 
+2018;173:291–304.e6.
+ 
+14.
+ 
+Cerami E, Gao J, Dogrusoz U, Gross BE, Sumer SO, Aksoy BA, et al. The cBio cancer
+ 
+genomics portal: an open platform for exploring multidimensional cancer genomics data.
+ 
+Cancer Dis
+ 

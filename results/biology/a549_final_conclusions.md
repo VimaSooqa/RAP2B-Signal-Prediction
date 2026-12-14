@@ -118,12 +118,13 @@ have valid audited target measurements; 2 and
 2 pass the primary FDR cutoff. Non-confirmation is not evidence of absence.
 Panel-only selection is defined relative to the three RAP comparators in the assessable four-bait panel.
 CTNNA1 and ANXA1 are also selected for non-panel baits in available conditions, so exclusivity is not established.
-Conditional label permutations and wide family-sharing intervals further limit the specificity interpretation.
+Conditional selection-label permutations and the numerical signal permutation with reconstructed Kelly FDR address different null models. The latter preserves missing cells and keeps excluded records fixed in the original bait-state BH families. Wide family-sharing intervals limit the specificity interpretation.
+The reconstructed Kelly procedure uses the median and 1.48 times the MAD of published log10 background values, a one-sided normal tail, and BH correction within each original bait-state family. The numerical permutation averages 1.092 GDP and 0.393 GTP panel-only selections, with upper-tail Monte Carlo p-values 0.689 and 0.335. These conditional null simulations are not a model of instrument noise.
 
 Median regression MAE is 0.2985 on complete cases and
 0.2502 on extended cases. Ridge achieves held-out R²
 of 0.6163 and 0.5859.
-RAP2A is the strongest individual comparator; conditional power and deletion diagnostics are not independent validation.
+Median regression R² by GDP/GTP is 0.5673/0.6039 on complete cases and 0.5834/0.5728 on extended cases. RAP2A is the strongest individual comparator; conditional power and deletion diagnostics are not independent validation. The cumulative deletion test removes 0–10 observations in a fixed order of the larger paired absolute error; both methods are compared on the identical remaining rows. Across these deletions, extended-data MAE differences range from -0.0168 to -0.0151, compared with -0.0014 to +0.0085 on complete cases.
 
 The RAP2B paired mean GTP–GDP contrast is -0.1822 among
 31 complete-case genes, but +0.2127 among
@@ -132,8 +133,8 @@ The RAP2B paired mean GTP–GDP contrast is -0.1822 among
 These observational contrasts do not establish causal nucleotide-state effects or GEF activity.
 
 The HEK293 model is fitted separately and has weaker predictive performance; it does not demonstrate transfer
-of the trained A549 model. Continuous-background diagnostics are exploratory, not a fully refitted verdict system.
-SAINTexpress could not be completed because purification and suitable control assignments were not verified.
+of the trained A549 model. The continuous-background sensitivity rule is applied separately by state: an observed signal at or below its background 90th percentile is classified as background-limited, missing evidence is unassessable, and a positive contrast does not upgrade the original state-level verdict. This is exploratory and not independent confirmation. The rule changes 3 of 16 candidate-state classifications relative to the state-level starting categories.
+SAINTexpress-int 3.6 used linear NSAF as a proxy for intensity and 116 background entries per gene. At reported BFDR ≤ 0.05, 3/767 audited GDP and 728/728 audited GTP rows passed. All GTP rows passed, so this threshold cannot prioritize ANXA1. CTNNA1 GDP did not pass. These exploratory scores lack verified matched controls and replicate-level measurements. SAINTexpress-spc was not run.
 The alternative empirical background-tail diagnostic yields 0 GDP and
 0 GTP selections after BH correction at the primary cutoff.
 Finite background size and unverified exchangeability limit this diagnostic; it is not SAINT or independent confirmation.

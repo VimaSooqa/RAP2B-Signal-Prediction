@@ -1,0 +1,3 @@
+state,raw_n,raw_pass,audited_n,Kelly_pass,SAINT_pass,both,refit_pass,changed_by_refit,min_BFDR,max_BFDR,all_pass
+GDP,799,4,767,43,3,3,2,1,0.0,0.95,False
+GTP,755,755,728,217,728,217,728,0,0.0,0.002,True

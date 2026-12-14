@@ -1,6 +1,6 @@
 # LLM Assistance Log
 
-Tool: ChatGPT (OpenAI). This retrospective log describes the use of LLM assistance in the RAP2B AP-MS project and subsequent validation stages. My academic background is mathematics rather than biology, so I used ChatGPT particularly to understand the biological context and interpret the computational results.
+Tools used for this project include ChatGPT and Codex (OpenAI). This retrospective log describes LLM assistance in the RAP2B AP-MS project and subsequent validation stages. My academic background is mathematics, so I used ChatGPT particularly to understand the biological context and interpret the computational results.
 
 ## Author contribution
 
@@ -24,8 +24,16 @@ ChatGPT assisted with implementation, simplification and review of section f of 
 
 The numerical results were obtained by executing the notebook locally and saving its outputs; subsequent review compared the displayed results and implementation with the original analysis and requested checks. The median-regression and Ridge comparisons preserve existing held-out folds and verify observation keys, fold assignments and targets. The full paired-target contrast was distinguished from the complete-case contrast; the two populations give different directions. The original source tables and primary model design were retained. The g:Profiler outputs were obtained in the local environment, with requests, responses and retrieval metadata cached and registered in the input manifest. Verification of the expanded pipeline is recorded separately in `results/reproduction_log.txt`; saved notebook outputs alone do not demonstrate independent reproduction.
 
-A SAINTexpress comparison was investigated but not completed: the available supplementary methods, PRIDE metadata and example Byonic tables did not establish the necessary purification, cell-context and control mapping. ChatGPT helped implement an exploratory empirical background-tail diagnostic instead. It is not a SAINT result or independent confirmation and does not replace the primary published FDR. Its finite background size and unverified exchangeability limit interpretation. Continuous-background diagnostics also do not constitute a complete recalculation of integrated biological verdicts.
+The initial review of the supplementary methods, PRIDE metadata and Byonic examples left the mapping of spectral counts to purifications, cell contexts and controls unresolved. ChatGPT helped implement the empirical background-tail diagnostic. The subsequent native INT analysis is documented below.
+
+## Review of the revised notebook on 14 December 2026
+
+The supplied working copy already contained the numerical permutation, state-specific median-regression R², cumulative deletion and continuous-background calculations. Codex reviewed the implementations, clarified the two permutation tests and the state decision rule in the notebook, updated the report and documentation and added the new output files to the required set in the reproduction script.
+
+A separate check used the audited data and saved predictions. It reproduced the published q values with SciPy BH adjustment, compared both sets of simulated counts and the candidate indicators for 1,000 draws per state, verified four held-out R² values and 22 paired MAE comparisons without refitting, and checked all 16 candidate–state categories. Three changed labels were already unsupported at the primary FDR cutoff. This retrospective rule does not supply independent evidence of an interaction.
+
+Codex then checked PRIDE PXD015485, the supplementary methods and the published A549 table and ran the official SAINTexpress-int 3.6 Windows program locally. The exploratory design used linear NSAF and 116 per-gene background entries as proxies. Separate GDP and GTP runs were repeated with shuffled background order and with exclusions applied before fitting. Codex added the checks to f.17 and revised the existing report, README and methods. Every GTP observation passed, making threshold-based prioritization uninformative. The single summarized target per state and the unverified control mapping limit interpretation. No raw spectral counts were invented and no SAINTexpress-spc result is claimed.
 
 ## Responsibility
 
-I take responsibility for the submitted computational analysis, verification of outputs and conclusions. LLM-assisted code and writing are disclosed above. The biological conclusions remain limited by available measurements, identifier mapping, experimental design and independent evidence. The second-stage reproduction status must be determined from the actual clean-directory execution log.
+I take responsibility for the submitted computational analysis, verification of outputs and conclusions. LLM-assisted code and writing are disclosed above. The biological conclusions remain limited by available measurements, identifier mapping, experimental design and independent evidence.

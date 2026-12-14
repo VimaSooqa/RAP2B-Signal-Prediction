@@ -84,6 +84,9 @@ def create_manifest():
         record = json.loads((ROOT / relative).read_text(encoding="utf-8"))
         add_record(relative, record["url"], record["retrieved_at"][:10], "api_snapshot")
 
+    add_record(Path("data/saint_int_3_6.zip"),
+               "https://sourceforge.net/projects/saint-apms/files/SAINTexpress_v3.6_Win64_binaries.zip/download",
+               "2026-12-14", "saint_output")
     pd.DataFrame(records).to_csv(MANIFEST, index=False)
     print(f"Created {MANIFEST.name}: {len(raw_files)} data files and {len(cache_files)} API snapshots.")
 
@@ -105,6 +108,8 @@ def stage_inputs(output):
         destination.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, destination)
     shutil.copy2(MANIFEST, output / MANIFEST.name)
+    mode = "native executable and reference comparison" if os.environ.get("SAINTEXPRESS_INT") else "verified inputs and archived native results"
+    print(f"SAINTexpress-int mode: {mode}", flush=True)
     print(f"Verified and copied {len(manifest)} input files.", flush=True)
 
 
@@ -157,6 +162,18 @@ def verify_outputs(output):
         Path("results/figures/a549_feature_count_curve.png"),
         Path("results/biology/a549_known_partner_recall.csv"),
         Path("results/biology/a549_only_selection_permutation.csv"),
+        Path("results/biology/a549_only_selection_permutation_draws.csv"),
+        Path("results/biology/a549_kelly_fdr_reconstruction.csv"),
+        Path("results/biology/a549_signal_selection_permutation.csv"),
+        Path("results/biology/a549_signal_selection_permutation_draws.csv"),
+        Path("results/models/a549_quantile_regression_predictions.csv"),
+        Path("results/metrics/a549_model_comparison.csv"),
+        Path("results/metrics/a549_oof_r2_by_state.csv"),
+        Path("results/metrics/a549_cumulative_outlier_sensitivity.csv"),
+        Path("results/figures/a549_cumulative_outlier_sensitivity.png"),
+        Path("results/biology/a549_continuous_background_verdict_sensitivity.csv"),
+        Path("results/biology/a549_empirical_background_comparison.csv"),
+        Path("results/biology/a549_empirical_background_candidates.csv"),
         Path("results/biology/a549_verdict_threshold_sensitivity.csv"),
         Path("results/metrics/a549_quantile_regression.csv"),
         Path("results/metrics/a549_sample_size_power.csv"),
@@ -166,6 +183,9 @@ def verify_outputs(output):
         Path("results/biology/a549_state_delta_distribution.csv"),
         Path("results/figures/a549_state_delta_distribution.png"),
         Path("results/biology/a549_empirical_background_summary.csv"),
+        Path("results/biology/a549_saint_int_summary.csv"),
+        Path("results/biology/a549_saint_int_comparison.csv"),
+        Path("results/biology/a549_saint_int_candidates.csv"),
         Path("results/metrics/hek293_two_bait_model.csv"),
         Path("results/biology/a549_pathway_enrichment.csv"),
         Path("results/biology/a549_pathway_enrichment_queries.json"),
